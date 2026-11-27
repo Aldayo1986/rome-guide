@@ -1,0 +1,15 @@
+{
+ "checked_by": "NVIDIA",
+ "notes": [
+  {
+   "section": "old",
+   "problem": "The text asks the child to look for carved writing \"in the middle of the bridge.\" Sources confirm an inscription (\"Reinando Isabel II. Año de 1856\") existed on the Pont de Pedra, but I could not confirm it is still visible or findable by a visitor in the middle of the bridge today, so a six-year-old may not actually be able to see it.",
+   "evidence": "https://www.pedresdegirona.cat/separata_pont_pedra.htm"
+  },
+  {
+   "section": "arches",
+   "problem": "The text says the bridge's piers (\"thick feet\") have \"rounded noses\" that help the water slide past. This specific cutwater detail could not be confirmed for the Pont de Pedra; searches found no description of the piers' shape.",
+   "evidence": ""
+  }
+ ]
+}

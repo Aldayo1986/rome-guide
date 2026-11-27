@@ -1,0 +1,74 @@
+{
+ "id": "girona-cathedral",
+ "name": {
+  "en": "Girona Cathedral",
+  "es": "La Catedral de Girona"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "stairs",
+   "title": {
+    "en": "The Giant Staircase",
+    "es": "La escalinata gigante"
+   },
+   "text": {
+    "en": "Ready for a climb? In front of you is the Cathedral of Girona. A cathedral is a very important, very big church. To reach the door, you climb a wide staircase. People say it has about ninety steps. Shall we check? Count as you go. Rest on the flat parts if your legs complain. At the top, turn around. Look how far up you are! Now look at the front wall. It is carved with shapes, statues and a big round window. What number did you reach?",
+    "es": "¿Listos para subir? Delante tienes la Catedral de Girona. Una catedral es una iglesia muy grande y muy importante. Para llegar a la puerta hay que subir una escalinata ancha. Dicen que tiene unos noventa escalones. ¿Lo comprobamos? Cuenta mientras subes. Descansa en los rellanos si tus piernas protestan. Arriba, date la vuelta. ¡Mira qué alto estás! Ahora mira la fachada. Tiene formas talladas, estatuas y una gran ventana redonda. ¿Hasta qué número has llegado?"
+   },
+   "photo": "Girona Cathedral stairs facade"
+  },
+  {
+   "id": "nave",
+   "title": {
+    "en": "The Widest Room",
+    "es": "La sala anchísima"
+   },
+   "text": {
+    "en": "Step inside and look at the enormous room in front of you. This part is called the nave. Here is something to be proud of. It is about twenty-three metres wide, with no columns in the middle. That makes it the widest Gothic nave in the world. Gothic is a style with pointed arches and tall windows. Builders long ago argued about whether the roof would hold. It did! Walk across and count your big steps. How many steps wide is it? Look up and find a pointed arch.",
+    "es": "Entra y mira la sala inmensa que tienes delante. Esta parte se llama nave. Aquí hay algo para presumir. Mide unos veintitrés metros de ancho, sin columnas en medio. Por eso es la nave gótica más ancha del mundo. El gótico es un estilo de arcos apuntados y ventanas altas. Hace mucho, los constructores discutieron si el techo aguantaría. ¡Y aguantó! Cruza la nave contando tus pasos más largos. ¿Cuántos pasos mide de ancho? Mira arriba y busca un arco apuntado."
+   },
+   "photo": "Girona Cathedral interior nave gothic"
+  },
+  {
+   "id": "witch",
+   "title": {
+    "en": "The Witch of the Cathedral",
+    "es": "La bruja de la Catedral"
+   },
+   "text": {
+    "en": "Now for a secret outside. High on a wall, near the old square tower, someone is looking down. It is a gargoyle shaped like a woman. A gargoyle is a stone spout that pours rain water away. Girona tells a story about this one. A witch liked to throw stones at the Cathedral. One day, she was turned into stone herself! Now only clean rain water comes out of her mouth. It is only a legend. Can you find her? Make her face, with your mouth wide open.",
+    "es": "Ahora un secreto de fuera. En lo alto de una pared alguien mira hacia abajo. Está cerca de la vieja torre cuadrada. Es una gárgola con forma de mujer. Una gárgola es un caño de piedra que echa el agua de la lluvia. En Girona cuentan una historia sobre esta. A una bruja le gustaba tirar piedras a la Catedral. ¡Un día, ella misma se convirtió en piedra! Ahora por su boca solo sale agua limpia de lluvia. Es solo una leyenda. ¿La encuentras? Pon su cara, con la boca muy abierta."
+   },
+   "photo": "Girona Cathedral witch gargoyle bruja"
+  },
+  {
+   "id": "tapestry",
+   "title": {
+    "en": "The Picture Made With Thread",
+    "es": "El cuadro hecho con hilo"
+   },
+   "text": {
+    "en": "Inside the Cathedral museum there is a very old treasure. It is called the Tapestry of Creation. It is a huge picture sewn with coloured thread. People made it around nine hundred years ago. In the middle there is a circle, like a wheel. Around it are scenes of how the world began, in an old Bible story. There are birds, fish and many other creatures. Search for your favourite animal. Can you find a fish that looks funny? Imagine sewing something so big. How long would you take?",
+    "es": "En el museo de la Catedral hay un tesoro viejísimo. Se llama el Tapiz de la Creación. Es un cuadro enorme cosido con hilos de colores. Se hizo hace unos novecientos años. En el centro hay un círculo, como una rueda. Alrededor hay escenas del comienzo del mundo, según un relato de la Biblia. Hay aves, peces y muchas criaturas más. Busca tu animal favorito. ¿Encuentras un pez con cara graciosa? Imagina coser algo tan grande. ¿Cuánto tardarías tú?"
+   },
+   "photo": "Tapestry of Creation Girona"
+  },
+  {
+   "id": "tower",
+   "title": {
+    "en": "The Old Square Tower",
+    "es": "La torre más vieja"
+   },
+   "text": {
+    "en": "Look for two different towers around the Cathedral. One of them is older, with small windows in rows. It is called Charlemagne's Tower. It belonged to an earlier church that stood here, before this one. So this tower has watched the big church grow up beside it. Building a cathedral took hundreds of years. Many builders started work and never saw it finished. Count the little windows you can see. Are they alone or in pairs? If you built a tower, how many windows would it have?",
+    "es": "Busca dos torres distintas en la Catedral. Una es más antigua y tiene filas de ventanas pequeñas. Se llama la Torre de Carlomagno. Era de una iglesia anterior que estaba aquí, antes de esta. Así que esta torre ha visto crecer a su lado la iglesia grande. Construir la Catedral llevó cientos de años. Muchos constructores empezaron y no la vieron terminada. Cuenta las ventanitas que veas. ¿Están solas o en parejas? Si tú hicieras una torre, ¿cuántas ventanas tendría?"
+   },
+   "photo": "Girona Cathedral Charlemagne tower bell tower"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Girona_Cathedral",
+  "https://www.catalunyareligio.cat/ca/catedral-girona-joia-gotica-nau-mes-ampla-mon"
+ ]
+}

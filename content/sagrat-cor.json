@@ -1,0 +1,50 @@
+{
+ "id": "sagrat-cor",
+ "name": {
+  "en": "The Sacred Heart Church",
+  "es": "La iglesia del Sagrat Cor"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "towers",
+   "title": {
+    "en": "Two Square Towers",
+    "es": "Dos torres cuadradas"
+   },
+   "text": {
+    "en": "Stop in front of the church of the Sagrat Cor. Sagrat Cor means Sacred Heart. Look up. Two square towers stand like guards, one on each side. The street is narrow, so the front looks squeezed between them. That makes it seem even taller. Count the floors of each tower. Are the two towers the same? Stretch your arms up high and become a third tower. How still can you stand? Imagine ringing a bell up there. Would it be loud or soft?",
+    "es": "Párate delante de la iglesia del Sagrat Cor. Sagrat Cor significa Sagrado Corazón. Mira hacia arriba. Dos torres cuadradas vigilan, una a cada lado. La calle es estrecha y la fachada parece apretada entre ellas. Así parece todavía más alta. Cuenta los pisos de cada torre. ¿Son iguales las dos? Estira los brazos y conviértete en la tercera torre. ¿Cuánto rato aguantas sin moverte? Si tocaras una campana desde arriba, ¿sonaría fuerte o flojito?"
+   },
+   "photo": "Sagrat Cor Girona church facade towers"
+  },
+  {
+   "id": "door",
+   "title": {
+    "en": "The Pointed Door",
+    "es": "La puerta de punta"
+   },
+   "text": {
+    "en": "Now look at the main door. The top of the doorway is not flat and not round. It comes to a point, like the roof of a tent. This shape is called a pointed arch. Above the door, inside that point, there is a carved sign of a heart. Can you find it? Make a heart with your fingers. Then make a pointed arch with your two hands. Where else in Girona have you seen pointed arches? Think about the Cathedral and other old buildings.",
+    "es": "Ahora mira la puerta principal. La parte de arriba no es plana ni redonda. Termina en punta, como el techo de una tienda de campaña. Esa forma se llama arco apuntado. Encima de la puerta, dentro de la punta, hay tallado un corazón. ¿Lo encuentras? Haz un corazón con los dedos. Luego haz un arco apuntado con las dos manos. ¿En qué otro sitio de Girona has visto arcos así? Piensa en la Catedral y en otros edificios antiguos."
+   },
+   "photo": "Sagrat Cor Girona door tympanum"
+  },
+  {
+   "id": "new-old",
+   "title": {
+    "en": "Old Style, Younger Church",
+    "es": "Estilo antiguo, iglesia joven"
+   },
+   "text": {
+    "en": "This church looks very, very old. But here is a trick. It is much younger than the Cathedral. Builders started it in eighteen eighty-six. It was finished around nineteen hundred and one. They copied the style of churches from hundreds of years before. We call that style neo-Gothic, which means new Gothic. Priests called Jesuits looked after its beginnings. Look for little arches decorating the walls. Count as many as you can. If you built something new that looked old, what would it be?",
+    "es": "Esta iglesia parece viejísima. Pero tiene truco. Es mucho más joven que la Catedral. Se empezó a construir en mil ochocientos ochenta y seis. Se terminó hacia mil novecientos uno. Copiaron el estilo de iglesias de cientos de años antes. A ese estilo se le llama neogótico, o sea, gótico nuevo. Unos religiosos, los jesuitas, impulsaron su construcción. Busca pequeños arcos que adornan las paredes. Cuenta todos los que puedas. Si hicieras algo nuevo que pareciera antiguo, ¿qué sería?"
+   },
+   "photo": "Sagrat Cor Girona neo gothic detail"
+  }
+ ],
+ "sources": [
+  "https://www.pedresdegirona.com/separata_esglesia_sagrat_cor.htm",
+  "https://ca.wikipedia.org/wiki/Sagrat_Cor_de_Girona"
+ ]
+}

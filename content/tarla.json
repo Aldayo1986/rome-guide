@@ -1,0 +1,50 @@
+{
+ "id": "tarla",
+ "name": {
+  "en": "El Tarlà",
+  "es": "El Tarlà"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "who",
+   "title": {
+    "en": "The Man Who Hangs in the Street",
+    "es": "El que cuelga en la calle"
+   },
+   "text": {
+    "en": "Look up when you walk along Carrer de l'Argenteria. At spring festival time, someone is hanging above your head! It is El Tarlà, a big doll dressed in bright clothes. He hangs from a bar stretched across the street. He can swing and spin like an acrobat. He usually appears around Sant Jordi, in April. Outside the festival you may not see him at all. So is he there today? If he is, count his colours. If he is not, where would you hang him?",
+    "es": "Mira hacia arriba cuando pases por el Carrer de l'Argenteria. ¡En las fiestas de primavera, alguien cuelga sobre tu cabeza! Es el Tarlà, un muñeco grande vestido de colores vivos. Cuelga de una barra que cruza la calle. Puede balancearse y girar como un acróbata. Suele aparecer hacia Sant Jordi, en abril. Fuera de las fiestas quizá no lo veas. ¿Está hoy? Si está, cuenta sus colores. Si no está, ¿dónde lo colgarías tú?"
+   },
+   "photo": "El Tarla Girona carrer Argenteria"
+  },
+  {
+   "id": "legend",
+   "title": {
+    "en": "The Jumps That Cheered Everyone",
+    "es": "Las volteretas que alegraban"
+   },
+   "text": {
+    "en": "Why is there a doll in the street? There is a story. Long ago, many people in Girona got very ill. This street was closed at both ends, so the illness could not spread. The people inside were stuck and bored and sad. Then one neighbour began to do somersaults and clown about. The children laughed again! People never forgot him. Today the doll swings to remember that cheerful friend. It is a legend, so details change. What would you do to make a sad friend laugh?",
+    "es": "¿Por qué hay un muñeco en la calle? Hay una historia. Hace mucho, mucha gente de Girona se puso muy enferma. Cerraron esta calle por los dos extremos, para que la enfermedad no se extendiera. La gente de dentro estaba encerrada, aburrida y triste. Entonces un vecino empezó a dar volteretas y hacer payasadas. ¡Los niños volvieron a reír! Nadie lo olvidó. Hoy el muñeco se balancea para recordar a aquel amigo alegre. Es una leyenda y cada cual la cuenta a su manera. ¿Qué harías para hacer reír a un amigo triste?"
+   },
+   "photo": "Tarla Girona doll festival"
+  },
+  {
+   "id": "silver",
+   "title": {
+    "en": "The Silver Street",
+    "es": "La calle de la plata"
+   },
+   "text": {
+    "en": "Now think about the name of this street. Argenteria comes from argent, which means silver. Silversmiths made and sold things of silver in streets like this. A silversmith shapes shiny metal into rings, cups and jewels. Today you will find all kinds of shops. Look in the windows as you walk. Can you find something silver and shiny? Count how many silver things you spot from one end to the other. If you were a silversmith, what would you make? Who would you give it to?",
+    "es": "Ahora piensa en el nombre de la calle. Argenteria viene de argent, que significa plata. En calles como esta trabajaban los plateros. Un platero da forma al metal brillante: anillos, copas y joyas. Hoy hay tiendas de todo tipo. Mira los escaparates mientras caminas. ¿Encuentras algo plateado y brillante? Cuenta cuántas cosas plateadas ves de una punta a otra. Si fueras platero o platera, ¿qué fabricarías? ¿A quién se lo regalarías?"
+   },
+   "photo": "Carrer Argenteria Girona street"
+  }
+ ],
+ "sources": [
+  "https://www.festes.org/ca/calendari/festes-de-primavera/790/article/474/el-tarla",
+  "https://www.3cat.cat/3catinfo/un-tarla-renovat-ja-vigila-des-de-les-altures-el-carrer-argenteria-de-girona/noticia/3405199/"
+ ]
+}

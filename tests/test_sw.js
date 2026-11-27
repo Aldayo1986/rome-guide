@@ -65,6 +65,7 @@ const ok = (name, cond) => { assert.ok(cond, name); console.log('PASS ' + name);
   ok('online: a saved recording is not fetched again', fetched.length === 0);
   await get('audio/new/thing.en.mp3?v=1');
   ok('online: something not saved comes from the internet', fetched.length === 1);
+  ok('both cities have places', data.cities.length === 2 && data.cities.every((c) => data.places.some((p) => p.city === c.id)) && data.places.every((p) => data.cities.some((c) => c.id === p.city)));
   for (const p of data.places) for (const s of p.sections) for (const u of [s.image, s.audio.en, s.audio.es]) assert.ok(fs.existsSync(path.join(repo, u.split('?')[0])), u);
   ok('every photo and recording named by the page exists', true);
   console.log(passed + ' checks passed');

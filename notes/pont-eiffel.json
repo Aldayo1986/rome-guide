@@ -1,0 +1,10 @@
+{
+ "checked_by": "NVIDIA",
+ "notes": [
+  {
+   "section": "red",
+   "problem": "Spanish line \"Aquí hay un puente que no se puede esconder\" mistranslates the English \"Here is a bridge you cannot miss.\" \"No se puede esconder\" means \"it/one cannot hide (itself)\", not \"you cannot miss it\". It should be something like \"Es un puente que no te puedes perder\" or \"No puedes pasar sin verlo\".",
+   "evidence": "Section red, Spanish text: \"Aquí hay un puente que no se puede esconder. ¡Es rojo brillante!\""
+  }
+ ]
+}

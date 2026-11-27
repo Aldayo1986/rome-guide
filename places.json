@@ -1,1 +1,52 @@
-["vatican", "vatican-museums", "colosseum", "roman-forum", "domus-aurea", "pantheon", "cestius-pyramid", "hadrian-temple", "augustus-mausoleum", "palazzo-borghese", "castel-santangelo", "trevi", "largo-argentina", "piazza-navona", "spanish-steps", "piazza-del-popolo", "villa-borghese"]
+{
+ "cities": [
+  {
+   "id": "girona",
+   "name": {
+    "en": "Girona",
+    "es": "Girona"
+   },
+   "image": "images/cases-onyar/colours.jpg",
+   "places": [
+    "pont-de-pedra",
+    "pont-eiffel",
+    "cases-onyar",
+    "girona-cathedral",
+    "sant-feliu",
+    "lleona",
+    "sagrat-cor",
+    "muralla",
+    "tarla",
+    "banys-arabs",
+    "call-jueu"
+   ]
+  },
+  {
+   "id": "rome",
+   "name": {
+    "en": "Rome",
+    "es": "Roma"
+   },
+   "image": "images/colosseum/welcome.jpg",
+   "places": [
+    "vatican",
+    "vatican-museums",
+    "colosseum",
+    "roman-forum",
+    "domus-aurea",
+    "pantheon",
+    "cestius-pyramid",
+    "hadrian-temple",
+    "augustus-mausoleum",
+    "palazzo-borghese",
+    "castel-santangelo",
+    "trevi",
+    "largo-argentina",
+    "piazza-navona",
+    "spanish-steps",
+    "piazza-del-popolo",
+    "villa-borghese"
+   ]
+  }
+ ]
+}

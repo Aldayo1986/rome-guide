@@ -1,2 +1,2 @@
-{"name":"Rome Guide","short_name":"Rome","start_url":"./","scope":"./","display":"standalone","background_color":"#fbf6ee","theme_color":"#b4532a",
+{"name":"City Guide","short_name":"City Guide","start_url":"./","scope":"./","display":"standalone","background_color":"#fbf6ee","theme_color":"#b4532a",
  "icons":[{"src":"icons/icon-180.jpg","sizes":"180x180","type":"image/jpeg"},{"src":"icons/icon-512.jpg","sizes":"512x512","type":"image/jpeg"}]}

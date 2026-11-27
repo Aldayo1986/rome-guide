@@ -1,0 +1,50 @@
+{
+ "id": "banys-arabs",
+ "name": {
+  "en": "The Arab Baths",
+  "es": "Los Baños Árabes"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "name",
+   "title": {
+    "en": "A Bath House for Everyone",
+    "es": "Una casa para bañarse"
+   },
+   "text": {
+    "en": "How do you have a bath? In a tub or a shower, at home. Long ago, many homes had no bathroom. So people went to a bath house. This one is called the Banys Àrabs, the Arab Baths. It was built about eight hundred years ago. Here is a surprise. Arabs did not build it. It copies the style of Arab and Roman baths, so it got the name. People washed here and chatted with neighbours. What would you talk about while having a bath with friends?",
+    "es": "¿Cómo te bañas tú? En la bañera o en la ducha, en casa. Hace mucho, en muchas casas no había cuarto de baño. Así que la gente iba a una casa de baños. Esta se llama Banys Àrabs, los Baños Árabes. Se construyó hace unos ochocientos años. Aquí va una sorpresa. No la construyeron los árabes. Copia el estilo de los baños árabes y romanos, y de ahí el nombre. La gente se lavaba y charlaba con los vecinos. ¿De qué hablarías tú en un baño con amigos?"
+   },
+   "photo": "Banys Arabs Girona building"
+  },
+  {
+   "id": "columns",
+   "title": {
+    "en": "The Little Pool With Columns",
+    "es": "El estanque de las columnitas"
+   },
+   "text": {
+    "en": "Go into the first room and look in the middle. There is a pool with eight sides. Around it stand thin columns, in a circle shape. Above them, a little tower lets the light in. This room was for taking off clothes and resting. Count the columns. Then look at the tops of them. Each one has carvings. Can you find leaves or animals? Choose the carving you like best. Why do you think someone decorated a place where people took off their socks?",
+    "es": "Entra en la primera sala y mira en el centro. Hay un estanque de ocho lados. Alrededor se alzan unas columnas finas, formando un corro. Encima, una torrecita deja entrar la luz. Esta sala servía para desvestirse y descansar. Cuenta las columnas. Después mira sus remates de arriba. Cada uno tiene tallas. ¿Ves hojas o animales? Elige la talla que más te guste. ¿Por qué crees que adornaron un sitio donde la gente se quitaba los calcetines?"
+   },
+   "photo": "Banys Arabs Girona columns pool lantern"
+  },
+  {
+   "id": "rooms",
+   "title": {
+    "en": "Cold, Warm and Hot",
+    "es": "Frío, templado y caliente"
+   },
+   "text": {
+    "en": "The bath house had different rooms, one after another. One was cold. One was warm. One was very hot, and steamy. The floor of the hot room was heated from underneath by a fire. Hot air moved below people's feet. A grown-up needed to keep the fire going all day. Walk from room to room and guess which was which. Look for the arched roofs. Pretend you feel the cold, then the warm, then the hot. Which room would you stay in longest?",
+    "es": "La casa de baños tenía varias salas, una tras otra. Una era fría. Otra, templada. Y otra, muy caliente y llena de vapor. El suelo de la sala caliente se calentaba por debajo con un fuego. El aire caliente pasaba bajo los pies. Alguien tenía que cuidar el fuego todo el día. Ve de sala en sala y adivina cuál era cada una. Busca los techos en forma de arco. Haz como que sientes frío, luego calorcito y luego mucho calor. ¿En qué sala te quedarías más?"
+   },
+   "photo": "Banys Arabs Girona caldarium room"
+  }
+ ],
+ "sources": [
+  "https://www.banysarabs.cat/en/",
+  "https://www.getyourguide.com/banys-arabs-l134962/"
+ ]
+}

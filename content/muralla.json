@@ -1,0 +1,50 @@
+{
+ "id": "muralla",
+ "name": {
+  "en": "The City Walls",
+  "es": "El Paseo de la Muralla"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "climb",
+   "title": {
+    "en": "Walking on Top of a Wall",
+    "es": "Pasear por encima de un muro"
+   },
+   "text": {
+    "en": "Have you ever walked on top of a wall? Here you can, safely, with a grown-up. These are the walls of Girona. Long ago, cities built walls to keep out people who wanted to attack. Romans started the first ones about two thousand years ago. Later, people made them longer and stronger. Now the path is a promenade, a place for strolling. Put your hand on the stones. Are they warm or cold? Imagine you are a guard on duty. What would you be watching for?",
+    "es": "¿Alguna vez has caminado por encima de un muro? Aquí puedes, con cuidado y acompañado. Son las murallas de Girona. Antiguamente, las ciudades hacían murallas para protegerse de los ataques. Los romanos empezaron las primeras hace unos dos mil años. Más tarde, la gente las alargó y las hizo más fuertes. Ahora por arriba hay un paseo. Pon la mano en las piedras. ¿Están calientes o frías? Imagina que eres un guardia de servicio. ¿Qué estarías vigilando?"
+   },
+   "photo": "Passeig de la Muralla Girona walls stairs"
+  },
+  {
+   "id": "towers",
+   "title": {
+    "en": "Up the Towers",
+    "es": "Arriba en las torres"
+   },
+   "text": {
+    "en": "Look ahead for a round or square tower on the wall. Some of them have stairs you can climb. Towers let guards see very far. From the top they could spot visitors long before they arrived. Climb slowly and hold the rail. At the top, turn all the way round. Can you find the Cathedral? Can you find the tower of Sant Feliu, with its flat top? Now look for your own neighbourhood. In which direction is home? Point to it and wave.",
+    "es": "Busca delante una torre redonda o cuadrada en la muralla. Algunas tienen escaleras para subir. Desde las torres, los guardias veían muy lejos. Descubrían a los visitantes mucho antes de que llegaran. Sube despacio y agárrate a la barandilla. Arriba, da una vuelta completa. ¿Encuentras la Catedral? ¿Y la torre de Sant Feliu, con su cabeza plana? Ahora busca tu barrio. ¿Hacia dónde está tu casa? Señálalo con el dedo y saluda bien fuerte."
+   },
+   "photo": "Girona city wall tower viewpoint"
+  },
+  {
+   "id": "far",
+   "title": {
+    "en": "As Far as the Mountains",
+    "es": "Hasta las montañas"
+   },
+   "text": {
+    "en": "Find a good place to look out over the roofs. Rest for a moment and use your explorer eyes. Look at the tiles, chimneys and church towers. Then look beyond the city. Green hills sit around Girona. On a very clear day, you can see far mountains called the Pyrenees. Sometimes they have snow on top. Can you see them today? If not, why not? Perhaps clouds are in the way. Choose the furthest thing you can see. What do you think is behind it?",
+    "es": "Busca un buen sitio para mirar por encima de los tejados. Descansa un momento y pon ojos de explorador. Mira las tejas, las chimeneas y las torres. Después mira más allá de la ciudad. Alrededor de Girona hay colinas verdes. En días muy claros se ven a lo lejos los Pirineos. A veces tienen nieve en lo alto. ¿Los ves hoy? Si no, ¿por qué será? Quizá las nubes los tapan. Elige lo más lejano que veas. ¿Qué crees que hay detrás?"
+   },
+   "photo": "View from Girona walls cathedral mountains"
+  }
+ ],
+ "sources": [
+  "https://eurocityguide.com/spain/girona-old-town-guide",
+  "https://www.findingtheuniverse.com/things-to-do-in-girona-spain-costa-brava/"
+ ]
+}

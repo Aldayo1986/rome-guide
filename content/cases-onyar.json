@@ -1,0 +1,50 @@
+{
+ "id": "cases-onyar",
+ "name": {
+  "en": "The Houses on the River",
+  "es": "Las casas del Onyar"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "colours",
+   "title": {
+    "en": "The Colour Hunt",
+    "es": "A la caza de colores"
+   },
+   "text": {
+    "en": "Look at the tall houses standing right at the edge of the river. They are the Cases de l'Onyar, the Onyar houses. Together they look like a box of crayons. Yellow, orange, red, brown and more. Let us hunt colours. Can you find a yellow house? Now a red one. Now one that is nearly pink. About forty years ago, the houses were fixed up and repainted. Artists helped choose the colours. If one house were yours, which colour would you pick? Point to your favourite.",
+    "es": "Mira las casas altas que se levantan al borde mismo del río. Son las Cases de l'Onyar, las casas del Onyar. Juntas parecen una caja de lápices de colores. Amarillo, naranja, rojo, marrón y más. Vamos a cazar colores. ¿Encuentras una casa amarilla? Ahora una roja. Ahora una casi rosa. Hace unos cuarenta años, arreglaron las casas y las volvieron a pintar. Unos artistas ayudaron a elegir los colores. Si una casa fuera tuya, ¿qué color escogerías? Señala tu favorita."
+   },
+   "photo": "Cases de l'Onyar Girona colourful houses"
+  },
+  {
+   "id": "windows",
+   "title": {
+    "en": "Who Is at the Window?",
+    "es": "¿Quién está en la ventana?"
+   },
+   "text": {
+    "en": "These houses are not a toy town. Real people live in many of them. Look at the windows and balconies. Are the shutters open or closed? Can you spot clothes hanging out to dry? Or a plant in a pot? Maybe even a cat looking down. No two houses are exactly alike. Some are thin, some are wide, some are very tall. Find the thinnest house you can see. Then find the tallest. Now invent a person who lives behind one window. What are they having for dinner?",
+    "es": "Estas casas no son de juguete. En muchas vive gente de verdad. Mira las ventanas y los balcones. ¿Las persianas están abiertas o cerradas? ¿Ves ropa tendida? ¿O una maceta con una planta? Quizá hasta un gato mirando hacia abajo. No hay dos casas exactamente iguales. Unas son delgadas, otras anchas y otras muy altas. Busca la casa más delgada que veas. Luego busca la más alta. Ahora inventa quién vive detrás de una ventana. ¿Qué va a cenar hoy?"
+   },
+   "photo": "Onyar houses windows balconies laundry Girona"
+  },
+  {
+   "id": "mirror",
+   "title": {
+    "en": "The Upside Down City",
+    "es": "La ciudad al revés"
+   },
+   "text": {
+    "en": "Now do not look at the houses. Look at the water under them. Can you see them again, upside down? The river is working like a mirror. This is called a reflection. When the water is still, the picture is clear. When the wind blows or a duck swims by, it wobbles. Long ago, houses here grew up close against the old city wall. They have changed many times since. Wait for the water to move. Which colour wobbles the most? Try to wobble your own body just like it.",
+    "es": "Ahora no mires las casas. Mira el agua que tienen debajo. ¿Las ves otra vez, pero al revés? El río está haciendo de espejo. Eso se llama reflejo. Cuando el agua está quieta, el dibujo se ve claro. Cuando sopla el viento o pasa un pato, tiembla. Hace mucho, aquí las casas crecieron pegadas a la antigua muralla. Desde entonces han cambiado muchas veces. Espera a que el agua se mueva. ¿Qué color tiembla más? Intenta temblar con el cuerpo igual que él."
+   },
+   "photo": "Girona Onyar houses reflection water"
+  }
+ ],
+ "sources": [
+  "https://ca.wikipedia.org/wiki/Cases_de_l'Onyar",
+  "https://www.catalunya.com/cases-de-lonyar-17-16003-14387?language=ca"
+ ]
+}

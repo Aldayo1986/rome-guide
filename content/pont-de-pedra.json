@@ -1,0 +1,50 @@
+{
+ "id": "pont-de-pedra",
+ "name": {
+  "en": "The Stone Bridge",
+  "es": "El Pont de Pedra"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "arches",
+   "title": {
+    "en": "Three Big Jumps",
+    "es": "Tres grandes saltos"
+   },
+   "text": {
+    "en": "You know this bridge: the Pont de Pedra. Pont de Pedra means Stone Bridge in Catalan. It crosses the river Onyar. Go to a spot where you can see its side. The bridge makes three wide, flat jumps over the water. Each curve is called an arch. Count them! The arches rest on two thick feet standing in the river. Those feet have rounded noses. That helps the water slide past them. Make an arch with your arms. Can your grown-up walk their fingers across it?",
+    "es": "Tú conoces este puente: el Pont de Pedra. Pont de Pedra significa Puente de Piedra en catalán. Cruza el río Onyar. Ve a un sitio desde donde veas su costado. El puente da tres saltos anchos y chatos sobre el agua. Cada curva se llama arco. ¡Cuéntalos! Los arcos se apoyan en dos pies gruesos metidos en el río. Esos pies tienen narices redondeadas. Así el agua resbala al pasar. Haz un arco con los brazos. ¿Puede la persona mayor cruzarlo con los dedos?"
+   },
+   "photo": "Pont de Pedra Girona Onyar"
+  },
+  {
+   "id": "old",
+   "title": {
+    "en": "A Birthday Written in Stone",
+    "es": "Un cumpleaños escrito en piedra"
+   },
+   "text": {
+    "en": "How old is this bridge? It has a clue written on it. Builders worked on it for about six years. It opened in the year eighteen fifty-six, in June. It is also called Isabel the Second's bridge, after a queen of Spain. Before it, another, older bridge crossed here. Go hunting for carved writing on the bridge. Can you find any? This bridge is older than your grandparent's grandparents. Imagine the first day, with people walking across to try it. What would you have worn to the party?",
+    "es": "¿Cuántos años tiene este puente? Lleva una pista escrita encima. Los constructores tardaron unos seis años. Se abrió en junio del año mil ochocientos cincuenta y seis. También se llama puente de Isabel Segunda, por una reina de España. Antes de él, aquí había otro puente más viejo. Sal a cazar letras talladas en el puente. ¿Encuentras alguna? Este puente es más viejo que los abuelos de tus abuelos. Imagina el primer día, con la gente cruzándolo para estrenarlo. ¿Qué te habrías puesto para la fiesta?"
+   },
+   "photo": "Pont de Pedra Girona bridge stone"
+  },
+  {
+   "id": "river",
+   "title": {
+    "en": "Who Lives Under the Bridge",
+    "es": "Quién vive bajo el puente"
+   },
+   "text": {
+    "en": "Stop in the middle and look down into the Onyar. Always hold your grown-up's hand here. Is the water high or low today? Does it move fast or hardly at all? Now look for fish. Big dark shapes sometimes gather near the bridges. Can you see ducks, or other birds with long legs? The river is not the same every day. After heavy rain, it can rise a lot and turn brown. Play river detective. Count three things you can see in the water. Which one surprised you most?",
+    "es": "Párate en el centro y mira el Onyar. Aquí, siempre de la mano de la persona mayor. ¿Hoy el agua está alta o baja? ¿Corre deprisa o casi no se mueve? Ahora busca peces. A veces se juntan sombras grandes y oscuras cerca de los puentes. ¿Ves patos o aves de patas largas? El río no está igual todos los días. Después de mucha lluvia puede subir bastante y ponerse marrón. Juega a ser detective del río. Cuenta tres cosas que veas en el agua. ¿Cuál te ha sorprendido más?"
+   },
+   "photo": "Onyar river fish ducks Girona"
+  }
+ ],
+ "sources": [
+  "https://www.pedresdegirona.com/separata_pont_pedra_3.htm",
+  "https://www.poblesdecatalunya.cat/element.php?e=19183"
+ ]
+}

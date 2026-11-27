@@ -1,0 +1,15 @@
+{
+ "checked_by": "NVIDIA",
+ "notes": [
+  {
+   "section": "colours",
+   "problem": "Wrong city for a Rome audio guide: the Cases de l'Onyar / Casas del Onyar stand on the Onyar river in Girona, Catalonia, not in Rome (the Onyar is a Spanish river in Girona). Also, the claim that the houses were fixed up and repainted about forty years ago, with artists choosing the colours, could not be confirmed, web search found no sources for it.",
+   "evidence": "https://en.wikipedia.org/wiki/Onyar"
+  },
+  {
+   "section": "mirror",
+   "problem": "The claim that the houses long ago grew up close against the old city wall could not be confirmed, web search found no sources for it.",
+   "evidence": ""
+  }
+ ]
+}

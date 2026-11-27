@@ -1,0 +1,50 @@
+{
+ "id": "pont-eiffel",
+ "name": {
+  "en": "The Eiffel Bridge",
+  "es": "El Puente Eiffel"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "red",
+   "title": {
+    "en": "The Red Cage Bridge",
+    "es": "La jaula roja"
+   },
+   "text": {
+    "en": "Here is a bridge you cannot miss. It is bright red! It looks a little like a long metal cage you can walk through. Its real name is Pont de les Peixateries Velles. That means the Old Fish Shops Bridge. Most people call it the Eiffel bridge. It is made of iron, not stone. Look at the sides. Strips of metal cross each other again and again. They make the shape of an X. Can you find ten of them? Make an X with your two arms.",
+    "es": "Este puente no te lo puedes perder. ¡Es rojo brillante! Parece una jaula larga de metal por la que se puede pasear. Su nombre de verdad es Pont de les Peixateries Velles. Significa puente de las Pescaderías Viejas. Casi todo el mundo lo llama el puente Eiffel. Está hecho de hierro, no de piedra. Mira los lados. Unas tiras de metal se cruzan una y otra vez. Forman una letra equis. ¿Puedes encontrar diez? Haz una equis con tus dos brazos."
+   },
+   "photo": "Eiffel bridge Girona red"
+  },
+  {
+   "id": "eiffel",
+   "title": {
+    "en": "The Man and His Tower",
+    "es": "El señor y su torre"
+   },
+   "text": {
+    "en": "Why is it called Eiffel? Because the company of a man called Gustave Eiffel built it. Have you heard of the Eiffel Tower in Paris? It is the same Eiffel! This bridge came first. It was built here in about eighteen seventy-seven. The tower in Paris came more than ten years later. So Girona had its Eiffel before Paris had its famous tower. Look for the round metal bumps, called rivets. They hold the pieces together, like strong buttons. How many can you count on one piece?",
+    "es": "¿Por qué se llama Eiffel? Porque lo construyó la empresa de un señor llamado Gustave Eiffel. ¿Has oído hablar de la Torre Eiffel de París? ¡Es el mismo Eiffel! Este puente llegó primero. Se construyó aquí hacia mil ochocientos setenta y siete. La torre de París llegó más de diez años después. Así que Girona tuvo su Eiffel antes que París su famosa torre. Busca los bultitos redondos de metal, llamados remaches. Sujetan las piezas como botones muy fuertes. ¿Cuántos cuentas en una sola pieza?"
+   },
+   "photo": "Eiffel bridge Girona structure rivets"
+  },
+  {
+   "id": "window",
+   "title": {
+    "en": "A Window on the River",
+    "es": "Una ventana al río"
+   },
+   "text": {
+    "en": "Walk to the middle and peek between the red bars. Each gap is like a little window. Choose your favourite window and look through it. What can you see? Coloured houses? The river? Maybe the big church tower far away. Now try another window. The picture changes! The floor and the sides are a good place to listen, too. What sounds do bikes and feet make when they cross? Close your eyes and count five sounds. Which one is the loudest?",
+    "es": "Ve hasta el centro y asómate entre los barrotes rojos. Cada hueco es como una ventanita. Elige tu ventana favorita y mira por ella. ¿Qué ves? ¿Casas de colores? ¿El río? Quizá la gran torre de una iglesia a lo lejos. Ahora prueba otra ventana. ¡El cuadro cambia! Este puente también es un buen sitio para escuchar. ¿Qué ruidos hacen las bicis y los pies al cruzar? Cierra los ojos y cuenta cinco sonidos. ¿Cuál suena más fuerte?"
+   },
+   "photo": "View from Eiffel bridge Girona houses cathedral"
+  }
+ ],
+ "sources": [
+  "https://www.girona.cat/sgdap/101fotos/eng/fitxa.php?reg=63209",
+  "https://www.atlasobscura.com/places/eiffel-bridge"
+ ]
+}

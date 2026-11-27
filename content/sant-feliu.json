@@ -1,0 +1,62 @@
+{
+ "id": "sant-feliu",
+ "name": {
+  "en": "Sant Feliu",
+  "es": "Sant Feliu"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "tower",
+   "title": {
+    "en": "The Tower Without a Tip",
+    "es": "La torre sin punta"
+   },
+   "text": {
+    "en": "Look up at the tall bell tower of Sant Feliu. Something is different about its top. Can you tell what is missing? It has no sharp point! Once, the tower was meant to end higher. In fifteen eighty-one, lightning struck it and broke off the tip. When people repaired it, they left it flat. Now you can recognise it from far away. Draw the shape of the tower in the air. Then draw the pointed tip you think it had. Can you also spot a second tower in the city?",
+    "es": "Mira el campanario alto de Sant Feliu. Arriba tiene algo especial. ¿Sabes qué le falta? ¡No termina en punta afilada! La torre iba a acabar más arriba. En mil quinientos ochenta y uno, la golpeó un rayo. Le rompió la punta. Al arreglarla, la dejaron plana. Ahora se reconoce desde muy lejos. Dibuja la forma de la torre en el aire. Después dibuja la punta que crees que tenía. ¿Ves también otra torre en la ciudad?"
+   },
+   "photo": "Sant Feliu Girona bell tower"
+  },
+  {
+   "id": "flies",
+   "title": {
+    "en": "The Story of the Flies",
+    "es": "El cuento de las moscas"
+   },
+   "text": {
+    "en": "Do you like flies? In Girona there is a famous story about them. Long ago, a French army came to take over the city. Inside Sant Feliu, people kept the resting place of Sant Narcís. The story says a cloud of flies came out of it. They buzzed and bit until the soldiers ran away! Girona was glad. Sant Narcís became very special to the city. That is why there is a big festival for him every autumn. Buzz like a fly. Can you chase your grown-up away?",
+    "es": "¿Te gustan las moscas? En Girona hay una historia muy famosa sobre ellas. Hace mucho, un ejército francés vino a apoderarse de la ciudad. En Sant Feliu se guardaba el sepulcro de Sant Narcís. Cuenta la historia que de allí salió una nube de moscas. ¡Zumbaron y picaron hasta que los soldados huyeron! Girona se puso muy contenta. Sant Narcís pasó a ser muy especial para la ciudad. Por eso cada otoño hay una gran fiesta en su honor. Zumba como una mosca. ¿Consigues espantar a la persona mayor?"
+   },
+   "photo": "Sant Feliu Girona Sant Narcis chapel"
+  },
+  {
+   "id": "stones",
+   "title": {
+    "en": "Pictures Older Than the Church",
+    "es": "Dibujos más viejos que la iglesia"
+   },
+   "text": {
+    "en": "Go inside and look on the walls near the main altar. You will find long stone boxes covered with carved pictures. Romans made them, about one thousand seven hundred years ago. So they are older than the church around them! Long ago, they were used as resting places. People thought the carvings were so good that they kept them. Look for horses, people and animals running. One of them shows a hunt. Choose one figure and copy how it stands. Where do you think it is going?",
+    "es": "Entra y busca en las paredes cercanas al altar mayor. Hay unas cajas largas de piedra llenas de dibujos tallados. Las hicieron los romanos hace unos mil setecientos años. ¡Son más viejas que la iglesia que las rodea! Antiguamente servían como lugar de descanso. A la gente le gustaron tanto los relieves que los conservó. Busca caballos, personas y animales corriendo. Una de ellas muestra una cacería. Elige una figura y copia su postura. ¿Adónde crees que va?"
+   },
+   "photo": "Sant Feliu Girona Roman sarcophagi"
+  },
+  {
+   "id": "old-church",
+   "title": {
+    "en": "Girona's Big Church From Long Ago",
+    "es": "La gran iglesia de antes"
+   },
+   "text": {
+    "en": "Long ago, Sant Feliu was the main church. The Cathedral took that job later. It stands just outside where the old city walls and gate were. It is called a basilica, an honour given to special churches. Look at the front of the building and then at the tower. Different parts were built in different times, like adding pieces to a toy set. Can you find stones of different colours? Can you find a round window? Which part do you think looks the oldest? Explain why to your grown-up.",
+    "es": "Hace mucho, Sant Feliu era la iglesia principal. Después lo fue la Catedral. Está justo fuera de donde se hallaban la vieja muralla y su puerta. Se la llama basílica, un honor que reciben iglesias especiales. Mira la fachada y después la torre. Cada parte se hizo en una época, como al añadir piezas a un juego. ¿Ves piedras de colores distintos? ¿Encuentras una ventana redonda? ¿Qué parte te parece la más antigua? Explícale a la persona mayor por qué."
+   },
+   "photo": "Basilica Sant Feliu Girona facade"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Church_of_St._Felix,_Girona",
+  "https://cdn.girona.cat/sgdap/sgdapdocs/ConfAMGi_2021_Freixas.pdf"
+ ]
+}

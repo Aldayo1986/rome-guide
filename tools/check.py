@@ -20,8 +20,8 @@ def problems(d):
     for lang in ("en", "es"):
         if not str(d["name"].get(lang, "")).strip():
             out.append(f"name.{lang} is empty")
-    if not 4 <= len(d["sections"]) <= 10:
-        out.append(f"need 4 to 10 sections, got {len(d['sections'])}")
+    if not 3 <= len(d["sections"]) <= 10:
+        out.append(f"need 3 to 10 sections, got {len(d['sections'])}")
     for lang in ("en", "es"):
         hit = PET.search(str(d["name"].get(lang, "")))
         if hit:

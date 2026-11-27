@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.expanduser("~/scout-project"))
 import scout_core as core        # noqa: E402,F401  (sets up keys and tools)
 import scout_engines as engines  # noqa: E402
 
-SYSTEM = """You are a strict fact checker and editor for a Rome audio guide for a six-year-old (English and Spanish from Spain).
+SYSTEM = """You are a strict fact checker and editor for a city audio guide (Rome or Girona) for a six-year-old (English and Spanish from Spain).
 Use web_search to check the factual claims. Report ONLY real problems:
 - a claim that is false, doubtful, or that you could not confirm (say what the sources say);
 - something the child is asked to look at that a visitor cannot actually see there;

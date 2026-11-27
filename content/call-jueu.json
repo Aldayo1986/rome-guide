@@ -1,0 +1,50 @@
+{
+ "id": "call-jueu",
+ "name": {
+  "en": "The Jewish Quarter",
+  "es": "El Call Jueu"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "maze",
+   "title": {
+    "en": "The Stone Maze",
+    "es": "El laberinto de piedra"
+   },
+   "text": {
+    "en": "Come into the narrow lanes. This neighbourhood is called the Call. It was the Jewish quarter of Girona. Jewish families lived here for hundreds of years. The lanes twist, climb and turn like a maze. Stand in a very narrow spot and stretch out your arms. Can you touch both walls? Look up and find the thin strip of sky. Now go up some steps and count them. Imagine children running here long ago, taking bread home. Which way would you choose at the next corner?",
+    "es": "Entra en las callejuelas estrechas. Este barrio se llama el Call. Fue el barrio judío de Girona. Las familias judías vivieron aquí durante cientos de años. Los callejones se retuercen, suben y giran como un laberinto. Ponte en un sitio muy estrecho y abre los brazos. ¿Tocas las dos paredes? Mira arriba y busca la tira fina de cielo. Ahora sube unos escalones y cuéntalos. Imagina a niños corriendo por aquí hace mucho, llevando pan a casa. ¿Qué camino elegirías en la próxima esquina?"
+   },
+   "photo": "Call Jueu Girona narrow street stairs"
+  },
+  {
+   "id": "doors",
+   "title": {
+    "en": "The Little Mark by the Door",
+    "es": "La marquita de la puerta"
+   },
+   "text": {
+    "en": "Look carefully at old stone door frames. Some have a small slot cut into one side, at about a grown-up's shoulder. What could it be? Jewish homes often keep a tiny case there, called a mezuzah. Inside is a little scroll with holy words. People may touch it as they go in and out. The cases are gone from the old doorways, but some marks remain. Go on a gentle hunt and do not touch private doors. Can you find a slot? What do you keep by your own door?",
+    "es": "Mira bien los marcos de piedra de las puertas antiguas. Alguno tiene una ranura pequeña en un lado, a la altura del hombro. ¿Qué será? En las casas judías suele haber ahí una cajita llamada mezuzá. Dentro lleva un pergamino con palabras sagradas. Al entrar y salir, la gente puede tocarla. Las cajitas ya no están en las puertas antiguas, pero quedan algunas marcas. Búscalas con respeto y sin molestar. ¿Encuentras una ranura? ¿Qué tienes tú junto a la puerta de casa?"
+   },
+   "photo": "Girona Jewish quarter door mezuzah"
+  },
+  {
+   "id": "goodbye",
+   "title": {
+    "en": "A Story to Remember",
+    "es": "Una historia para recordar"
+   },
+   "text": {
+    "en": "Find Carrer de la Força. A museum there tells about Girona's Jewish families. It stands where a synagogue once was. A synagogue is where Jewish people pray and meet. In fourteen ninety-two, the rulers made a very unfair rule. Jewish people had to change their religion or leave the country. Many families left their homes behind. The city remembers them here. In the courtyard, look for a star with six points. Can you count them? What would you take with you if you moved far away?",
+    "es": "Busca el Carrer de la Força. Allí un museo habla de las familias judías. Está donde antes hubo una sinagoga. Una sinagoga es donde los judíos rezan y se reúnen. En mil cuatrocientos noventa y dos, los reyes dictaron una norma muy injusta. Los judíos debían cambiar de religión o irse del país. Muchas familias dejaron atrás sus casas. La ciudad las recuerda aquí. En el patio, busca una estrella de seis puntas. ¿Puedes contarlas? ¿Qué te llevarías si te fueras a vivir muy lejos?"
+   },
+   "photo": "Museu d'Historia dels Jueus Girona courtyard star"
+  }
+ ],
+ "sources": [
+  "https://wonderfulwanderings.com/girona-photo-essay/",
+  "https://www.findingtheuniverse.com/things-to-do-in-girona-spain-costa-brava/"
+ ]
+}

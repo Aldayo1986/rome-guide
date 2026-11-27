@@ -1,7 +1,767 @@
 {
+ "cities": [
+  {
+   "id": "girona",
+   "name": {
+    "en": "Girona",
+    "es": "Girona"
+   },
+   "image": "images/cases-onyar/colours.jpg?v=cb172c4bd8"
+  },
+  {
+   "id": "rome",
+   "name": {
+    "en": "Rome",
+    "es": "Roma"
+   },
+   "image": "images/colosseum/welcome.jpg?v=919966db24"
+  }
+ ],
  "places": [
   {
+   "id": "pont-de-pedra",
+   "city": "girona",
+   "name": {
+    "en": "The Stone Bridge",
+    "es": "El Pont de Pedra"
+   },
+   "image": "images/pont-de-pedra/arches.jpg?v=06e8694712",
+   "sections": [
+    {
+     "id": "arches",
+     "title": {
+      "en": "Three Big Jumps",
+      "es": "Tres grandes saltos"
+     },
+     "text": {
+      "en": "You know this bridge: the Pont de Pedra. Pont de Pedra means Stone Bridge in Catalan. It crosses the river Onyar. Go to a spot where you can see its side. The bridge makes three wide, flat jumps over the water. Each curve is called an arch. Count them! The arches rest on two thick feet standing in the river. Those feet have rounded noses. That helps the water slide past them. Make an arch with your arms. Can your grown-up walk their fingers across it?",
+      "es": "Tú conoces este puente: el Pont de Pedra. Pont de Pedra significa Puente de Piedra en catalán. Cruza el río Onyar. Ve a un sitio desde donde veas su costado. El puente da tres saltos anchos y chatos sobre el agua. Cada curva se llama arco. ¡Cuéntalos! Los arcos se apoyan en dos pies gruesos metidos en el río. Esos pies tienen narices redondeadas. Así el agua resbala al pasar. Haz un arco con los brazos. ¿Puede la persona mayor cruzarlo con los dedos?"
+     },
+     "image": "images/pont-de-pedra/arches.jpg?v=06e8694712",
+     "audio": {
+      "en": "audio/pont-de-pedra/arches.en.mp3?v=f73247d903",
+      "es": "audio/pont-de-pedra/arches.es.mp3?v=ee02e69554"
+     }
+    },
+    {
+     "id": "old",
+     "title": {
+      "en": "A Birthday Written in Stone",
+      "es": "Un cumpleaños escrito en piedra"
+     },
+     "text": {
+      "en": "How old is this bridge? It has a clue written on it. Builders worked on it for about six years. It opened in the year eighteen fifty-six, in June. It is also called Isabel the Second's bridge, after a queen of Spain. Before it, another, older bridge crossed here. Go hunting for carved writing on the bridge. Can you find any? This bridge is older than your grandparent's grandparents. Imagine the first day, with people walking across to try it. What would you have worn to the party?",
+      "es": "¿Cuántos años tiene este puente? Lleva una pista escrita encima. Los constructores tardaron unos seis años. Se abrió en junio del año mil ochocientos cincuenta y seis. También se llama puente de Isabel Segunda, por una reina de España. Antes de él, aquí había otro puente más viejo. Sal a cazar letras talladas en el puente. ¿Encuentras alguna? Este puente es más viejo que los abuelos de tus abuelos. Imagina el primer día, con la gente cruzándolo para estrenarlo. ¿Qué te habrías puesto para la fiesta?"
+     },
+     "image": "images/pont-de-pedra/old.jpg?v=e5a84b151c",
+     "audio": {
+      "en": "audio/pont-de-pedra/old.en.mp3?v=146d8aa415",
+      "es": "audio/pont-de-pedra/old.es.mp3?v=be27015b4f"
+     }
+    },
+    {
+     "id": "river",
+     "title": {
+      "en": "Who Lives Under the Bridge",
+      "es": "Quién vive bajo el puente"
+     },
+     "text": {
+      "en": "Stop in the middle and look down into the Onyar. Always hold your grown-up's hand here. Is the water high or low today? Does it move fast or hardly at all? Now look for fish. Big dark shapes sometimes gather near the bridges. Can you see ducks, or other birds with long legs? The river is not the same every day. After heavy rain, it can rise a lot and turn brown. Play river detective. Count three things you can see in the water. Which one surprised you most?",
+      "es": "Párate en el centro y mira el Onyar. Aquí, siempre de la mano de la persona mayor. ¿Hoy el agua está alta o baja? ¿Corre deprisa o casi no se mueve? Ahora busca peces. A veces se juntan sombras grandes y oscuras cerca de los puentes. ¿Ves patos o aves de patas largas? El río no está igual todos los días. Después de mucha lluvia puede subir bastante y ponerse marrón. Juega a ser detective del río. Cuenta tres cosas que veas en el agua. ¿Cuál te ha sorprendido más?"
+     },
+     "image": "images/pont-de-pedra/river.jpg?v=414fcc1818",
+     "audio": {
+      "en": "audio/pont-de-pedra/river.en.mp3?v=5451052898",
+      "es": "audio/pont-de-pedra/river.es.mp3?v=dce7d670fe"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.pedresdegirona.com/separata_pont_pedra_3.htm",
+    "https://www.poblesdecatalunya.cat/element.php?e=19183"
+   ]
+  },
+  {
+   "id": "pont-eiffel",
+   "city": "girona",
+   "name": {
+    "en": "The Eiffel Bridge",
+    "es": "El Puente Eiffel"
+   },
+   "image": "images/pont-eiffel/red.jpg?v=6631509a98",
+   "sections": [
+    {
+     "id": "red",
+     "title": {
+      "en": "The Red Cage Bridge",
+      "es": "La jaula roja"
+     },
+     "text": {
+      "en": "Here is a bridge you cannot miss. It is bright red! It looks a little like a long metal cage you can walk through. Its real name is Pont de les Peixateries Velles. That means the Old Fish Shops Bridge. Most people call it the Eiffel bridge. It is made of iron, not stone. Look at the sides. Strips of metal cross each other again and again. They make the shape of an X. Can you find ten of them? Make an X with your two arms.",
+      "es": "Este puente no te lo puedes perder. ¡Es rojo brillante! Parece una jaula larga de metal por la que se puede pasear. Su nombre de verdad es Pont de les Peixateries Velles. Significa puente de las Pescaderías Viejas. Casi todo el mundo lo llama el puente Eiffel. Está hecho de hierro, no de piedra. Mira los lados. Unas tiras de metal se cruzan una y otra vez. Forman una letra equis. ¿Puedes encontrar diez? Haz una equis con tus dos brazos."
+     },
+     "image": "images/pont-eiffel/red.jpg?v=6631509a98",
+     "audio": {
+      "en": "audio/pont-eiffel/red.en.mp3?v=ffa46d2ead",
+      "es": "audio/pont-eiffel/red.es.mp3?v=8e002d36bc"
+     }
+    },
+    {
+     "id": "eiffel",
+     "title": {
+      "en": "The Man and His Tower",
+      "es": "El señor y su torre"
+     },
+     "text": {
+      "en": "Why is it called Eiffel? Because the company of a man called Gustave Eiffel built it. Have you heard of the Eiffel Tower in Paris? It is the same Eiffel! This bridge came first. It was built here in about eighteen seventy-seven. The tower in Paris came more than ten years later. So Girona had its Eiffel before Paris had its famous tower. Look for the round metal bumps, called rivets. They hold the pieces together, like strong buttons. How many can you count on one piece?",
+      "es": "¿Por qué se llama Eiffel? Porque lo construyó la empresa de un señor llamado Gustave Eiffel. ¿Has oído hablar de la Torre Eiffel de París? ¡Es el mismo Eiffel! Este puente llegó primero. Se construyó aquí hacia mil ochocientos setenta y siete. La torre de París llegó más de diez años después. Así que Girona tuvo su Eiffel antes que París su famosa torre. Busca los bultitos redondos de metal, llamados remaches. Sujetan las piezas como botones muy fuertes. ¿Cuántos cuentas en una sola pieza?"
+     },
+     "image": "images/pont-eiffel/eiffel.jpg?v=5605d98497",
+     "audio": {
+      "en": "audio/pont-eiffel/eiffel.en.mp3?v=444cb671be",
+      "es": "audio/pont-eiffel/eiffel.es.mp3?v=7302e584a5"
+     }
+    },
+    {
+     "id": "window",
+     "title": {
+      "en": "A Window on the River",
+      "es": "Una ventana al río"
+     },
+     "text": {
+      "en": "Walk to the middle and peek between the red bars. Each gap is like a little window. Choose your favourite window and look through it. What can you see? Coloured houses? The river? Maybe the big church tower far away. Now try another window. The picture changes! The floor and the sides are a good place to listen, too. What sounds do bikes and feet make when they cross? Close your eyes and count five sounds. Which one is the loudest?",
+      "es": "Ve hasta el centro y asómate entre los barrotes rojos. Cada hueco es como una ventanita. Elige tu ventana favorita y mira por ella. ¿Qué ves? ¿Casas de colores? ¿El río? Quizá la gran torre de una iglesia a lo lejos. Ahora prueba otra ventana. ¡El cuadro cambia! Este puente también es un buen sitio para escuchar. ¿Qué ruidos hacen las bicis y los pies al cruzar? Cierra los ojos y cuenta cinco sonidos. ¿Cuál suena más fuerte?"
+     },
+     "image": "images/pont-eiffel/window.jpg?v=394d7bb92a",
+     "audio": {
+      "en": "audio/pont-eiffel/window.en.mp3?v=c299975d07",
+      "es": "audio/pont-eiffel/window.es.mp3?v=7d5773eca7"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.girona.cat/sgdap/101fotos/eng/fitxa.php?reg=63209",
+    "https://www.atlasobscura.com/places/eiffel-bridge"
+   ]
+  },
+  {
+   "id": "cases-onyar",
+   "city": "girona",
+   "name": {
+    "en": "The Houses on the River",
+    "es": "Las casas del Onyar"
+   },
+   "image": "images/cases-onyar/colours.jpg?v=cb172c4bd8",
+   "sections": [
+    {
+     "id": "colours",
+     "title": {
+      "en": "The Colour Hunt",
+      "es": "A la caza de colores"
+     },
+     "text": {
+      "en": "Look at the tall houses standing right at the edge of the river. They are the Cases de l'Onyar, the Onyar houses. Together they look like a box of crayons. Yellow, orange, red, brown and more. Let us hunt colours. Can you find a yellow house? Now a red one. Now one that is nearly pink. About forty years ago, the houses were fixed up and repainted. Artists helped choose the colours. If one house were yours, which colour would you pick? Point to your favourite.",
+      "es": "Mira las casas altas que se levantan al borde mismo del río. Son las Cases de l'Onyar, las casas del Onyar. Juntas parecen una caja de lápices de colores. Amarillo, naranja, rojo, marrón y más. Vamos a cazar colores. ¿Encuentras una casa amarilla? Ahora una roja. Ahora una casi rosa. Hace unos cuarenta años, arreglaron las casas y las volvieron a pintar. Unos artistas ayudaron a elegir los colores. Si una casa fuera tuya, ¿qué color escogerías? Señala tu favorita."
+     },
+     "image": "images/cases-onyar/colours.jpg?v=cb172c4bd8",
+     "audio": {
+      "en": "audio/cases-onyar/colours.en.mp3?v=1d14980000",
+      "es": "audio/cases-onyar/colours.es.mp3?v=834f46c009"
+     }
+    },
+    {
+     "id": "windows",
+     "title": {
+      "en": "Who Is at the Window?",
+      "es": "¿Quién está en la ventana?"
+     },
+     "text": {
+      "en": "These houses are not a toy town. Real people live in many of them. Look at the windows and balconies. Are the shutters open or closed? Can you spot clothes hanging out to dry? Or a plant in a pot? Maybe even a cat looking down. No two houses are exactly alike. Some are thin, some are wide, some are very tall. Find the thinnest house you can see. Then find the tallest. Now invent a person who lives behind one window. What are they having for dinner?",
+      "es": "Estas casas no son de juguete. En muchas vive gente de verdad. Mira las ventanas y los balcones. ¿Las persianas están abiertas o cerradas? ¿Ves ropa tendida? ¿O una maceta con una planta? Quizá hasta un gato mirando hacia abajo. No hay dos casas exactamente iguales. Unas son delgadas, otras anchas y otras muy altas. Busca la casa más delgada que veas. Luego busca la más alta. Ahora inventa quién vive detrás de una ventana. ¿Qué va a cenar hoy?"
+     },
+     "image": "images/cases-onyar/windows.jpg?v=09e3f031e8",
+     "audio": {
+      "en": "audio/cases-onyar/windows.en.mp3?v=4d03336e67",
+      "es": "audio/cases-onyar/windows.es.mp3?v=ef5150d108"
+     }
+    },
+    {
+     "id": "mirror",
+     "title": {
+      "en": "The Upside Down City",
+      "es": "La ciudad al revés"
+     },
+     "text": {
+      "en": "Now do not look at the houses. Look at the water under them. Can you see them again, upside down? The river is working like a mirror. This is called a reflection. When the water is still, the picture is clear. When the wind blows or a duck swims by, it wobbles. Long ago, houses here grew up close against the old city wall. They have changed many times since. Wait for the water to move. Which colour wobbles the most? Try to wobble your own body just like it.",
+      "es": "Ahora no mires las casas. Mira el agua que tienen debajo. ¿Las ves otra vez, pero al revés? El río está haciendo de espejo. Eso se llama reflejo. Cuando el agua está quieta, el dibujo se ve claro. Cuando sopla el viento o pasa un pato, tiembla. Hace mucho, aquí las casas crecieron pegadas a la antigua muralla. Desde entonces han cambiado muchas veces. Espera a que el agua se mueva. ¿Qué color tiembla más? Intenta temblar con el cuerpo igual que él."
+     },
+     "image": "images/cases-onyar/mirror.jpg?v=e2f79f214f",
+     "audio": {
+      "en": "audio/cases-onyar/mirror.en.mp3?v=6acaf70dbb",
+      "es": "audio/cases-onyar/mirror.es.mp3?v=c272365091"
+     }
+    }
+   ],
+   "sources": [
+    "https://ca.wikipedia.org/wiki/Cases_de_l'Onyar",
+    "https://www.catalunya.com/cases-de-lonyar-17-16003-14387?language=ca"
+   ]
+  },
+  {
+   "id": "girona-cathedral",
+   "city": "girona",
+   "name": {
+    "en": "Girona Cathedral",
+    "es": "La Catedral de Girona"
+   },
+   "image": "images/girona-cathedral/stairs.jpg?v=4cf07f24c4",
+   "sections": [
+    {
+     "id": "stairs",
+     "title": {
+      "en": "The Giant Staircase",
+      "es": "La escalinata gigante"
+     },
+     "text": {
+      "en": "Ready for a climb? In front of you is the Cathedral of Girona. A cathedral is a very important, very big church. To reach the door, you climb a wide staircase. People say it has about ninety steps. Shall we check? Count as you go. Rest on the flat parts if your legs complain. At the top, turn around. Look how far up you are! Now look at the front wall. It is carved with shapes, statues and a big round window. What number did you reach?",
+      "es": "¿Listos para subir? Delante tienes la Catedral de Girona. Una catedral es una iglesia muy grande y muy importante. Para llegar a la puerta hay que subir una escalinata ancha. Dicen que tiene unos noventa escalones. ¿Lo comprobamos? Cuenta mientras subes. Descansa en los rellanos si tus piernas protestan. Arriba, date la vuelta. ¡Mira qué alto estás! Ahora mira la fachada. Tiene formas talladas, estatuas y una gran ventana redonda. ¿Hasta qué número has llegado?"
+     },
+     "image": "images/girona-cathedral/stairs.jpg?v=4cf07f24c4",
+     "audio": {
+      "en": "audio/girona-cathedral/stairs.en.mp3?v=3906fecc84",
+      "es": "audio/girona-cathedral/stairs.es.mp3?v=3f48f70df2"
+     }
+    },
+    {
+     "id": "nave",
+     "title": {
+      "en": "The Widest Room",
+      "es": "La sala anchísima"
+     },
+     "text": {
+      "en": "Step inside and look at the enormous room in front of you. This part is called the nave. Here is something to be proud of. It is about twenty-three metres wide, with no columns in the middle. That makes it the widest Gothic nave in the world. Gothic is a style with pointed arches and tall windows. Builders long ago argued about whether the roof would hold. It did! Walk across and count your big steps. How many steps wide is it? Look up and find a pointed arch.",
+      "es": "Entra y mira la sala inmensa que tienes delante. Esta parte se llama nave. Aquí hay algo para presumir. Mide unos veintitrés metros de ancho, sin columnas en medio. Por eso es la nave gótica más ancha del mundo. El gótico es un estilo de arcos apuntados y ventanas altas. Hace mucho, los constructores discutieron si el techo aguantaría. ¡Y aguantó! Cruza la nave contando tus pasos más largos. ¿Cuántos pasos mide de ancho? Mira arriba y busca un arco apuntado."
+     },
+     "image": "images/girona-cathedral/nave.jpg?v=f58e4c6445",
+     "audio": {
+      "en": "audio/girona-cathedral/nave.en.mp3?v=3046cf27d1",
+      "es": "audio/girona-cathedral/nave.es.mp3?v=04cc463911"
+     }
+    },
+    {
+     "id": "witch",
+     "title": {
+      "en": "The Witch of the Cathedral",
+      "es": "La bruja de la Catedral"
+     },
+     "text": {
+      "en": "Now for a secret outside. High on a wall, near the old square tower, someone is looking down. It is a gargoyle shaped like a woman. A gargoyle is a stone spout that pours rain water away. Girona tells a story about this one. A witch liked to throw stones at the Cathedral. One day, she was turned into stone herself! Now only clean rain water comes out of her mouth. It is only a legend. Can you find her? Make her face, with your mouth wide open.",
+      "es": "Ahora un secreto de fuera. En lo alto de una pared alguien mira hacia abajo. Está cerca de la vieja torre cuadrada. Es una gárgola con forma de mujer. Una gárgola es un caño de piedra que echa el agua de la lluvia. En Girona cuentan una historia sobre esta. A una bruja le gustaba tirar piedras a la Catedral. ¡Un día, ella misma se convirtió en piedra! Ahora por su boca solo sale agua limpia de lluvia. Es solo una leyenda. ¿La encuentras? Pon su cara, con la boca muy abierta."
+     },
+     "image": "images/girona-cathedral/witch.jpg?v=22c652200c",
+     "audio": {
+      "en": "audio/girona-cathedral/witch.en.mp3?v=99d8e301f2",
+      "es": "audio/girona-cathedral/witch.es.mp3?v=2ff2c031bf"
+     }
+    },
+    {
+     "id": "tapestry",
+     "title": {
+      "en": "The Picture Made With Thread",
+      "es": "El cuadro hecho con hilo"
+     },
+     "text": {
+      "en": "Inside the Cathedral museum there is a very old treasure. It is called the Tapestry of Creation. It is a huge picture sewn with coloured thread. People made it around nine hundred years ago. In the middle there is a circle, like a wheel. Around it are scenes of how the world began, in an old Bible story. There are birds, fish and many other creatures. Search for your favourite animal. Can you find a fish that looks funny? Imagine sewing something so big. How long would you take?",
+      "es": "En el museo de la Catedral hay un tesoro viejísimo. Se llama el Tapiz de la Creación. Es un cuadro enorme cosido con hilos de colores. Se hizo hace unos novecientos años. En el centro hay un círculo, como una rueda. Alrededor hay escenas del comienzo del mundo, según un relato de la Biblia. Hay aves, peces y muchas criaturas más. Busca tu animal favorito. ¿Encuentras un pez con cara graciosa? Imagina coser algo tan grande. ¿Cuánto tardarías tú?"
+     },
+     "image": "images/girona-cathedral/tapestry.jpg?v=34e3e2d9ae",
+     "audio": {
+      "en": "audio/girona-cathedral/tapestry.en.mp3?v=64ae3c5ff3",
+      "es": "audio/girona-cathedral/tapestry.es.mp3?v=85e49467c9"
+     }
+    },
+    {
+     "id": "tower",
+     "title": {
+      "en": "The Old Square Tower",
+      "es": "La torre más vieja"
+     },
+     "text": {
+      "en": "Look for two different towers around the Cathedral. One of them is older, with small windows in rows. It is called Charlemagne's Tower. It belonged to an earlier church that stood here, before this one. So this tower has watched the big church grow up beside it. Building a cathedral took hundreds of years. Many builders started work and never saw it finished. Count the little windows you can see. Are they alone or in pairs? If you built a tower, how many windows would it have?",
+      "es": "Busca dos torres distintas en la Catedral. Una es más antigua y tiene filas de ventanas pequeñas. Se llama la Torre de Carlomagno. Era de una iglesia anterior que estaba aquí, antes de esta. Así que esta torre ha visto crecer a su lado la iglesia grande. Construir la Catedral llevó cientos de años. Muchos constructores empezaron y no la vieron terminada. Cuenta las ventanitas que veas. ¿Están solas o en parejas? Si tú hicieras una torre, ¿cuántas ventanas tendría?"
+     },
+     "image": "images/girona-cathedral/tower.jpg?v=acdafa3b55",
+     "audio": {
+      "en": "audio/girona-cathedral/tower.en.mp3?v=f396e6958c",
+      "es": "audio/girona-cathedral/tower.es.mp3?v=fcb937dd34"
+     }
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Girona_Cathedral",
+    "https://www.catalunyareligio.cat/ca/catedral-girona-joia-gotica-nau-mes-ampla-mon"
+   ]
+  },
+  {
+   "id": "sant-feliu",
+   "city": "girona",
+   "name": {
+    "en": "Sant Feliu",
+    "es": "Sant Feliu"
+   },
+   "image": "images/sant-feliu/tower.jpg?v=dac9d71dfe",
+   "sections": [
+    {
+     "id": "tower",
+     "title": {
+      "en": "The Tower Without a Tip",
+      "es": "La torre sin punta"
+     },
+     "text": {
+      "en": "Look up at the tall bell tower of Sant Feliu. Something is different about its top. Can you tell what is missing? It has no sharp point! Once, the tower was meant to end higher. In fifteen eighty-one, lightning struck it and broke off the tip. When people repaired it, they left it flat. Now you can recognise it from far away. Draw the shape of the tower in the air. Then draw the pointed tip you think it had. Can you also spot a second tower in the city?",
+      "es": "Mira el campanario alto de Sant Feliu. Arriba tiene algo especial. ¿Sabes qué le falta? ¡No termina en punta afilada! La torre iba a acabar más arriba. En mil quinientos ochenta y uno, la golpeó un rayo. Le rompió la punta. Al arreglarla, la dejaron plana. Ahora se reconoce desde muy lejos. Dibuja la forma de la torre en el aire. Después dibuja la punta que crees que tenía. ¿Ves también otra torre en la ciudad?"
+     },
+     "image": "images/sant-feliu/tower.jpg?v=dac9d71dfe",
+     "audio": {
+      "en": "audio/sant-feliu/tower.en.mp3?v=04fe552e48",
+      "es": "audio/sant-feliu/tower.es.mp3?v=bce3a5ba88"
+     }
+    },
+    {
+     "id": "flies",
+     "title": {
+      "en": "The Story of the Flies",
+      "es": "El cuento de las moscas"
+     },
+     "text": {
+      "en": "Do you like flies? In Girona there is a famous story about them. Long ago, a French army came to take over the city. Inside Sant Feliu, people kept the resting place of Sant Narcís. The story says a cloud of flies came out of it. They buzzed and bit until the soldiers ran away! Girona was glad. Sant Narcís became very special to the city. That is why there is a big festival for him every autumn. Buzz like a fly. Can you chase your grown-up away?",
+      "es": "¿Te gustan las moscas? En Girona hay una historia muy famosa sobre ellas. Hace mucho, un ejército francés vino a apoderarse de la ciudad. En Sant Feliu se guardaba el sepulcro de Sant Narcís. Cuenta la historia que de allí salió una nube de moscas. ¡Zumbaron y picaron hasta que los soldados huyeron! Girona se puso muy contenta. Sant Narcís pasó a ser muy especial para la ciudad. Por eso cada otoño hay una gran fiesta en su honor. Zumba como una mosca. ¿Consigues espantar a la persona mayor?"
+     },
+     "image": "images/sant-feliu/flies.jpg?v=7f33c30de0",
+     "audio": {
+      "en": "audio/sant-feliu/flies.en.mp3?v=36143211d7",
+      "es": "audio/sant-feliu/flies.es.mp3?v=127bf016b7"
+     }
+    },
+    {
+     "id": "stones",
+     "title": {
+      "en": "Pictures Older Than the Church",
+      "es": "Dibujos más viejos que la iglesia"
+     },
+     "text": {
+      "en": "Go inside and look on the walls near the main altar. You will find long stone boxes covered with carved pictures. Romans made them, about one thousand seven hundred years ago. So they are older than the church around them! Long ago, they were used as resting places. People thought the carvings were so good that they kept them. Look for horses, people and animals running. One of them shows a hunt. Choose one figure and copy how it stands. Where do you think it is going?",
+      "es": "Entra y busca en las paredes cercanas al altar mayor. Hay unas cajas largas de piedra llenas de dibujos tallados. Las hicieron los romanos hace unos mil setecientos años. ¡Son más viejas que la iglesia que las rodea! Antiguamente servían como lugar de descanso. A la gente le gustaron tanto los relieves que los conservó. Busca caballos, personas y animales corriendo. Una de ellas muestra una cacería. Elige una figura y copia su postura. ¿Adónde crees que va?"
+     },
+     "image": "images/sant-feliu/stones.jpg?v=f7709b8af2",
+     "audio": {
+      "en": "audio/sant-feliu/stones.en.mp3?v=5d11dc1161",
+      "es": "audio/sant-feliu/stones.es.mp3?v=aece3ade17"
+     }
+    },
+    {
+     "id": "old-church",
+     "title": {
+      "en": "Girona's Big Church From Long Ago",
+      "es": "La gran iglesia de antes"
+     },
+     "text": {
+      "en": "Long ago, Sant Feliu was the main church. The Cathedral took that job later. It stands just outside where the old city walls and gate were. It is called a basilica, an honour given to special churches. Look at the front of the building and then at the tower. Different parts were built in different times, like adding pieces to a toy set. Can you find stones of different colours? Can you find a round window? Which part do you think looks the oldest? Explain why to your grown-up.",
+      "es": "Hace mucho, Sant Feliu era la iglesia principal. Después lo fue la Catedral. Está justo fuera de donde se hallaban la vieja muralla y su puerta. Se la llama basílica, un honor que reciben iglesias especiales. Mira la fachada y después la torre. Cada parte se hizo en una época, como al añadir piezas a un juego. ¿Ves piedras de colores distintos? ¿Encuentras una ventana redonda? ¿Qué parte te parece la más antigua? Explícale a la persona mayor por qué."
+     },
+     "image": "images/sant-feliu/old-church.jpg?v=37b1221d89",
+     "audio": {
+      "en": "audio/sant-feliu/old-church.en.mp3?v=4c91874e8a",
+      "es": "audio/sant-feliu/old-church.es.mp3?v=b585d0a273"
+     }
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Church_of_St._Felix,_Girona",
+    "https://cdn.girona.cat/sgdap/sgdapdocs/ConfAMGi_2021_Freixas.pdf"
+   ]
+  },
+  {
+   "id": "lleona",
+   "city": "girona",
+   "name": {
+    "en": "The Lioness of Girona",
+    "es": "La Lleona"
+   },
+   "image": "images/lleona/meet.jpg?v=302becd744",
+   "sections": [
+    {
+     "id": "meet",
+     "title": {
+      "en": "The Climbing Cat",
+      "es": "La fiera trepadora"
+     },
+     "text": {
+      "en": "Look up at the stone column near Sant Feliu. Someone is climbing it! It is la Lleona, the lioness of Girona. She holds on tight with her paws, with her back end towards you. Here is a funny secret. Experts say she is really a lion, not a lioness. People may call her lleona because it rhymes with Girona. Say both words out loud: lleona, Girona. Hear that? Now hold an imaginary column and climb like her. How far up would you get?",
+      "es": "Mira la columna de piedra cerca de Sant Feliu. ¡Alguien está trepando! Es la Lleona de Girona. Se agarra fuerte con las patas y te enseña el trasero. Aquí va un secreto divertido. Los expertos dicen que en realidad es un león, no una leona. Quizá la llaman lleona porque rima con Girona. Di las dos palabras en voz alta: lleona, Girona. ¿Lo oyes? Ahora abraza una columna imaginaria y trepa como ella. ¿Hasta dónde llegarías?"
+     },
+     "image": "images/lleona/meet.jpg?v=302becd744",
+     "audio": {
+      "en": "audio/lleona/meet.en.mp3?v=b58003e8af",
+      "es": "audio/lleona/meet.es.mp3?v=5ad703d749"
+     }
+    },
+    {
+     "id": "kiss",
+     "title": {
+      "en": "The Famous Kiss",
+      "es": "El beso famoso"
+     },
+     "text": {
+      "en": "Girona has a very silly tradition. People climb some steps and kiss the lion's bottom! An old saying goes like this. Nobody can be a neighbour of Girona without kissing it. Visitors do it too, hoping to come back one day. If you climb, go slowly, hold the rail and let your grown-up help. If you do not want to kiss a bottom, that is fine. You can blow a kiss from the ground instead. So, what will it be? A real kiss or a flying one?",
+      "es": "Girona tiene una tradición muy graciosa. ¡La gente sube unos escalones y besa el culo de la fiera! Un viejo dicho cuenta lo siguiente. Nadie puede ser vecino de Girona sin darle ese beso. Los visitantes también lo hacen, para volver algún día. Si subes, ve despacio, sujeta la barandilla y deja que te ayuden. Si no quieres besar un culo, no pasa nada. Puedes lanzar un beso desde el suelo. ¿Qué eliges? ¿Un beso de verdad o uno volador?"
+     },
+     "image": "images/lleona/kiss.jpg?v=0b45f94b6b",
+     "audio": {
+      "en": "audio/lleona/kiss.en.mp3?v=114256a382",
+      "es": "audio/lleona/kiss.es.mp3?v=45f24e1a05"
+     }
+    },
+    {
+     "id": "twin",
+     "title": {
+      "en": "The Real One Is Hiding",
+      "es": "La auténtica está escondida"
+     },
+     "text": {
+      "en": "Can you keep another secret? The lion you see here is a copy. A copy is made to look just like something else. The very old one is kept safe inside the Art Museum. It was moved there about forty years ago. Rain, wind and so many kisses can wear stone away. The old lion once lived near an inn, where travellers stayed. Look closely at this one. Can you find its ears and claws? If you visit the museum, see if you can spot the difference.",
+      "es": "¿Me guardas otro secreto? La fiera que ves aquí es una copia. Una copia se hace para parecerse a otra cosa. La antigua, la de verdad, está a salvo en el Museo de Arte. La llevaron allí hace unos cuarenta años. La lluvia, el viento y tantos besos pueden gastar la piedra. La antigua estuvo en una posada, donde dormían los viajeros. Mira bien esta. ¿Encuentras las orejas y las garras? Si vas al museo, ¿notarás alguna diferencia?"
+     },
+     "image": "images/lleona/twin.jpg?v=626c14894c",
+     "audio": {
+      "en": "audio/lleona/twin.en.mp3?v=7dca003d7d",
+      "es": "audio/lleona/twin.es.mp3?v=6d1cc56ea2"
+     }
+    }
+   ],
+   "sources": [
+    "https://museuart.cat/wp-content/uploads/2022/07/mda_lectura_facil_w.pdf",
+    "https://atlasobscura.com/places/lioness-girona"
+   ]
+  },
+  {
+   "id": "sagrat-cor",
+   "city": "girona",
+   "name": {
+    "en": "The Sacred Heart Church",
+    "es": "La iglesia del Sagrat Cor"
+   },
+   "image": "images/sagrat-cor/towers.jpg?v=c81517bfac",
+   "sections": [
+    {
+     "id": "towers",
+     "title": {
+      "en": "Two Square Towers",
+      "es": "Dos torres cuadradas"
+     },
+     "text": {
+      "en": "Stop in front of the church of the Sagrat Cor. Sagrat Cor means Sacred Heart. Look up. Two square towers stand like guards, one on each side. The street is narrow, so the front looks squeezed between them. That makes it seem even taller. Count the floors of each tower. Are the two towers the same? Stretch your arms up high and become a third tower. How still can you stand? Imagine ringing a bell up there. Would it be loud or soft?",
+      "es": "Párate delante de la iglesia del Sagrat Cor. Sagrat Cor significa Sagrado Corazón. Mira hacia arriba. Dos torres cuadradas vigilan, una a cada lado. La calle es estrecha y la fachada parece apretada entre ellas. Así parece todavía más alta. Cuenta los pisos de cada torre. ¿Son iguales las dos? Estira los brazos y conviértete en la tercera torre. ¿Cuánto rato aguantas sin moverte? Si tocaras una campana desde arriba, ¿sonaría fuerte o flojito?"
+     },
+     "image": "images/sagrat-cor/towers.jpg?v=c81517bfac",
+     "audio": {
+      "en": "audio/sagrat-cor/towers.en.mp3?v=fc906c57e5",
+      "es": "audio/sagrat-cor/towers.es.mp3?v=b6efa59a8f"
+     }
+    },
+    {
+     "id": "door",
+     "title": {
+      "en": "The Pointed Door",
+      "es": "La puerta de punta"
+     },
+     "text": {
+      "en": "Now look at the main door. The top of the doorway is not flat and not round. It comes to a point, like the roof of a tent. This shape is called a pointed arch. Above the door, inside that point, there is a carved sign of a heart. Can you find it? Make a heart with your fingers. Then make a pointed arch with your two hands. Where else in Girona have you seen pointed arches? Think about the Cathedral and other old buildings.",
+      "es": "Ahora mira la puerta principal. La parte de arriba no es plana ni redonda. Termina en punta, como el techo de una tienda de campaña. Esa forma se llama arco apuntado. Encima de la puerta, dentro de la punta, hay tallado un corazón. ¿Lo encuentras? Haz un corazón con los dedos. Luego haz un arco apuntado con las dos manos. ¿En qué otro sitio de Girona has visto arcos así? Piensa en la Catedral y en otros edificios antiguos."
+     },
+     "image": "images/sagrat-cor/door.jpg?v=65e6ae7d82",
+     "audio": {
+      "en": "audio/sagrat-cor/door.en.mp3?v=66dbfa512b",
+      "es": "audio/sagrat-cor/door.es.mp3?v=aeebe54990"
+     }
+    },
+    {
+     "id": "new-old",
+     "title": {
+      "en": "Old Style, Younger Church",
+      "es": "Estilo antiguo, iglesia joven"
+     },
+     "text": {
+      "en": "This church looks very, very old. But here is a trick. It is much younger than the Cathedral. Builders started it in eighteen eighty-six. It was finished around nineteen hundred and one. They copied the style of churches from hundreds of years before. We call that style neo-Gothic, which means new Gothic. Priests called Jesuits looked after its beginnings. Look for little arches decorating the walls. Count as many as you can. If you built something new that looked old, what would it be?",
+      "es": "Esta iglesia parece viejísima. Pero tiene truco. Es mucho más joven que la Catedral. Se empezó a construir en mil ochocientos ochenta y seis. Se terminó hacia mil novecientos uno. Copiaron el estilo de iglesias de cientos de años antes. A ese estilo se le llama neogótico, o sea, gótico nuevo. Unos religiosos, los jesuitas, impulsaron su construcción. Busca pequeños arcos que adornan las paredes. Cuenta todos los que puedas. Si hicieras algo nuevo que pareciera antiguo, ¿qué sería?"
+     },
+     "image": "images/sagrat-cor/new-old.jpg?v=5f397d7e5b",
+     "audio": {
+      "en": "audio/sagrat-cor/new-old.en.mp3?v=35a042718a",
+      "es": "audio/sagrat-cor/new-old.es.mp3?v=6ee010cd0a"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.pedresdegirona.com/separata_esglesia_sagrat_cor.htm",
+    "https://ca.wikipedia.org/wiki/Sagrat_Cor_de_Girona"
+   ]
+  },
+  {
+   "id": "muralla",
+   "city": "girona",
+   "name": {
+    "en": "The City Walls",
+    "es": "El Paseo de la Muralla"
+   },
+   "image": "images/muralla/climb.jpg?v=e6fb77e594",
+   "sections": [
+    {
+     "id": "climb",
+     "title": {
+      "en": "Walking on Top of a Wall",
+      "es": "Pasear por encima de un muro"
+     },
+     "text": {
+      "en": "Have you ever walked on top of a wall? Here you can, safely, with a grown-up. These are the walls of Girona. Long ago, cities built walls to keep out people who wanted to attack. Romans started the first ones about two thousand years ago. Later, people made them longer and stronger. Now the path is a promenade, a place for strolling. Put your hand on the stones. Are they warm or cold? Imagine you are a guard on duty. What would you be watching for?",
+      "es": "¿Alguna vez has caminado por encima de un muro? Aquí puedes, con cuidado y acompañado. Son las murallas de Girona. Antiguamente, las ciudades hacían murallas para protegerse de los ataques. Los romanos empezaron las primeras hace unos dos mil años. Más tarde, la gente las alargó y las hizo más fuertes. Ahora por arriba hay un paseo. Pon la mano en las piedras. ¿Están calientes o frías? Imagina que eres un guardia de servicio. ¿Qué estarías vigilando?"
+     },
+     "image": "images/muralla/climb.jpg?v=e6fb77e594",
+     "audio": {
+      "en": "audio/muralla/climb.en.mp3?v=e9336834df",
+      "es": "audio/muralla/climb.es.mp3?v=cba830b411"
+     }
+    },
+    {
+     "id": "towers",
+     "title": {
+      "en": "Up the Towers",
+      "es": "Arriba en las torres"
+     },
+     "text": {
+      "en": "Look ahead for a round or square tower on the wall. Some of them have stairs you can climb. Towers let guards see very far. From the top they could spot visitors long before they arrived. Climb slowly and hold the rail. At the top, turn all the way round. Can you find the Cathedral? Can you find the tower of Sant Feliu, with its flat top? Now look for your own neighbourhood. In which direction is home? Point to it and wave.",
+      "es": "Busca delante una torre redonda o cuadrada en la muralla. Algunas tienen escaleras para subir. Desde las torres, los guardias veían muy lejos. Descubrían a los visitantes mucho antes de que llegaran. Sube despacio y agárrate a la barandilla. Arriba, da una vuelta completa. ¿Encuentras la Catedral? ¿Y la torre de Sant Feliu, con su cabeza plana? Ahora busca tu barrio. ¿Hacia dónde está tu casa? Señálalo con el dedo y saluda bien fuerte."
+     },
+     "image": "images/muralla/towers.jpg?v=75d8312885",
+     "audio": {
+      "en": "audio/muralla/towers.en.mp3?v=5fcd0527e9",
+      "es": "audio/muralla/towers.es.mp3?v=25b89a856e"
+     }
+    },
+    {
+     "id": "far",
+     "title": {
+      "en": "As Far as the Mountains",
+      "es": "Hasta las montañas"
+     },
+     "text": {
+      "en": "Find a good place to look out over the roofs. Rest for a moment and use your explorer eyes. Look at the tiles, chimneys and church towers. Then look beyond the city. Green hills sit around Girona. On a very clear day, you can see far mountains called the Pyrenees. Sometimes they have snow on top. Can you see them today? If not, why not? Perhaps clouds are in the way. Choose the furthest thing you can see. What do you think is behind it?",
+      "es": "Busca un buen sitio para mirar por encima de los tejados. Descansa un momento y pon ojos de explorador. Mira las tejas, las chimeneas y las torres. Después mira más allá de la ciudad. Alrededor de Girona hay colinas verdes. En días muy claros se ven a lo lejos los Pirineos. A veces tienen nieve en lo alto. ¿Los ves hoy? Si no, ¿por qué será? Quizá las nubes los tapan. Elige lo más lejano que veas. ¿Qué crees que hay detrás?"
+     },
+     "image": "images/muralla/far.jpg?v=69cabc1b6e",
+     "audio": {
+      "en": "audio/muralla/far.en.mp3?v=3cdffe13d5",
+      "es": "audio/muralla/far.es.mp3?v=2b80207def"
+     }
+    }
+   ],
+   "sources": [
+    "https://eurocityguide.com/spain/girona-old-town-guide",
+    "https://www.findingtheuniverse.com/things-to-do-in-girona-spain-costa-brava/"
+   ]
+  },
+  {
+   "id": "tarla",
+   "city": "girona",
+   "name": {
+    "en": "El Tarlà",
+    "es": "El Tarlà"
+   },
+   "image": "images/tarla/who.jpg?v=bb2bb8e19a",
+   "sections": [
+    {
+     "id": "who",
+     "title": {
+      "en": "The Man Who Hangs in the Street",
+      "es": "El que cuelga en la calle"
+     },
+     "text": {
+      "en": "Look up when you walk along Carrer de l'Argenteria. At spring festival time, someone is hanging above your head! It is El Tarlà, a big doll dressed in bright clothes. He hangs from a bar stretched across the street. He can swing and spin like an acrobat. He usually appears around Sant Jordi, in April. Outside the festival you may not see him at all. So is he there today? If he is, count his colours. If he is not, where would you hang him?",
+      "es": "Mira hacia arriba cuando pases por el Carrer de l'Argenteria. ¡En las fiestas de primavera, alguien cuelga sobre tu cabeza! Es el Tarlà, un muñeco grande vestido de colores vivos. Cuelga de una barra que cruza la calle. Puede balancearse y girar como un acróbata. Suele aparecer hacia Sant Jordi, en abril. Fuera de las fiestas quizá no lo veas. ¿Está hoy? Si está, cuenta sus colores. Si no está, ¿dónde lo colgarías tú?"
+     },
+     "image": "images/tarla/who.jpg?v=bb2bb8e19a",
+     "audio": {
+      "en": "audio/tarla/who.en.mp3?v=498e96d26c",
+      "es": "audio/tarla/who.es.mp3?v=22a5974243"
+     }
+    },
+    {
+     "id": "legend",
+     "title": {
+      "en": "The Jumps That Cheered Everyone",
+      "es": "Las volteretas que alegraban"
+     },
+     "text": {
+      "en": "Why is there a doll in the street? There is a story. Long ago, many people in Girona got very ill. This street was closed at both ends, so the illness could not spread. The people inside were stuck and bored and sad. Then one neighbour began to do somersaults and clown about. The children laughed again! People never forgot him. Today the doll swings to remember that cheerful friend. It is a legend, so details change. What would you do to make a sad friend laugh?",
+      "es": "¿Por qué hay un muñeco en la calle? Hay una historia. Hace mucho, mucha gente de Girona se puso muy enferma. Cerraron esta calle por los dos extremos, para que la enfermedad no se extendiera. La gente de dentro estaba encerrada, aburrida y triste. Entonces un vecino empezó a dar volteretas y hacer payasadas. ¡Los niños volvieron a reír! Nadie lo olvidó. Hoy el muñeco se balancea para recordar a aquel amigo alegre. Es una leyenda y cada cual la cuenta a su manera. ¿Qué harías para hacer reír a un amigo triste?"
+     },
+     "image": "images/tarla/legend.jpg?v=913c2ffcca",
+     "audio": {
+      "en": "audio/tarla/legend.en.mp3?v=c81391f27b",
+      "es": "audio/tarla/legend.es.mp3?v=ee1b575ff4"
+     }
+    },
+    {
+     "id": "silver",
+     "title": {
+      "en": "The Silver Street",
+      "es": "La calle de la plata"
+     },
+     "text": {
+      "en": "Now think about the name of this street. Argenteria comes from argent, which means silver. Silversmiths made and sold things of silver in streets like this. A silversmith shapes shiny metal into rings, cups and jewels. Today you will find all kinds of shops. Look in the windows as you walk. Can you find something silver and shiny? Count how many silver things you spot from one end to the other. If you were a silversmith, what would you make? Who would you give it to?",
+      "es": "Ahora piensa en el nombre de la calle. Argenteria viene de argent, que significa plata. En calles como esta trabajaban los plateros. Un platero da forma al metal brillante: anillos, copas y joyas. Hoy hay tiendas de todo tipo. Mira los escaparates mientras caminas. ¿Encuentras algo plateado y brillante? Cuenta cuántas cosas plateadas ves de una punta a otra. Si fueras platero o platera, ¿qué fabricarías? ¿A quién se lo regalarías?"
+     },
+     "image": "images/tarla/silver.jpg?v=504c592733",
+     "audio": {
+      "en": "audio/tarla/silver.en.mp3?v=cafe272dc2",
+      "es": "audio/tarla/silver.es.mp3?v=160c61f11c"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.festes.org/ca/calendari/festes-de-primavera/790/article/474/el-tarla",
+    "https://www.3cat.cat/3catinfo/un-tarla-renovat-ja-vigila-des-de-les-altures-el-carrer-argenteria-de-girona/noticia/3405199/"
+   ]
+  },
+  {
+   "id": "banys-arabs",
+   "city": "girona",
+   "name": {
+    "en": "The Arab Baths",
+    "es": "Los Baños Árabes"
+   },
+   "image": "images/banys-arabs/name.jpg?v=d6b66406f8",
+   "sections": [
+    {
+     "id": "name",
+     "title": {
+      "en": "A Bath House for Everyone",
+      "es": "Una casa para bañarse"
+     },
+     "text": {
+      "en": "How do you have a bath? In a tub or a shower, at home. Long ago, many homes had no bathroom. So people went to a bath house. This one is called the Banys Àrabs, the Arab Baths. It was built about eight hundred years ago. Here is a surprise. Arabs did not build it. It copies the style of Arab and Roman baths, so it got the name. People washed here and chatted with neighbours. What would you talk about while having a bath with friends?",
+      "es": "¿Cómo te bañas tú? En la bañera o en la ducha, en casa. Hace mucho, en muchas casas no había cuarto de baño. Así que la gente iba a una casa de baños. Esta se llama Banys Àrabs, los Baños Árabes. Se construyó hace unos ochocientos años. Aquí va una sorpresa. No la construyeron los árabes. Copia el estilo de los baños árabes y romanos, y de ahí el nombre. La gente se lavaba y charlaba con los vecinos. ¿De qué hablarías tú en un baño con amigos?"
+     },
+     "image": "images/banys-arabs/name.jpg?v=d6b66406f8",
+     "audio": {
+      "en": "audio/banys-arabs/name.en.mp3?v=2f9bd830ca",
+      "es": "audio/banys-arabs/name.es.mp3?v=b2fa028d98"
+     }
+    },
+    {
+     "id": "columns",
+     "title": {
+      "en": "The Little Pool With Columns",
+      "es": "El estanque de las columnitas"
+     },
+     "text": {
+      "en": "Go into the first room and look in the middle. There is a pool with eight sides. Around it stand thin columns, in a circle shape. Above them, a little tower lets the light in. This room was for taking off clothes and resting. Count the columns. Then look at the tops of them. Each one has carvings. Can you find leaves or animals? Choose the carving you like best. Why do you think someone decorated a place where people took off their socks?",
+      "es": "Entra en la primera sala y mira en el centro. Hay un estanque de ocho lados. Alrededor se alzan unas columnas finas, formando un corro. Encima, una torrecita deja entrar la luz. Esta sala servía para desvestirse y descansar. Cuenta las columnas. Después mira sus remates de arriba. Cada uno tiene tallas. ¿Ves hojas o animales? Elige la talla que más te guste. ¿Por qué crees que adornaron un sitio donde la gente se quitaba los calcetines?"
+     },
+     "image": "images/banys-arabs/columns.jpg?v=ffd8ddbb1b",
+     "audio": {
+      "en": "audio/banys-arabs/columns.en.mp3?v=dc0c48f3b8",
+      "es": "audio/banys-arabs/columns.es.mp3?v=cb9adb7a2f"
+     }
+    },
+    {
+     "id": "rooms",
+     "title": {
+      "en": "Cold, Warm and Hot",
+      "es": "Frío, templado y caliente"
+     },
+     "text": {
+      "en": "The bath house had different rooms, one after another. One was cold. One was warm. One was very hot, and steamy. The floor of the hot room was heated from underneath by a fire. Hot air moved below people's feet. A grown-up needed to keep the fire going all day. Walk from room to room and guess which was which. Look for the arched roofs. Pretend you feel the cold, then the warm, then the hot. Which room would you stay in longest?",
+      "es": "La casa de baños tenía varias salas, una tras otra. Una era fría. Otra, templada. Y otra, muy caliente y llena de vapor. El suelo de la sala caliente se calentaba por debajo con un fuego. El aire caliente pasaba bajo los pies. Alguien tenía que cuidar el fuego todo el día. Ve de sala en sala y adivina cuál era cada una. Busca los techos en forma de arco. Haz como que sientes frío, luego calorcito y luego mucho calor. ¿En qué sala te quedarías más?"
+     },
+     "image": "images/banys-arabs/rooms.jpg?v=34d9975765",
+     "audio": {
+      "en": "audio/banys-arabs/rooms.en.mp3?v=d50fcbb9ab",
+      "es": "audio/banys-arabs/rooms.es.mp3?v=74fd77aa44"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.banysarabs.cat/en/",
+    "https://www.getyourguide.com/banys-arabs-l134962/"
+   ]
+  },
+  {
+   "id": "call-jueu",
+   "city": "girona",
+   "name": {
+    "en": "The Jewish Quarter",
+    "es": "El Call Jueu"
+   },
+   "image": "images/call-jueu/maze.jpg?v=9bb81fa4d4",
+   "sections": [
+    {
+     "id": "maze",
+     "title": {
+      "en": "The Stone Maze",
+      "es": "El laberinto de piedra"
+     },
+     "text": {
+      "en": "Come into the narrow lanes. This neighbourhood is called the Call. It was the Jewish quarter of Girona. Jewish families lived here for hundreds of years. The lanes twist, climb and turn like a maze. Stand in a very narrow spot and stretch out your arms. Can you touch both walls? Look up and find the thin strip of sky. Now go up some steps and count them. Imagine children running here long ago, taking bread home. Which way would you choose at the next corner?",
+      "es": "Entra en las callejuelas estrechas. Este barrio se llama el Call. Fue el barrio judío de Girona. Las familias judías vivieron aquí durante cientos de años. Los callejones se retuercen, suben y giran como un laberinto. Ponte en un sitio muy estrecho y abre los brazos. ¿Tocas las dos paredes? Mira arriba y busca la tira fina de cielo. Ahora sube unos escalones y cuéntalos. Imagina a niños corriendo por aquí hace mucho, llevando pan a casa. ¿Qué camino elegirías en la próxima esquina?"
+     },
+     "image": "images/call-jueu/maze.jpg?v=9bb81fa4d4",
+     "audio": {
+      "en": "audio/call-jueu/maze.en.mp3?v=4820fff499",
+      "es": "audio/call-jueu/maze.es.mp3?v=33929487ae"
+     }
+    },
+    {
+     "id": "doors",
+     "title": {
+      "en": "The Little Mark by the Door",
+      "es": "La marquita de la puerta"
+     },
+     "text": {
+      "en": "Look carefully at old stone door frames. Some have a small slot cut into one side, at about a grown-up's shoulder. What could it be? Jewish homes often keep a tiny case there, called a mezuzah. Inside is a little scroll with holy words. People may touch it as they go in and out. The cases are gone from the old doorways, but some marks remain. Go on a gentle hunt and do not touch private doors. Can you find a slot? What do you keep by your own door?",
+      "es": "Mira bien los marcos de piedra de las puertas antiguas. Alguno tiene una ranura pequeña en un lado, a la altura del hombro. ¿Qué será? En las casas judías suele haber ahí una cajita llamada mezuzá. Dentro lleva un pergamino con palabras sagradas. Al entrar y salir, la gente puede tocarla. Las cajitas ya no están en las puertas antiguas, pero quedan algunas marcas. Búscalas con respeto y sin molestar. ¿Encuentras una ranura? ¿Qué tienes tú junto a la puerta de casa?"
+     },
+     "image": "images/call-jueu/doors.jpg?v=2fcae5dc88",
+     "audio": {
+      "en": "audio/call-jueu/doors.en.mp3?v=512d415aa8",
+      "es": "audio/call-jueu/doors.es.mp3?v=d4343d52d7"
+     }
+    },
+    {
+     "id": "goodbye",
+     "title": {
+      "en": "A Story to Remember",
+      "es": "Una historia para recordar"
+     },
+     "text": {
+      "en": "Find Carrer de la Força. A museum there tells about Girona's Jewish families. It stands where a synagogue once was. A synagogue is where Jewish people pray and meet. In fourteen ninety-two, the rulers made a very unfair rule. Jewish people had to change their religion or leave the country. Many families left their homes behind. The city remembers them here. In the courtyard, look for a star with six points. Can you count them? What would you take with you if you moved far away?",
+      "es": "Busca el Carrer de la Força. Allí un museo habla de las familias judías. Está donde antes hubo una sinagoga. Una sinagoga es donde los judíos rezan y se reúnen. En mil cuatrocientos noventa y dos, los reyes dictaron una norma muy injusta. Los judíos debían cambiar de religión o irse del país. Muchas familias dejaron atrás sus casas. La ciudad las recuerda aquí. En el patio, busca una estrella de seis puntas. ¿Puedes contarlas? ¿Qué te llevarías si te fueras a vivir muy lejos?"
+     },
+     "image": "images/call-jueu/goodbye.jpg?v=d032fb3a50",
+     "audio": {
+      "en": "audio/call-jueu/goodbye.en.mp3?v=4cd0b28139",
+      "es": "audio/call-jueu/goodbye.es.mp3?v=36da56b0e8"
+     }
+    }
+   ],
+   "sources": [
+    "https://wonderfulwanderings.com/girona-photo-essay/",
+    "https://www.findingtheuniverse.com/things-to-do-in-girona-spain-costa-brava/"
+   ]
+  },
+  {
    "id": "vatican",
+   "city": "rome",
    "name": {
     "en": "The Vatican",
     "es": "El Vaticano"
@@ -144,6 +904,7 @@
   },
   {
    "id": "vatican-museums",
+   "city": "rome",
    "name": {
     "en": "The Vatican Museums",
     "es": "Los Museos Vaticanos"
@@ -238,6 +999,7 @@
   },
   {
    "id": "colosseum",
+   "city": "rome",
    "name": {
     "en": "The Colosseum",
     "es": "El Coliseo"
@@ -332,6 +1094,7 @@
   },
   {
    "id": "roman-forum",
+   "city": "rome",
    "name": {
     "en": "The Roman Forum",
     "es": "El Foro Romano"
@@ -474,6 +1237,7 @@
   },
   {
    "id": "domus-aurea",
+   "city": "rome",
    "name": {
     "en": "The Golden House of Nero",
     "es": "La Casa Dorada de Nerón"
@@ -568,6 +1332,7 @@
   },
   {
    "id": "pantheon",
+   "city": "rome",
    "name": {
     "en": "The Pantheon",
     "es": "El Panteón"
@@ -662,6 +1427,7 @@
   },
   {
    "id": "cestius-pyramid",
+   "city": "rome",
    "name": {
     "en": "The Pyramid of Cestius",
     "es": "La Pirámide de Cestio"
@@ -740,6 +1506,7 @@
   },
   {
    "id": "hadrian-temple",
+   "city": "rome",
    "name": {
     "en": "The Temple of Hadrian",
     "es": "El Templo de Adriano"
@@ -818,6 +1585,7 @@
   },
   {
    "id": "augustus-mausoleum",
+   "city": "rome",
    "name": {
     "en": "The Mausoleum of Augustus",
     "es": "El Mausoleo de Augusto"
@@ -896,6 +1664,7 @@
   },
   {
    "id": "palazzo-borghese",
+   "city": "rome",
    "name": {
     "en": "Palazzo Borghese",
     "es": "El Palacio Borghese"
@@ -974,6 +1743,7 @@
   },
   {
    "id": "castel-santangelo",
+   "city": "rome",
    "name": {
     "en": "Castel Sant'Angelo",
     "es": "El Castillo de Sant'Angelo"
@@ -1068,6 +1838,7 @@
   },
   {
    "id": "trevi",
+   "city": "rome",
    "name": {
     "en": "The Trevi Fountain",
     "es": "La Fontana de Trevi"
@@ -1146,6 +1917,7 @@
   },
   {
    "id": "largo-argentina",
+   "city": "rome",
    "name": {
     "en": "Largo di Torre Argentina",
     "es": "Largo di Torre Argentina"
@@ -1240,6 +2012,7 @@
   },
   {
    "id": "piazza-navona",
+   "city": "rome",
    "name": {
     "en": "Piazza Navona",
     "es": "La Piazza Navona"
@@ -1334,6 +2107,7 @@
   },
   {
    "id": "spanish-steps",
+   "city": "rome",
    "name": {
     "en": "The Spanish Steps",
     "es": "La Escalinata de la Plaza de España"
@@ -1428,6 +2202,7 @@
   },
   {
    "id": "piazza-del-popolo",
+   "city": "rome",
    "name": {
     "en": "Piazza del Popolo",
     "es": "La Piazza del Popolo"
@@ -1522,6 +2297,7 @@
   },
   {
    "id": "villa-borghese",
+   "city": "rome",
    "name": {
     "en": "The Villa Borghese Gardens",
     "es": "Los Jardines de Villa Borghese"
@@ -1641,6 +2417,60 @@
    "page": "https://commons.wikimedia.org/wiki/File:Photographs_of_the_Mausoleum_of_Augustus_22.jpg"
   },
   {
+   "file": "File:Banys Àrabs in Girona Catalonia Spain.jpg",
+   "author": "Tim Adams",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Banys_%C3%80rabs_in_Girona_Catalonia_Spain.jpg"
+  },
+  {
+   "file": "File:Girona - Banys àrabs - 20151224 (1).jpg",
+   "author": "Olybrius",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Girona_-_Banys_%C3%A0rabs_-_20151224_(1).jpg"
+  },
+  {
+   "file": "File:Spain.Girona.Banys.Arabs.Caldarium.JPG",
+   "author": "No machine-readable author provided. Yearofthedragon assumed (based on copyright claims).",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Spain.Girona.Banys.Arabs.Caldarium.JPG"
+  },
+  {
+   "file": "File:Image-Carrer del Call Girona-4.jpg",
+   "author": "No machine-readable author provided. Naevus assumed (based on copyright claims).",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Image-Carrer_del_Call_Girona-4.jpg"
+  },
+  {
+   "file": "File:Girona - Museu d'Història dels Jueus - 20110123 (3).jpg",
+   "author": "Olybrius",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Girona_-_Museu_d%27Hist%C3%B2ria_dels_Jueus_-_20110123_(3).jpg"
+  },
+  {
+   "file": "File:Call-Girona.JPG",
+   "author": "Aylaross",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Call-Girona.JPG"
+  },
+  {
+   "file": "File:Les cases de l'Onyar - panoramio.jpg",
+   "author": "Jorge Franganillo",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Les_cases_de_l%27Onyar_-_panoramio.jpg"
+  },
+  {
+   "file": "File:Girona riverside HDR.jpg",
+   "author": "Infernalfox (talk) / Infernalfox at English Wikipedia",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Girona_riverside_HDR.jpg"
+  },
+  {
+   "file": "File:Onyar river in Girona (4).jpg",
+   "author": "Krzysztof Golik",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Onyar_river_in_Girona_(4).jpg"
+  },
+  {
    "file": "File:Bronze statue of Saint Michael at Castel Sant'Angelo (Rome).JPG",
    "author": "Alf van Beem",
    "license": "CC0",
@@ -1755,6 +2585,36 @@
    "page": "https://commons.wikimedia.org/wiki/File:Domus_Aurea_02.jpg"
   },
   {
+   "file": "File:Girona Cathedral, nave 1416 (26) (31172589822).jpg",
+   "author": "Richard Mortel from Riyadh, Saudi Arabia",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Girona_Cathedral,_nave_1416_(26)_(31172589822).jpg"
+  },
+  {
+   "file": "File:Main facade of the Cathedral of Girona and stairs.jpg",
+   "author": "Yair Haklai",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Main_facade_of_the_Cathedral_of_Girona_and_stairs.jpg"
+  },
+  {
+   "file": "File:Tapís de la Creació- Tapís restaurat. Anvers.jpg",
+   "author": "Kippelboy",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tap%C3%ADs_de_la_Creaci%C3%B3-_Tap%C3%ADs_restaurat._Anvers.jpg"
+  },
+  {
+   "file": "File:Exterior of the apse of Girona cathedral and the Charlemagne bell tower (52876814377).jpg",
+   "author": "Winniepix",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Exterior_of_the_apse_of_Girona_cathedral_and_the_Charlemagne_bell_tower_(52876814377).jpg"
+  },
+  {
+   "file": "File:La bruixa de la Catedral Girona.jpg",
+   "author": "Tallaferro",
+   "license": "CC BY 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:La_bruixa_de_la_Catedral_Girona.jpg"
+  },
+  {
    "file": "File:Roma - Il Tempio di Adriano (42794644431).jpg",
    "author": "Fred Romero from Paris, France",
    "license": "CC BY 2.0",
@@ -1807,6 +2667,42 @@
    "author": "Lalupa",
    "license": "Public domain",
    "page": "https://commons.wikimedia.org/wiki/File:Torre_del_papito_-_argentina.JPG"
+  },
+  {
+   "file": "File:Cul de la lleona.JPG",
+   "author": "Artico2",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cul_de_la_lleona.JPG"
+  },
+  {
+   "file": "File:084 Cul de la Lleona, pl. Sant Feliu (Girona).jpg",
+   "author": "Enric",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:084_Cul_de_la_Lleona,_pl._Sant_Feliu_(Girona).jpg"
+  },
+  {
+   "file": "File:Cul de la lleona P1300046.JPG",
+   "author": "Pere prlpz (talk)",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cul_de_la_lleona_P1300046.JPG"
+  },
+  {
+   "file": "File:Muralla Girona - panoramio - jmsolerb.jpg",
+   "author": "jmsolerb",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Muralla_Girona_-_panoramio_-_jmsolerb.jpg"
+  },
+  {
+   "file": "File:Girona - looking west from the city wall from near the Torre de General Peralta.jpg",
+   "author": "Joe Mabel",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Girona_-_looking_west_from_the_city_wall_from_near_the_Torre_de_General_Peralta.jpg"
+  },
+  {
+   "file": "File:City walls of Girona (4).jpg",
+   "author": "Krzysztof Golik",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:City_walls_of_Girona_(4).jpg"
   },
   {
    "file": "File:Binnenplaats van Palazzo Borghese in Rome, RP-F-2001-7-633A-13.jpg",
@@ -1923,6 +2819,42 @@
    "page": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_1.jpg"
   },
   {
+   "file": "File:Girona 060.JPG",
+   "author": "Georges Jansoone (JoJan)",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Girona_060.JPG"
+  },
+  {
+   "file": "File:109 Pont de Pedra, o d'Isabel II, sobre l'Onyar (Girona).jpg",
+   "author": "Enric",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:109_Pont_de_Pedra,_o_d%27Isabel_II,_sobre_l%27Onyar_(Girona).jpg"
+  },
+  {
+   "file": "File:Onyar river in Girona (1).jpg",
+   "author": "Krzysztof Golik",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Onyar_river_in_Girona_(1).jpg"
+  },
+  {
+   "file": "File:Girona Old fisheries pedestrian bridge (“Pont de les peixateries velles”). 1877. Eiffel Company builder. (18561635021).jpg",
+   "author": "Catalan Art &amp; Architecture Gallery (Josep Bracons) from Barcelona, Catalonia",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Girona_Old_fisheries_pedestrian_bridge_(%E2%80%9CPont_de_les_peixateries_velles%E2%80%9D)._1877._Eiffel_Company_builder._(18561635021).jpg"
+  },
+  {
+   "file": "File:Girona - Pont de les peixateries velles 01.jpg",
+   "author": "Joe Mabel",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Girona_-_Pont_de_les_peixateries_velles_01.jpg"
+  },
+  {
+   "file": "File:Pont Palanques Vermelles.jpg",
+   "author": "kallerna",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pont_Palanques_Vermelles.jpg"
+  },
+  {
    "file": "File:From Across the Regia.jpg",
    "author": "MumblerJamie",
    "license": "CC BY-SA 2.0",
@@ -1971,6 +2903,48 @@
    "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Vesta._Rome,_Roman_Forum._(4257499392).jpg"
   },
   {
+   "file": "File:Sagrat Cor de Girona (porta principal).jpg",
+   "author": "CLlauger",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sagrat_Cor_de_Girona_(porta_principal).jpg"
+  },
+  {
+   "file": "File:Sagrat Cor de Girona (decoració).jpg",
+   "author": "CLlauger",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sagrat_Cor_de_Girona_(decoraci%C3%B3).jpg"
+  },
+  {
+   "file": "File:Sagrat Cor de Girona (torres).jpg",
+   "author": "CLlauger",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sagrat_Cor_de_Girona_(torres).jpg"
+  },
+  {
+   "file": "File:Panel of the tomb of Saint Narcís (Església de Sant Feliu de Girona) 01.jpg",
+   "author": "Kritzolina",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Panel_of_the_tomb_of_Saint_Narc%C3%ADs_(Esgl%C3%A9sia_de_Sant_Feliu_de_Girona)_01.jpg"
+  },
+  {
+   "file": "File:174 Basílica de Sant Feliu, absis i façana est, pujada del Rei Martí (Girona).jpg",
+   "author": "Enric",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:174_Bas%C3%ADlica_de_Sant_Feliu,_absis_i_fa%C3%A7ana_est,_pujada_del_Rei_Mart%C3%AD_(Girona).jpg"
+  },
+  {
+   "file": "File:Sarcòfag estrigilat ésglésia Sant Feliu.jpg",
+   "author": "AntoniBM",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sarc%C3%B2fag_estrigilat_%C3%A9sgl%C3%A9sia_Sant_Feliu.jpg"
+  },
+  {
+   "file": "File:Bell tower of the Església de Sant Feliu de Girona.jpg",
+   "author": "Yair Haklai",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bell_tower_of_the_Esgl%C3%A9sia_de_Sant_Feliu_de_Girona.jpg"
+  },
+  {
    "file": "File:Fontana della Barcaccia in Rome, Italy, July 2011.jpg",
    "author": "MichalPL",
    "license": "CC BY-SA 4.0",
@@ -1999,6 +2973,24 @@
    "author": "Mstyslav Chernov",
    "license": "CC BY-SA 3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Sallustiano_obelisk_-leaning_towards-_the_background_of_the_Church_of_the_Santissima_Trinit%C3%A0_dei_Monti._Rome,_Italy.jpg"
+  },
+  {
+   "file": "File:El Tarlà de Girona - Estudi FGH.net.jpg",
+   "author": "EstudiFGH",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:El_Tarl%C3%A0_de_Girona_-_Estudi_FGH.net.jpg"
+  },
+  {
+   "file": "File:412 Farmàcia Saguer, c. Argenteria 29 (Girona).jpg",
+   "author": "Enric",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:412_Farm%C3%A0cia_Saguer,_c._Argenteria_29_(Girona).jpg"
+  },
+  {
+   "file": "File:191 El Tarlà, c. Argenteria (Girona).jpg",
+   "author": "Enric",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:191_El_Tarl%C3%A0,_c._Argenteria_(Girona).jpg"
   },
   {
    "file": "File:\"Triton with winged sea-horse\" (1759-1762) by Pietro Bracci (Rome 1700-Rome 1773) - The fountain of Trevi in Rome (24318132555).jpg",
@@ -2134,6 +3126,438 @@
   }
  ],
  "files": [
+  {
+   "url": "images/pont-de-pedra/arches.jpg?v=06e8694712",
+   "size": 159130
+  },
+  {
+   "url": "audio/pont-de-pedra/arches.en.mp3?v=f73247d903",
+   "size": 222189
+  },
+  {
+   "url": "audio/pont-de-pedra/arches.es.mp3?v=ee02e69554",
+   "size": 255021
+  },
+  {
+   "url": "images/pont-de-pedra/old.jpg?v=e5a84b151c",
+   "size": 209702
+  },
+  {
+   "url": "audio/pont-de-pedra/old.en.mp3?v=146d8aa415",
+   "size": 259245
+  },
+  {
+   "url": "audio/pont-de-pedra/old.es.mp3?v=be27015b4f",
+   "size": 277293
+  },
+  {
+   "url": "images/pont-de-pedra/river.jpg?v=414fcc1818",
+   "size": 135385
+  },
+  {
+   "url": "audio/pont-de-pedra/river.en.mp3?v=5451052898",
+   "size": 254637
+  },
+  {
+   "url": "audio/pont-de-pedra/river.es.mp3?v=dce7d670fe",
+   "size": 256941
+  },
+  {
+   "url": "images/pont-eiffel/red.jpg?v=6631509a98",
+   "size": 208093
+  },
+  {
+   "url": "audio/pont-eiffel/red.en.mp3?v=ffa46d2ead",
+   "size": 209517
+  },
+  {
+   "url": "audio/pont-eiffel/red.es.mp3?v=8e002d36bc",
+   "size": 208557
+  },
+  {
+   "url": "images/pont-eiffel/eiffel.jpg?v=5605d98497",
+   "size": 222152
+  },
+  {
+   "url": "audio/pont-eiffel/eiffel.en.mp3?v=444cb671be",
+   "size": 255213
+  },
+  {
+   "url": "audio/pont-eiffel/eiffel.es.mp3?v=7302e584a5",
+   "size": 266925
+  },
+  {
+   "url": "images/pont-eiffel/window.jpg?v=394d7bb92a",
+   "size": 231660
+  },
+  {
+   "url": "audio/pont-eiffel/window.en.mp3?v=c299975d07",
+   "size": 205869
+  },
+  {
+   "url": "audio/pont-eiffel/window.es.mp3?v=7d5773eca7",
+   "size": 214509
+  },
+  {
+   "url": "images/cases-onyar/colours.jpg?v=cb172c4bd8",
+   "size": 216387
+  },
+  {
+   "url": "audio/cases-onyar/colours.en.mp3?v=1d14980000",
+   "size": 220461
+  },
+  {
+   "url": "audio/cases-onyar/colours.es.mp3?v=834f46c009",
+   "size": 264045
+  },
+  {
+   "url": "images/cases-onyar/windows.jpg?v=09e3f031e8",
+   "size": 171908
+  },
+  {
+   "url": "audio/cases-onyar/windows.en.mp3?v=4d03336e67",
+   "size": 256173
+  },
+  {
+   "url": "audio/cases-onyar/windows.es.mp3?v=ef5150d108",
+   "size": 254253
+  },
+  {
+   "url": "images/cases-onyar/mirror.jpg?v=e2f79f214f",
+   "size": 181833
+  },
+  {
+   "url": "audio/cases-onyar/mirror.en.mp3?v=6acaf70dbb",
+   "size": 250413
+  },
+  {
+   "url": "audio/cases-onyar/mirror.es.mp3?v=c272365091",
+   "size": 241389
+  },
+  {
+   "url": "images/girona-cathedral/stairs.jpg?v=4cf07f24c4",
+   "size": 232306
+  },
+  {
+   "url": "audio/girona-cathedral/stairs.en.mp3?v=3906fecc84",
+   "size": 212589
+  },
+  {
+   "url": "audio/girona-cathedral/stairs.es.mp3?v=3f48f70df2",
+   "size": 256557
+  },
+  {
+   "url": "images/girona-cathedral/nave.jpg?v=f58e4c6445",
+   "size": 145447
+  },
+  {
+   "url": "audio/girona-cathedral/nave.en.mp3?v=3046cf27d1",
+   "size": 250221
+  },
+  {
+   "url": "audio/girona-cathedral/nave.es.mp3?v=04cc463911",
+   "size": 258285
+  },
+  {
+   "url": "images/girona-cathedral/witch.jpg?v=22c652200c",
+   "size": 144014
+  },
+  {
+   "url": "audio/girona-cathedral/witch.en.mp3?v=99d8e301f2",
+   "size": 250989
+  },
+  {
+   "url": "audio/girona-cathedral/witch.es.mp3?v=2ff2c031bf",
+   "size": 256749
+  },
+  {
+   "url": "images/girona-cathedral/tapestry.jpg?v=34e3e2d9ae",
+   "size": 264826
+  },
+  {
+   "url": "audio/girona-cathedral/tapestry.en.mp3?v=64ae3c5ff3",
+   "size": 261357
+  },
+  {
+   "url": "audio/girona-cathedral/tapestry.es.mp3?v=85e49467c9",
+   "size": 252141
+  },
+  {
+   "url": "images/girona-cathedral/tower.jpg?v=acdafa3b55",
+   "size": 214575
+  },
+  {
+   "url": "audio/girona-cathedral/tower.en.mp3?v=f396e6958c",
+   "size": 254829
+  },
+  {
+   "url": "audio/girona-cathedral/tower.es.mp3?v=fcb937dd34",
+   "size": 257133
+  },
+  {
+   "url": "images/sant-feliu/tower.jpg?v=dac9d71dfe",
+   "size": 107632
+  },
+  {
+   "url": "audio/sant-feliu/tower.en.mp3?v=04fe552e48",
+   "size": 218541
+  },
+  {
+   "url": "audio/sant-feliu/tower.es.mp3?v=bce3a5ba88",
+   "size": 212589
+  },
+  {
+   "url": "images/sant-feliu/flies.jpg?v=7f33c30de0",
+   "size": 236935
+  },
+  {
+   "url": "audio/sant-feliu/flies.en.mp3?v=36143211d7",
+   "size": 260397
+  },
+  {
+   "url": "audio/sant-feliu/flies.es.mp3?v=127bf016b7",
+   "size": 269997
+  },
+  {
+   "url": "images/sant-feliu/stones.jpg?v=f7709b8af2",
+   "size": 136192
+  },
+  {
+   "url": "audio/sant-feliu/stones.en.mp3?v=5d11dc1161",
+   "size": 254061
+  },
+  {
+   "url": "audio/sant-feliu/stones.es.mp3?v=aece3ade17",
+   "size": 265197
+  },
+  {
+   "url": "images/sant-feliu/old-church.jpg?v=37b1221d89",
+   "size": 173876
+  },
+  {
+   "url": "audio/sant-feliu/old-church.en.mp3?v=4c91874e8a",
+   "size": 258285
+  },
+  {
+   "url": "audio/sant-feliu/old-church.es.mp3?v=b585d0a273",
+   "size": 254061
+  },
+  {
+   "url": "images/lleona/meet.jpg?v=302becd744",
+   "size": 239765
+  },
+  {
+   "url": "audio/lleona/meet.en.mp3?v=b58003e8af",
+   "size": 212781
+  },
+  {
+   "url": "audio/lleona/meet.es.mp3?v=5ad703d749",
+   "size": 220269
+  },
+  {
+   "url": "images/lleona/kiss.jpg?v=0b45f94b6b",
+   "size": 163974
+  },
+  {
+   "url": "audio/lleona/kiss.en.mp3?v=114256a382",
+   "size": 212397
+  },
+  {
+   "url": "audio/lleona/kiss.es.mp3?v=45f24e1a05",
+   "size": 245613
+  },
+  {
+   "url": "images/lleona/twin.jpg?v=626c14894c",
+   "size": 200816
+  },
+  {
+   "url": "audio/lleona/twin.en.mp3?v=7dca003d7d",
+   "size": 217965
+  },
+  {
+   "url": "audio/lleona/twin.es.mp3?v=6d1cc56ea2",
+   "size": 224109
+  },
+  {
+   "url": "images/sagrat-cor/towers.jpg?v=c81517bfac",
+   "size": 92694
+  },
+  {
+   "url": "audio/sagrat-cor/towers.en.mp3?v=fc906c57e5",
+   "size": 211053
+  },
+  {
+   "url": "audio/sagrat-cor/towers.es.mp3?v=b6efa59a8f",
+   "size": 250413
+  },
+  {
+   "url": "images/sagrat-cor/door.jpg?v=65e6ae7d82",
+   "size": 151249
+  },
+  {
+   "url": "audio/sagrat-cor/door.en.mp3?v=66dbfa512b",
+   "size": 204909
+  },
+  {
+   "url": "audio/sagrat-cor/door.es.mp3?v=aeebe54990",
+   "size": 214701
+  },
+  {
+   "url": "images/sagrat-cor/new-old.jpg?v=5f397d7e5b",
+   "size": 190933
+  },
+  {
+   "url": "audio/sagrat-cor/new-old.en.mp3?v=35a042718a",
+   "size": 266157
+  },
+  {
+   "url": "audio/sagrat-cor/new-old.es.mp3?v=6ee010cd0a",
+   "size": 275565
+  },
+  {
+   "url": "images/muralla/climb.jpg?v=e6fb77e594",
+   "size": 200991
+  },
+  {
+   "url": "audio/muralla/climb.en.mp3?v=e9336834df",
+   "size": 245613
+  },
+  {
+   "url": "audio/muralla/climb.es.mp3?v=cba830b411",
+   "size": 256365
+  },
+  {
+   "url": "images/muralla/towers.jpg?v=75d8312885",
+   "size": 301614
+  },
+  {
+   "url": "audio/muralla/towers.en.mp3?v=5fcd0527e9",
+   "size": 206829
+  },
+  {
+   "url": "audio/muralla/towers.es.mp3?v=25b89a856e",
+   "size": 220077
+  },
+  {
+   "url": "images/muralla/far.jpg?v=69cabc1b6e",
+   "size": 183637
+  },
+  {
+   "url": "audio/muralla/far.en.mp3?v=3cdffe13d5",
+   "size": 214125
+  },
+  {
+   "url": "audio/muralla/far.es.mp3?v=2b80207def",
+   "size": 213741
+  },
+  {
+   "url": "images/tarla/who.jpg?v=bb2bb8e19a",
+   "size": 189024
+  },
+  {
+   "url": "audio/tarla/who.en.mp3?v=498e96d26c",
+   "size": 244461
+  },
+  {
+   "url": "audio/tarla/who.es.mp3?v=22a5974243",
+   "size": 213549
+  },
+  {
+   "url": "images/tarla/legend.jpg?v=913c2ffcca",
+   "size": 119913
+  },
+  {
+   "url": "audio/tarla/legend.en.mp3?v=c81391f27b",
+   "size": 257325
+  },
+  {
+   "url": "audio/tarla/legend.es.mp3?v=ee1b575ff4",
+   "size": 278637
+  },
+  {
+   "url": "images/tarla/silver.jpg?v=504c592733",
+   "size": 195376
+  },
+  {
+   "url": "audio/tarla/silver.en.mp3?v=cafe272dc2",
+   "size": 246381
+  },
+  {
+   "url": "audio/tarla/silver.es.mp3?v=160c61f11c",
+   "size": 226413
+  },
+  {
+   "url": "images/banys-arabs/name.jpg?v=d6b66406f8",
+   "size": 166523
+  },
+  {
+   "url": "audio/banys-arabs/name.en.mp3?v=2f9bd830ca",
+   "size": 212973
+  },
+  {
+   "url": "audio/banys-arabs/name.es.mp3?v=b2fa028d98",
+   "size": 253293
+  },
+  {
+   "url": "images/banys-arabs/columns.jpg?v=ffd8ddbb1b",
+   "size": 231061
+  },
+  {
+   "url": "audio/banys-arabs/columns.en.mp3?v=dc0c48f3b8",
+   "size": 216621
+  },
+  {
+   "url": "audio/banys-arabs/columns.es.mp3?v=cb9adb7a2f",
+   "size": 250989
+  },
+  {
+   "url": "images/banys-arabs/rooms.jpg?v=34d9975765",
+   "size": 163950
+  },
+  {
+   "url": "audio/banys-arabs/rooms.en.mp3?v=d50fcbb9ab",
+   "size": 211821
+  },
+  {
+   "url": "audio/banys-arabs/rooms.es.mp3?v=74fd77aa44",
+   "size": 259053
+  },
+  {
+   "url": "images/call-jueu/maze.jpg?v=9bb81fa4d4",
+   "size": 236921
+  },
+  {
+   "url": "audio/call-jueu/maze.en.mp3?v=4820fff499",
+   "size": 245037
+  },
+  {
+   "url": "audio/call-jueu/maze.es.mp3?v=33929487ae",
+   "size": 268077
+  },
+  {
+   "url": "images/call-jueu/doors.jpg?v=2fcae5dc88",
+   "size": 243071
+  },
+  {
+   "url": "audio/call-jueu/doors.en.mp3?v=512d415aa8",
+   "size": 249837
+  },
+  {
+   "url": "audio/call-jueu/doors.es.mp3?v=d4343d52d7",
+   "size": 256557
+  },
+  {
+   "url": "images/call-jueu/goodbye.jpg?v=d032fb3a50",
+   "size": 198234
+  },
+  {
+   "url": "audio/call-jueu/goodbye.en.mp3?v=4cd0b28139",
+   "size": 265389
+  },
+  {
+   "url": "audio/call-jueu/goodbye.es.mp3?v=36da56b0e8",
+   "size": 271533
+  },
   {
    "url": "images/vatican/square.jpg?v=74582f3cbb",
    "size": 283749
