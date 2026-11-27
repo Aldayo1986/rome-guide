@@ -1,0 +1,28 @@
+:root { --bg:#fbf6ee; --card:#fff; --ink:#2b2320; --soft:#7a6c63; --accent:#b4532a; }
+@media (prefers-color-scheme: dark) { :root { --bg:#1a1614; --card:#27211e; --ink:#f3ece6; --soft:#b3a59b; --accent:#e07a4f; } }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:18px/1.5 -apple-system,system-ui,sans-serif; -webkit-text-size-adjust:100%; }
+header { position:sticky; top:0; z-index:2; display:flex; align-items:center; gap:10px; background:var(--bg); padding:calc(env(safe-area-inset-top) + 10px) 16px 10px; }
+h1 { flex:1; margin:0; font-size:22px; }
+#back { color:var(--accent); text-decoration:none; font-size:36px; line-height:1; padding:0 8px 4px 0; }
+button { font:inherit; border:0; border-radius:12px; cursor:pointer; }
+#langs button { padding:6px 10px; background:transparent; color:var(--soft); font-weight:600; }
+#langs button.on { background:var(--accent); color:#fff; }
+main { padding:0 16px calc(env(safe-area-inset-bottom) + 32px); max-width:640px; margin:0 auto; }
+.tiles { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+.tile { display:block; background:var(--card); border-radius:18px; overflow:hidden; text-decoration:none; color:inherit; box-shadow:0 2px 8px #0002; }
+.tile img { width:100%; aspect-ratio:1; object-fit:cover; display:block; }
+.tile span { display:block; padding:10px 12px; font-weight:700; }
+.card { background:var(--card); border-radius:18px; overflow:hidden; margin:0 0 18px; box-shadow:0 2px 8px #0002; }
+.card img { width:100%; max-height:70vh; aspect-ratio:4/3; object-fit:cover; display:block; }
+.card div { padding:12px 14px 16px; }
+.card h2 { margin:0 0 10px; font-size:20px; }
+.play { width:100%; padding:14px; background:var(--accent); color:#fff; font-weight:700; font-size:20px; }
+.card p { margin:12px 0 0; }
+summary { margin-top:12px; color:var(--soft); }
+.offline { margin-top:24px; text-align:center; color:var(--soft); font-size:16px; }
+.offline button { padding:14px 20px; background:var(--accent); color:#fff; font-weight:700; width:100%; }
+.offline .ok { color:#2f8f4e; font-weight:700; }
+.credits { font-size:14px; color:var(--soft); word-break:break-word; }
+.credits a, .foot a { color:var(--accent); }
+.foot { text-align:center; margin-top:18px; font-size:14px; }

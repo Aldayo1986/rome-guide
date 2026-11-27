@@ -1,0 +1,73 @@
+{
+ "id": "colosseum",
+ "name": {
+  "en": "The Colosseum",
+  "es": "El Coliseo"
+ },
+ "sections": [
+  {
+   "id": "welcome",
+   "title": {
+    "en": "Welcome to the Great Arena",
+    "es": "Te doy la bienvenida al Gran Teatro"
+   },
+   "text": {
+    "en": "Look up at the huge ring of stone walls around you. You are standing inside the Colosseum in Rome. Emperors and people of ancient Rome built this giant theatre. It is almost two thousand years old. Can you see the tall arches rising into the sky? People called it the Flavian Amphitheatre long ago. Millions of visitors come here every single year to see it. Touch the weathered stone wall with your hand right now. Can you feel how rough and old it is?",
+    "es": "Mira los grandes muros de piedra que te rodean ahora. Estás dentro del famoso Coliseo en la ciudad de Roma. Los antiguos emperadores construyeron este teatro gigante hace muchos años. Este edificio tiene casi dos mil años de edad. ¿Ves los altos arcos que suben hacia el cielo azul? La gente lo llamaba anfiteatro Flavio en el pasado. Millones de personas vienen cada año para mirar este lugar. Toca la piedra vieja con tu mano derecha con cuidado. ¿Sientes lo áspera y fría que está?"
+   },
+   "photo": "exterior stone walls of the Colosseum"
+  },
+  {
+   "id": "arches",
+   "title": {
+    "en": "The Three Levels of Arches",
+    "es": "Los Tres Niveles de Arcos"
+   },
+   "text": {
+    "en": "Count the rows of curved arches stacked on top of each other. There are three main rows with columns between them. The builders used strong concrete and brick to make them stay up. Look closely at the shapes of the curved openings. Can you find the empty spaces where statues used to stand? The top part has small square windows and holes for wooden poles. Those poles held up a giant cloth roof to shade the crowd. Can you imagine how bright the sunny Italian sky looks through them?",
+    "es": "Cuenta las filas de arcos curvos colocados unos sobre otros. Hay tres niveles principales con columnas bonitas entre ellos. Los constructores usaron ladrillo fuerte para mantener todo en pie. Mira de cerca las formas de las aberturas curvas hoy. ¿Ves espacios vacíos donde antes había estatuas de mármol? Arriba hay pequeñas ventanas cuadradas para los postes altos. Un gran techo de tela daba sombra a la gran multitud. ¿Ves el cielo azul a través de los arcos?"
+   },
+   "photo": "arches and facade of the Colosseum"
+  },
+  {
+   "id": "arena-floor",
+   "title": {
+    "en": "The Wooden Arena Floor",
+    "es": "El Suelo de Madera de la Arena"
+   },
+   "text": {
+    "en": "Look down at the partial wooden floor stretching across the middle. Long ago, the entire floor was covered in wooden boards and sand. Gladiators and performers walked right on that level surface. The sand was used to soak up any liquid during the shows. Can you see the open gaps where the floor is missing? Those gaps show you the underground rooms hidden below. Thousands of cheering spectators sat on stone seats all around this space. Can you hear the imaginary roar of the ancient crowd in your mind?",
+    "es": "Mira el suelo de madera parcial en el centro mismo. Antes todo el suelo tenía tablas de madera y arena. Los gladiadores caminaban sobre esa superficie plana todos los días. La arena servía para absorber cualquier líquido de los juegos. ¿Ves los huecos abiertos donde falta el piso viejo? Esos huecos muestran las habitaciones oscuras ocultas abajo. Miles de personas se sentaban en gradas de piedra alrededor. ¿Oyes el gran ruido de la multitud antigua?"
+   },
+   "photo": "arena floor and underground of the Colosseum"
+  },
+  {
+   "id": "hypogeum",
+   "title": {
+    "en": "The Underground Labyrinth",
+    "es": "El Laberinto Subterráneo"
+   },
+   "text": {
+    "en": "Peer down into the open channels and stone walls below the floor. That hidden area is called the hypogeum, which means underground. Workers built many tunnels, rooms, and cages down there. Actors and animals waited in those dark rooms before their turn. Hidden elevators made of ropes and wooden pulleys lifted them up. Can you spot the narrow stone corridors where the workers walked? It was like a busy backstage area for ancient Roman shows. Can you picture how dark and busy it was down there?",
+    "es": "Mira los canales de piedra que están bajo el suelo. Esa zona secreta se llama hipogeo o área subterránea. Los obreros hicieron muchos túneles y jaulas allí abajo. Los actores y animales esperaban en la oscuridad más total. Ascensores especiales con cuerdas los subían hasta arriba. ¿Ves los pasillos estrechos por donde caminaba la gente? Era como un gran camerino para los artistas de Roma. ¿Te imaginas la gran actividad que había abajo?"
+   },
+   "photo": "underground hypogeum tunnels of the Colosseum"
+  },
+  {
+   "id": "attic-wall",
+   "title": {
+    "en": "The Upper Attic Wall",
+    "es": "El Muro Alto del Ático"
+   },
+   "text": {
+    "en": "Look all the way up at the highest part of the stone wall. That topmost section is called the attic level of the ancient building. Workers placed ornate corbels and brackets near the very top edge. Sailors used ropes anchored to those brackets to stretch a giant canvas awning. Can you see the small rectangular holes where the wooden beams once went? Those beams held up the fabric roof to protect people from the sun. Can you spot the brackets carved into the stone up there?",
+    "es": "Mira hacia arriba del todo en la parte más alta del muro. Esa zona superior se llama nivel de ático en el gran edificio. Los constructores colocaron ménsulas de piedra cerca del borde superior. Los marineros usaban cuerdas atadas allí para estirar un gran toldo de tela. ¿Ves los pequeños agujeros rectangulares donde iban las vigas de madera? Esos soportes sujetaban el techo de lona contra el sol intenso. ¿Puedes ver las ménsulas talladas en la piedra de arriba?"
+   },
+   "photo": "upper attic wall and brackets of the Colosseum"
+  }
+ ],
+ "sources": [
+  "https://www.natgeokids.com/uk/discover/history/romans/colosseum/",
+  "https://colosseo.rome.it/colosseum/"
+ ]
+}

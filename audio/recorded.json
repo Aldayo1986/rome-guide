@@ -1,0 +1,20 @@
+{
+ "audio/colosseum/welcome.en.mp3": "7d748fe0158ad2fac31c80af73d07f1cbb09dbf7a521c8441e09eaa0f6e84a04",
+ "audio/colosseum/welcome.es.mp3": "28a0bfceae039cf45e6f90d7dc48a3dba2562465b07fa3595adb037aa3087d49",
+ "audio/colosseum/arches.en.mp3": "20305925d01e67dc3da3ee5009ad2eef418c61884f4549804b245ffe386c502f",
+ "audio/colosseum/arches.es.mp3": "6cab87706cc348e9006c3c1c22a719c2611cd26004ca9a00161c2ccbbbdb55dd",
+ "audio/colosseum/arena-floor.en.mp3": "27b08524073631c560816741fa5178b38469840c33d563e623c3d2093e50142c",
+ "audio/colosseum/arena-floor.es.mp3": "fb0c33a0d1b0b45e1b9098f6d25e9089fa15a32b822628f3fd3c563c40586f65",
+ "audio/colosseum/hypogeum.en.mp3": "f6435935eec2d869097691a54b8c059d4d78e209684d4ea3dcfa5eeada4600a1",
+ "audio/colosseum/hypogeum.es.mp3": "2843a19ed16e6f7cc022fef408529e9b3f8f0f823756b0b745e1ac865f70e40c",
+ "audio/colosseum/attic-wall.en.mp3": "f3a598fc555917063bd35caa7fc1631b18f1d0ec3316b026fbb6037c3e3d9ec2",
+ "audio/colosseum/attic-wall.es.mp3": "790c8501cb08c35d1d7a02d358a8b4c096b09f974ef207f5b39e863270b7564f",
+ "audio/trevi/introduction.en.mp3": "70f21af6985a88fd1aaa3529eac75b8c919b8b036ae03ab7995b3f04b5a0a375",
+ "audio/trevi/introduction.es.mp3": "83d8dc4e3e4b99ac497f14485d5df645833760ef92743b41b4cc1b1ca951da02",
+ "audio/trevi/oceanus.en.mp3": "8471ae244ca57b24492b1fb7c9f578af351c5350856494e1e54e12a1afb7dcc3",
+ "audio/trevi/oceanus.es.mp3": "9a8bff0ba383b4543d15a7290f01cda786299da304a831bd976a858e4984cc51",
+ "audio/trevi/horses.en.mp3": "0c95298a4e3892090bf6bf46f14445c987a59526b6f2f86fd2416f282140604a",
+ "audio/trevi/horses.es.mp3": "9f8af3924e493b3dd138c80a62b074b791746961b3a06a973e1d82e169bbfb2a",
+ "audio/trevi/statues.en.mp3": "eed9503603cb9f93a4afbd1dc99badf48ed1acbf989aa4983b66ce008434f96f",
+ "audio/trevi/statues.es.mp3": "efc735485860dc7284fc816262c1300905c57ad357ebf950a7efb4514949017d"
+}

@@ -1,0 +1,342 @@
+{
+ "places": [
+  {
+   "id": "colosseum",
+   "name": {
+    "en": "The Colosseum",
+    "es": "El Coliseo"
+   },
+   "image": "images/colosseum/welcome.jpg?v=6fe139ede4",
+   "sections": [
+    {
+     "id": "welcome",
+     "title": {
+      "en": "Welcome to the Great Arena",
+      "es": "Te doy la bienvenida al Gran Teatro"
+     },
+     "text": {
+      "en": "Look up at the huge ring of stone walls around you. You are standing inside the Colosseum in Rome. Emperors and people of ancient Rome built this giant theatre. It is almost two thousand years old. Can you see the tall arches rising into the sky? People called it the Flavian Amphitheatre long ago. Millions of visitors come here every single year to see it. Touch the weathered stone wall with your hand right now. Can you feel how rough and old it is?",
+      "es": "Mira los grandes muros de piedra que te rodean ahora. Estás dentro del famoso Coliseo en la ciudad de Roma. Los antiguos emperadores construyeron este teatro gigante hace muchos años. Este edificio tiene casi dos mil años de edad. ¿Ves los altos arcos que suben hacia el cielo azul? La gente lo llamaba anfiteatro Flavio en el pasado. Millones de personas vienen cada año para mirar este lugar. Toca la piedra vieja con tu mano derecha con cuidado. ¿Sientes lo áspera y fría que está?"
+     },
+     "image": "images/colosseum/welcome.jpg?v=6fe139ede4",
+     "audio": {
+      "en": "audio/colosseum/welcome.en.mp3?v=c75391978c",
+      "es": "audio/colosseum/welcome.es.mp3?v=2b8a3ee554"
+     }
+    },
+    {
+     "id": "arches",
+     "title": {
+      "en": "The Three Levels of Arches",
+      "es": "Los Tres Niveles de Arcos"
+     },
+     "text": {
+      "en": "Count the rows of curved arches stacked on top of each other. There are three main rows with columns between them. The builders used strong concrete and brick to make them stay up. Look closely at the shapes of the curved openings. Can you find the empty spaces where statues used to stand? The top part has small square windows and holes for wooden poles. Those poles held up a giant cloth roof to shade the crowd. Can you imagine how bright the sunny Italian sky looks through them?",
+      "es": "Cuenta las filas de arcos curvos colocados unos sobre otros. Hay tres niveles principales con columnas bonitas entre ellos. Los constructores usaron ladrillo fuerte para mantener todo en pie. Mira de cerca las formas de las aberturas curvas hoy. ¿Ves espacios vacíos donde antes había estatuas de mármol? Arriba hay pequeñas ventanas cuadradas para los postes altos. Un gran techo de tela daba sombra a la gran multitud. ¿Ves el cielo azul a través de los arcos?"
+     },
+     "image": "images/colosseum/arches.jpg?v=e6bc26acd4",
+     "audio": {
+      "en": "audio/colosseum/arches.en.mp3?v=475fcb4731",
+      "es": "audio/colosseum/arches.es.mp3?v=ba3a814866"
+     }
+    },
+    {
+     "id": "arena-floor",
+     "title": {
+      "en": "The Wooden Arena Floor",
+      "es": "El Suelo de Madera de la Arena"
+     },
+     "text": {
+      "en": "Look down at the partial wooden floor stretching across the middle. Long ago, the entire floor was covered in wooden boards and sand. Gladiators and performers walked right on that level surface. The sand was used to soak up any liquid during the shows. Can you see the open gaps where the floor is missing? Those gaps show you the underground rooms hidden below. Thousands of cheering spectators sat on stone seats all around this space. Can you hear the imaginary roar of the ancient crowd in your mind?",
+      "es": "Mira el suelo de madera parcial en el centro mismo. Antes todo el suelo tenía tablas de madera y arena. Los gladiadores caminaban sobre esa superficie plana todos los días. La arena servía para absorber cualquier líquido de los juegos. ¿Ves los huecos abiertos donde falta el piso viejo? Esos huecos muestran las habitaciones oscuras ocultas abajo. Miles de personas se sentaban en gradas de piedra alrededor. ¿Oyes el gran ruido de la multitud antigua?"
+     },
+     "image": "images/colosseum/arena-floor.jpg?v=ebf368f697",
+     "audio": {
+      "en": "audio/colosseum/arena-floor.en.mp3?v=abb91d5dfc",
+      "es": "audio/colosseum/arena-floor.es.mp3?v=4603f90476"
+     }
+    },
+    {
+     "id": "hypogeum",
+     "title": {
+      "en": "The Underground Labyrinth",
+      "es": "El Laberinto Subterráneo"
+     },
+     "text": {
+      "en": "Peer down into the open channels and stone walls below the floor. That hidden area is called the hypogeum, which means underground. Workers built many tunnels, rooms, and cages down there. Actors and animals waited in those dark rooms before their turn. Hidden elevators made of ropes and wooden pulleys lifted them up. Can you spot the narrow stone corridors where the workers walked? It was like a busy backstage area for ancient Roman shows. Can you picture how dark and busy it was down there?",
+      "es": "Mira los canales de piedra que están bajo el suelo. Esa zona secreta se llama hipogeo o área subterránea. Los obreros hicieron muchos túneles y jaulas allí abajo. Los actores y animales esperaban en la oscuridad más total. Ascensores especiales con cuerdas los subían hasta arriba. ¿Ves los pasillos estrechos por donde caminaba la gente? Era como un gran camerino para los artistas de Roma. ¿Te imaginas la gran actividad que había abajo?"
+     },
+     "image": "images/colosseum/hypogeum.jpg?v=087cfd2de9",
+     "audio": {
+      "en": "audio/colosseum/hypogeum.en.mp3?v=5225d8b2e8",
+      "es": "audio/colosseum/hypogeum.es.mp3?v=f69639ff64"
+     }
+    },
+    {
+     "id": "attic-wall",
+     "title": {
+      "en": "The Upper Attic Wall",
+      "es": "El Muro Alto del Ático"
+     },
+     "text": {
+      "en": "Look all the way up at the highest part of the stone wall. That topmost section is called the attic level of the ancient building. Workers placed ornate corbels and brackets near the very top edge. Sailors used ropes anchored to those brackets to stretch a giant canvas awning. Can you see the small rectangular holes where the wooden beams once went? Those beams held up the fabric roof to protect people from the sun. Can you spot the brackets carved into the stone up there?",
+      "es": "Mira hacia arriba del todo en la parte más alta del muro. Esa zona superior se llama nivel de ático en el gran edificio. Los constructores colocaron ménsulas de piedra cerca del borde superior. Los marineros usaban cuerdas atadas allí para estirar un gran toldo de tela. ¿Ves los pequeños agujeros rectangulares donde iban las vigas de madera? Esos soportes sujetaban el techo de lona contra el sol intenso. ¿Puedes ver las ménsulas talladas en la piedra de arriba?"
+     },
+     "image": "images/colosseum/attic-wall.jpg?v=fe508cfa34",
+     "audio": {
+      "en": "audio/colosseum/attic-wall.en.mp3?v=ada007995c",
+      "es": "audio/colosseum/attic-wall.es.mp3?v=a856187360"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.natgeokids.com/uk/discover/history/romans/colosseum/",
+    "https://colosseo.rome.it/colosseum/"
+   ]
+  },
+  {
+   "id": "trevi",
+   "name": {
+    "en": "The Trevi Fountain",
+    "es": "La Fontana de Trevi"
+   },
+   "image": "images/trevi/introduction.jpg?v=19877f3d50",
+   "sections": [
+    {
+     "id": "introduction",
+     "title": {
+      "en": "Welcome to the Trevi Fountain",
+      "es": "Bienvenida a la Fontana de Trevi"
+     },
+     "text": {
+      "en": "Te doy la bienvenida a la gran fuente de Trevi. Look up at the huge white stone wall. Can you see all the carved statues and tall pillars? This place is taller than a tall house. Water is rushing down over the rocks everywhere. Listen to the loud splashing sounds all around you. People come from all over the world to see it. Look down at the deep blue water in the pool. It is very cold and very clear today. Can you spot the shiny coins resting at the bottom? Millions of people throw coins into the water every year. Close your eyes and listen to the water sing. Open them again and look at the huge stone palace. This is a very magical place right in the middle of Rome.",
+      "es": "Te doy la bienvenida a la gran fuente de Trevi. Mira hacia arriba y observa el gran muro de piedra blanca. ¿Puedes ver todas las estatuas talladas y las altas columnas? Este lugar es mucho más alto que una casa grande. El agua cae con fuerza sobre las rocas por todas partes. Escucha los fuertes sonidos de salpicaduras a tu alrededor. La gente viene de todo el mundo para contemplarla hoy. Mira hacia abajo al agua de color azul profundo de la piscina. Está muy fría y muy clara en este momento. ¿Puedes ver las monedas brillantes que descansan en el fondo? Millones de personas lanzan monedas al agua cada año. Cierra los ojos y escucha cómo canta el agua. Vuelve a abrirlos y mira el gran palacio de piedra. Este es un sitio muy mágico situado en el centro de Roma."
+     },
+     "image": "images/trevi/introduction.jpg?v=19877f3d50",
+     "audio": {
+      "en": "audio/trevi/introduction.en.mp3?v=19aca256d8",
+      "es": "audio/trevi/introduction.es.mp3?v=b0ab59aea1"
+     }
+    },
+    {
+     "id": "oceanus",
+     "title": {
+      "en": "The Giant Ocean King",
+      "es": "El gigante rey del océano"
+     },
+     "text": {
+      "en": "Look right at the middle of the big stone wall. Can you see the giant man standing tall inside? His name is Oceanus and he is a water king. He has a big beard and a very serious face. He is wearing a cloak that falls around his strong shoulders. He looks out over the rushing water and the happy crowd. Can you find his giant stone shell chariot beneath him? Two strong horses are pulling his shell through the rushing water. One horse is calm and the other horse looks very wild. Can you spot the men guiding the sea horses through the waves? They are blowing into seashell horns to make music. Look at how big the king is compared to everyone else. He stands like a guardian over all the rushing water here.",
+      "es": "Mira justo en el centro del gran muro de piedra. ¿Puedes ver al hombre gigante que se encuentra de pie adentro? Se llama Océano y es un rey del agua. Tiene una barba grande y un rostro muy serio. Lleva puesta una capa que cae sobre sus hombros fuertes. Mira hacia el agua que fluye y hacia la multitud alegre. ¿Puedes encontrar su carro de concha de piedra gigante debajo de él? Dos caballos fuertes tiran de su concha a través del agua rápida. Un caballo está tranquilo y el otro caballo se ve muy salvaje. ¿Puedes ver a los hombres guiando a los caballos marinos por las olas? Están soplando cuernos de caracol para hacer música. Mira qué tan grande es el rey en comparación con todos los demás. Se alza como un guardián sobre toda el agua que corre aquí."
+     },
+     "image": "images/trevi/oceanus.jpg?v=8319c92b68",
+     "audio": {
+      "en": "audio/trevi/oceanus.en.mp3?v=b368d5b25d",
+      "es": "audio/trevi/oceanus.es.mp3?v=1683806df8"
+     }
+    },
+    {
+     "id": "horses",
+     "title": {
+      "en": "The Water Horses",
+      "es": "Los caballos de agua"
+     },
+     "text": {
+      "en": "Look closely at the creatures pulling the king in his shell. They are sea horses with the bodies of strong real horses. Their back halves end in curvy fish tails covered in scales. Can you see them splashing through the white foam of the water? One horse is turning its head to the left side. The other horse is looking straight ahead with wide open eyes. They look like they are swimming fast through a stormy sea. Can you find the men with them holding long reins? These helpers are called tritons and they help steer the chariot. Water is pouring out from under the heavy hooves of the horses. Every muscle on their stone bodies looks strong and ready to move. Touch the cold stone wall with your hand if you are close. Imagine these stone creatures coming alive to swim in the sea.",
+      "es": "Mira de cerca a las criaturas que tiran del rey en su concha. Son caballos marinos con cuerpos de caballos reales y fuertes. Sus mitades traseras terminan en colas de pez con escamas. ¿Puedes verlos salpicando a través de la blanca espuma del agua? Un caballo está girando la cabeza hacia el lado izquierdo. El otro caballo mira directo hacia adelante con los ojos muy abiertos. Parece que están nadando rápido a través de un mar tormentoso. ¿Puedes encontrar a los hombres que los acompañan sosteniendo riendas largas? Estos ayudantes se llaman tritones y ayudan a conducir el carro. El agua sale brotando por debajo de los pesados cascos de los caballos. Cada músculo de sus cuerpos de piedra se ve fuerte y listo. Toca el muro de piedra fría con tu mano si estás cerca. Imagina que estas criaturas de piedra cobran vida para nadar."
+     },
+     "image": "images/trevi/horses.jpg?v=af41d1194d",
+     "audio": {
+      "en": "audio/trevi/horses.en.mp3?v=d90f96c64f",
+      "es": "audio/trevi/horses.es.mp3?v=6d122403f8"
+     }
+    },
+    {
+     "id": "statues",
+     "title": {
+      "en": "The Two Lady Statues",
+      "es": "Las dos estatuas de señoras"
+     },
+     "text": {
+      "en": "Look at the tall niches on the left and right sides. Can you see two stone ladies standing inside the high walls? Each lady is standing tall next to a column with a crown. The lady on the right is holding a cup for fresh water. She represents good health and the clean water of the spring. The lady on the left is holding a plate of rich fruits. She represents the crops that grow strong from the river water. Can you find the carved stone panels placed right above their heads? Those panels show stories from a long time ago in Rome. People carved every single flower and leaf on those stone walls. Look at the lovely details carved into their long flowing dresses. They have been standing there watching the fountain for hundreds of years. Can you count all the pillars standing around the two ladies now?",
+      "es": "Mira los altos nichos en los lados izquierdo y derecho. ¿Puedes ver a dos señoras de piedra de pie dentro de los muros altos? Cada señora está de pie junto a una columna con una corona. La señora de la derecha sostiene una copa para agua fresca. Ella representa la buena salud y el agua limpia del manantial. La señora de la izquierda sostiene un plato lleno de frutas ricas. Ella representa las cosechas que crecen fuertes con el agua del río. ¿Puedes encontrar los paneles de piedra tallada colocados justo arriba de sus cabezas? Esos paneles muestran historias de hace mucho tiempo en Roma. La gente talló cada flor y cada hoja en esos muros de piedra. Mira los detalles bonitos tallados en sus vestidos largos y sueltos. Han estado allí de pie cuidando la fuente durante cientos de años. ¿Puedes contar todas las columnas que rodean a las dos señoras ahora?"
+     },
+     "image": "images/trevi/statues.jpg?v=fb0805b9b8",
+     "audio": {
+      "en": "audio/trevi/statues.en.mp3?v=a8e0410fe9",
+      "es": "audio/trevi/statues.es.mp3?v=fe88bd637e"
+     }
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Trevi_Fountain",
+    "https://www.turismoroma.it/en/places/trevi-fountain"
+   ]
+  }
+ ],
+ "credits": [
+  {
+   "file": "File:Rome Colosseum exterior 2.jpg",
+   "author": "Nicholas Hartmann",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_2.jpg"
+  },
+  {
+   "file": "File:Colosseum Interior 9 (14819287900).jpg",
+   "author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Colosseum_Interior_9_(14819287900).jpg"
+  },
+  {
+   "file": "File:Rome Colosseum exterior 1.jpg",
+   "author": "Nicholas Hartmann",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_1.jpg"
+  },
+  {
+   "file": "File:Hypogeum 2 (15005528602).jpg",
+   "author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hypogeum_2_(15005528602).jpg"
+  },
+  {
+   "file": "File:Rome Colosseum exterior panorama.jpg",
+   "author": "Nicholas Hartmann",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_panorama.jpg"
+  },
+  {
+   "file": "File:\"Triton with winged sea-horse\" (1759-1762) by Pietro Bracci (Rome 1700-Rome 1773) - The fountain of Trevi in Rome (24318132555).jpg",
+   "author": "Carlo Raso from Naples, Italy",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:%22Triton_with_winged_sea-horse%22_(1759-1762)_by_Pietro_Bracci_(Rome_1700-Rome_1773)_-_The_fountain_of_Trevi_in_Rome_(24318132555).jpg"
+  },
+  {
+   "file": "File:Fontaine Trevi - Rome.jpg",
+   "author": "Wilfredor",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fontaine_Trevi_-_Rome.jpg"
+  },
+  {
+   "file": "File:Oceanus (Trevi fountain).jpg",
+   "author": "Wilfredor",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oceanus_(Trevi_fountain).jpg"
+  },
+  {
+   "file": "File:Trevi Fountain (48423925721).jpg",
+   "author": "Gary Todd from Xinzheng, China",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_(48423925721).jpg"
+  }
+ ],
+ "files": [
+  {
+   "url": "images/colosseum/welcome.jpg?v=6fe139ede4",
+   "size": 136586
+  },
+  {
+   "url": "audio/colosseum/welcome.en.mp3?v=c75391978c",
+   "size": 245805
+  },
+  {
+   "url": "audio/colosseum/welcome.es.mp3?v=2b8a3ee554",
+   "size": 252333
+  },
+  {
+   "url": "images/colosseum/arches.jpg?v=e6bc26acd4",
+   "size": 194246
+  },
+  {
+   "url": "audio/colosseum/arches.en.mp3?v=475fcb4731",
+   "size": 256365
+  },
+  {
+   "url": "audio/colosseum/arches.es.mp3?v=ba3a814866",
+   "size": 235245
+  },
+  {
+   "url": "images/colosseum/arena-floor.jpg?v=ebf368f697",
+   "size": 277657
+  },
+  {
+   "url": "audio/colosseum/arena-floor.en.mp3?v=abb91d5dfc",
+   "size": 271341
+  },
+  {
+   "url": "audio/colosseum/arena-floor.es.mp3?v=4603f90476",
+   "size": 231021
+  },
+  {
+   "url": "images/colosseum/hypogeum.jpg?v=087cfd2de9",
+   "size": 499704
+  },
+  {
+   "url": "audio/colosseum/hypogeum.en.mp3?v=5225d8b2e8",
+   "size": 267501
+  },
+  {
+   "url": "audio/colosseum/hypogeum.es.mp3?v=f69639ff64",
+   "size": 227373
+  },
+  {
+   "url": "images/colosseum/attic-wall.jpg?v=fe508cfa34",
+   "size": 194284
+  },
+  {
+   "url": "audio/colosseum/attic-wall.en.mp3?v=ada007995c",
+   "size": 251565
+  },
+  {
+   "url": "audio/colosseum/attic-wall.es.mp3?v=a856187360",
+   "size": 232557
+  },
+  {
+   "url": "images/trevi/introduction.jpg?v=19877f3d50",
+   "size": 170745
+  },
+  {
+   "url": "audio/trevi/introduction.en.mp3?v=19aca256d8",
+   "size": 357357
+  },
+  {
+   "url": "audio/trevi/introduction.es.mp3?v=b0ab59aea1",
+   "size": 361581
+  },
+  {
+   "url": "images/trevi/oceanus.jpg?v=8319c92b68",
+   "size": 480359
+  },
+  {
+   "url": "audio/trevi/oceanus.en.mp3?v=b368d5b25d",
+   "size": 354477
+  },
+  {
+   "url": "audio/trevi/oceanus.es.mp3?v=1683806df8",
+   "size": 346221
+  },
+  {
+   "url": "images/trevi/horses.jpg?v=af41d1194d",
+   "size": 290041
+  },
+  {
+   "url": "audio/trevi/horses.en.mp3?v=d90f96c64f",
+   "size": 372909
+  },
+  {
+   "url": "audio/trevi/horses.es.mp3?v=6d122403f8",
+   "size": 379821
+  },
+  {
+   "url": "images/trevi/statues.jpg?v=fb0805b9b8",
+   "size": 227570
+  },
+  {
+   "url": "audio/trevi/statues.en.mp3?v=a8e0410fe9",
+   "size": 390957
+  },
+  {
+   "url": "audio/trevi/statues.es.mp3?v=fe88bd637e",
+   "size": 418221
+  }
+ ]
+}

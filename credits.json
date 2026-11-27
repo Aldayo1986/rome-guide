@@ -1,0 +1,56 @@
+{
+ "images/colosseum/welcome.jpg": {
+  "file": "File:Rome Colosseum exterior panorama.jpg",
+  "author": "Nicholas Hartmann",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_panorama.jpg"
+ },
+ "images/colosseum/arches.jpg": {
+  "file": "File:Rome Colosseum exterior 2.jpg",
+  "author": "Nicholas Hartmann",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_2.jpg"
+ },
+ "images/colosseum/arena-floor.jpg": {
+  "file": "File:Colosseum Interior 9 (14819287900).jpg",
+  "author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Colosseum_Interior_9_(14819287900).jpg"
+ },
+ "images/colosseum/hypogeum.jpg": {
+  "file": "File:Hypogeum 2 (15005528602).jpg",
+  "author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hypogeum_2_(15005528602).jpg"
+ },
+ "images/colosseum/attic-wall.jpg": {
+  "file": "File:Rome Colosseum exterior 1.jpg",
+  "author": "Nicholas Hartmann",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_1.jpg"
+ },
+ "images/trevi/introduction.jpg": {
+  "file": "File:Fontaine Trevi - Rome.jpg",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fontaine_Trevi_-_Rome.jpg"
+ },
+ "images/trevi/oceanus.jpg": {
+  "file": "File:Oceanus (Trevi fountain).jpg",
+  "author": "Wilfredor",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Oceanus_(Trevi_fountain).jpg"
+ },
+ "images/trevi/horses.jpg": {
+  "file": "File:\"Triton with winged sea-horse\" (1759-1762) by Pietro Bracci (Rome 1700-Rome 1773) - The fountain of Trevi in Rome (24318132555).jpg",
+  "author": "Carlo Raso from Naples, Italy",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:%22Triton_with_winged_sea-horse%22_(1759-1762)_by_Pietro_Bracci_(Rome_1700-Rome_1773)_-_The_fountain_of_Trevi_in_Rome_(24318132555).jpg"
+ },
+ "images/trevi/statues.jpg": {
+  "file": "File:Trevi Fountain (48423925721).jpg",
+  "author": "Gary Todd from Xinzheng, China",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_(48423925721).jpg"
+ }
+}
