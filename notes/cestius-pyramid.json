@@ -1,0 +1,25 @@
+{
+ "checked_by": "NVIDIA",
+ "notes": [
+  {
+   "section": "surprise",
+   "problem": "Claims the pyramid is 'about as tall as a building with twelve floors.' The Pyramid of Cestius is about 27 metres tall, roughly a 9-storey building, not 12. This figure could not be confirmed and appears exaggerated.",
+   "evidence": ""
+  },
+  {
+   "section": "race",
+   "problem": "Claims the heirs had to finish the pyramid in 330 days or lose the inheritance, 'written on the pyramid.' I could not confirm this specific claim via search; it remains doubtful/unverified.",
+   "evidence": ""
+  },
+  {
+   "section": "walls",
+   "problem": "Spanish grammar error: '¿Qué gritaría al llegar los visitantes?' is incorrect. Should be '¿Qué gritaría cuando llegaran los visitantes?' or '¿Qué gritaría a la llegada de los visitantes?'.",
+   "evidence": ""
+  },
+  {
+   "section": "inside",
+   "problem": "Asks the child to 'look for the little door near the bottom' and 'spot it.' The pyramid is fenced off and the entrance door is not something a visitor can actually see or approach from the outside.",
+   "evidence": ""
+  }
+ ]
+}

@@ -52,5 +52,389 @@
   "author": "Gary Todd from Xinzheng, China",
   "license": "Public domain",
   "page": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_(48423925721).jpg"
+ },
+ "images/vatican/square.jpg": {
+  "file": "File:Saint Peter's Square from the dome.jpg",
+  "author": "valyag",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Saint_Peter%27s_Square_from_the_dome.jpg"
+ },
+ "images/vatican/obelisk.jpg": {
+  "file": "File:Obelisk Saint Peter square Vatican.jpg",
+  "author": "Jebulon",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Obelisk_Saint_Peter_square_Vatican.jpg"
+ },
+ "images/vatican/guards.jpg": {
+  "file": "File:Swiss guard Vatican City.jpg",
+  "author": "Jebulon",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Swiss_guard_Vatican_City.jpg"
+ },
+ "images/vatican/pieta.jpg": {
+  "file": "File:Michelangelo's Pietà Saint Peter's Basilica Vatican City.jpg",
+  "author": "Jebulon",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_Piet%C3%A0_Saint_Peter%27s_Basilica_Vatican_City.jpg"
+ },
+ "images/vatican/canopy.jpg": {
+  "file": "File:Baldacchino di San Pietro, G L Bernini.jpg",
+  "author": "Erik Drost",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Baldacchino_di_San_Pietro,_G_L_Bernini.jpg"
+ },
+ "images/vatican/dome.jpg": {
+  "file": "File:S. Pietro May 2022-15.jpg",
+  "author": "Alvesgaspar",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:S._Pietro_May_2022-15.jpg"
+ },
+ "images/vatican/sistine-ceiling.jpg": {
+  "file": "File:Lightmatter Sistine Chapel ceiling.jpg",
+  "author": "unknown",
+  "license": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Lightmatter_Sistine_Chapel_ceiling.jpg"
+ },
+ "images/vatican/judgement-wall.jpg": {
+  "file": "File:Last Judgement (Michelangelo).jpg",
+  "author": "Michelangelo",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg"
+ },
+ "images/vatican-museums/pinecone.jpg": {
+  "file": "File:Cortile della Pigna (Vatican Museums) September 2015-2.jpg",
+  "author": "Alvesgaspar",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cortile_della_Pigna_(Vatican_Museums)_September_2015-2.jpg"
+ },
+ "images/vatican-museums/laocoon.jpg": {
+  "file": "File:Laocoon and His Sons.jpg",
+  "author": "Hagesandros, Athenedoros, and Polydoros",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Laocoon_and_His_Sons.jpg"
+ },
+ "images/vatican-museums/maps.jpg": {
+  "file": "File:Galleria delle carte geografiche (Vatican Museums) September 2015-1a.jpg",
+  "author": "Alvesgaspar",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Galleria_delle_carte_geografiche_(Vatican_Museums)_September_2015-1a.jpg"
+ },
+ "images/vatican-museums/raphael-school.jpg": {
+  "file": "File:The School of Athens Fresco by Raphael (Ank Kumar, Infosys Limited) 02.jpg",
+  "author": "Ank Kumar",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_School_of_Athens_Fresco_by_Raphael_(Ank_Kumar,_Infosys_Limited)_02.jpg"
+ },
+ "images/vatican-museums/spiral.jpg": {
+  "file": "File:Vatican Museums Spiral Staircase 2012.jpg",
+  "author": "Colin",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vatican_Museums_Spiral_Staircase_2012.jpg"
+ },
+ "images/pantheon/porch.jpg": {
+  "file": "File:Pantheon-Exterior-Front-Rome.jpg",
+  "author": "Yair Haklai",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pantheon-Exterior-Front-Rome.jpg"
+ },
+ "images/pantheon/dome.jpg": {
+  "file": "File:Pantheon (Rome) Dome interior.jpg",
+  "author": "Uhooep",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_Dome_interior.jpg"
+ },
+ "images/pantheon/oculus.jpg": {
+  "file": "File:Oculus of the Pantheon, Rome.jpg",
+  "author": "Quentin Lowagie / Klow",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Oculus_of_the_Pantheon,_Rome.jpg"
+ },
+ "images/pantheon/floor.jpg": {
+  "file": "File:Marble Floor, Pantheon, Rome. (6065456872).jpg",
+  "author": "Larry from Charlottetown, PEI, Canada",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Marble_Floor,_Pantheon,_Rome._(6065456872).jpg"
+ },
+ "images/pantheon/raphael.jpg": {
+  "file": "File:The tomb of Raphael in the Pantheon in Rome, Italy (Ank Kumar) 02.jpg",
+  "author": "Ank Kumar",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_tomb_of_Raphael_in_the_Pantheon_in_Rome,_Italy_(Ank_Kumar)_02.jpg"
+ },
+ "images/cestius-pyramid/surprise.jpg": {
+  "file": "File:Piazzale Ostiense Piramide porta san Paolo.jpg",
+  "author": "Blackcat",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Piazzale_Ostiense_Piramide_porta_san_Paolo.jpg"
+ },
+ "images/cestius-pyramid/race.jpg": {
+  "file": "File:East Face, Pyramid of Caius Cestius (Rome).jpg",
+  "author": "MumblerJamie",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:East_Face,_Pyramid_of_Caius_Cestius_(Rome).jpg"
+ },
+ "images/cestius-pyramid/walls.jpg": {
+  "file": "File:Roma.Porta San Paolo incisione Falda.jpg",
+  "author": "Giovanni Battista Falda",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Roma.Porta_San_Paolo_incisione_Falda.jpg"
+ },
+ "images/cestius-pyramid/inside.jpg": {
+  "file": "File:Ancient Pyramid - in Rome (33593514408).jpg",
+  "author": "Mike McBey",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ancient_Pyramid_-_in_Rome_(33593514408).jpg"
+ },
+ "images/hadrian-temple/columns.jpg": {
+  "file": "File:Roma - Il Tempio di Adriano (28921309488).jpg",
+  "author": "Fred Romero from Paris, France",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Roma_-_Il_Tempio_di_Adriano_(28921309488).jpg"
+ },
+ "images/hadrian-temple/leaves.jpg": {
+  "file": "File:Rome Temple of Hadrian 1.jpg",
+  "author": "Nicholas Hartmann",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rome_Temple_of_Hadrian_1.jpg"
+ },
+ "images/hadrian-temple/below.jpg": {
+  "file": "File:Roma - Il Tempio di Adriano (42794644431).jpg",
+  "author": "Fred Romero from Paris, France",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Roma_-_Il_Tempio_di_Adriano_(42794644431).jpg"
+ },
+ "images/hadrian-temple/new-house.jpg": {
+  "file": "File:Tempio di Adriano esterno.jpg",
+  "author": "Hugo DK",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Tempio_di_Adriano_esterno.jpg"
+ },
+ "images/augustus-mausoleum/circle.jpg": {
+  "file": "File:Photographs of the Mausoleum of Augustus 14 (cropped).jpg",
+  "author": "MumblerJamie",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Photographs_of_the_Mausoleum_of_Augustus_14_(cropped).jpg"
+ },
+ "images/augustus-mausoleum/garden-roof.jpg": {
+  "file": "File:Rinascita del Mausoleo di Augusto Roma Capitale e Fondazione TIM 2 maggio 2017 (6) (33551005774).jpg",
+  "author": "TIMnewsroom",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rinascita_del_Mausoleo_di_Augusto_Roma_Capitale_e_Fondazione_TIM_2_maggio_2017_(6)_(33551005774).jpg"
+ },
+ "images/augustus-mausoleum/many-lives.jpg": {
+  "file": "File:Roma-mausoleo di augusto.jpg",
+  "author": "ryarwood",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Roma-mausoleo_di_augusto.jpg"
+ },
+ "images/augustus-mausoleum/square.jpg": {
+  "file": "File:Photographs of the Mausoleum of Augustus 22.jpg",
+  "author": "MumblerJamie",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Photographs_of_the_Mausoleum_of_Augustus_22.jpg"
+ },
+ "images/palazzo-borghese/piano.jpg": {
+  "file": "File:Campo Marzio - Ripetta e cembalo Borghese 1180205-6.JPG",
+  "author": "Lalupa",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Campo_Marzio_-_Ripetta_e_cembalo_Borghese_1180205-6.JPG"
+ },
+ "images/palazzo-borghese/keyboard.jpg": {
+  "file": "File:Campo Marzio - Palazzo Borghese verso Ripetta 1000167.JPG",
+  "author": "user:Lalupa",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Campo_Marzio_-_Palazzo_Borghese_verso_Ripetta_1000167.JPG"
+ },
+ "images/palazzo-borghese/family.jpg": {
+  "file": "File:GalleriaBorgheseStemmaSuPiedistallo.jpg",
+  "author": "MM",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:GalleriaBorgheseStemmaSuPiedistallo.jpg"
+ },
+ "images/palazzo-borghese/courtyard.jpg": {
+  "file": "File:Binnenplaats van Palazzo Borghese in Rome, RP-F-2001-7-633A-13.jpg",
+  "author": "Rijksmuseum",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Binnenplaats_van_Palazzo_Borghese_in_Rome,_RP-F-2001-7-633A-13.jpg"
+ },
+ "images/castel-santangelo/round.jpg": {
+  "file": "File:Rome (IT), Engelsburg -- 2013 -- 4359.jpg",
+  "author": "Dietmar Rabich",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rome_(IT),_Engelsburg_--_2013_--_4359.jpg"
+ },
+ "images/castel-santangelo/angel.jpg": {
+  "file": "File:Bronze statue of Saint Michael at Castel Sant'Angelo (Rome).JPG",
+  "author": "Alf van Beem",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Bronze_statue_of_Saint_Michael_at_Castel_Sant%27Angelo_(Rome).JPG"
+ },
+ "images/castel-santangelo/bridge.jpg": {
+  "file": "File:0 Ange à la couronne de P. Naldini - Ponte Sant'Angelo - Rome.JPG",
+  "author": "Jean-Pol GRANDMONT",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:0_Ange_%C3%A0_la_couronne_de_P._Naldini_-_Ponte_Sant%27Angelo_-_Rome.JPG"
+ },
+ "images/castel-santangelo/passage.jpg": {
+  "file": "File:Passetto vaticano 04.JPG",
+  "author": "Sailko",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Passetto_vaticano_04.JPG"
+ },
+ "images/castel-santangelo/terrace.jpg": {
+  "file": "File:Vista di Roma dal Castel Sant'Angelo 155Mpx.jpg",
+  "author": "KOSTYÁL, Zsigmond HoremWeb Place of Auditions",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Vista_di_Roma_dal_Castel_Sant%27Angelo_155Mpx.jpg"
+ },
+ "images/largo-argentina/hole.jpg": {
+  "file": "File:Largo di Torre Argentina, Roman Republican Ruins (48424786426).jpg",
+  "author": "Gary Todd from Xinzheng, China",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Largo_di_Torre_Argentina,_Roman_Republican_Ruins_(48424786426).jpg"
+ },
+ "images/largo-argentina/round.jpg": {
+  "file": "File:Largo argentina, tempio B 04.JPG",
+  "author": "sailko",
+  "license": "CC BY 2.5",
+  "page": "https://commons.wikimedia.org/wiki/File:Largo_argentina,_tempio_B_04.JPG"
+ },
+ "images/largo-argentina/cats.jpg": {
+  "file": "File:Cat Sanctuary, Cats, Largo di Torre Argentina, Rome - 398 (19257774921).jpg",
+  "author": "Andy Rusch from Santa Barbara, USA",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cat_Sanctuary,_Cats,_Largo_di_Torre_Argentina,_Rome_-_398_(19257774921).jpg"
+ },
+ "images/largo-argentina/caesar.jpg": {
+  "file": "File:Curia of Pompey.jpg",
+  "author": "Sotamies",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Curia_of_Pompey.jpg"
+ },
+ "images/largo-argentina/tower.jpg": {
+  "file": "File:Torre del papito - argentina.JPG",
+  "author": "Lalupa",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Torre_del_papito_-_argentina.JPG"
+ },
+ "images/piazza-navona/shape.jpg": {
+  "file": "File:Piazza Navona 1.jpg",
+  "author": "Myrabella",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_1.jpg"
+ },
+ "images/piazza-navona/rivers.jpg": {
+  "file": "File:Piazza Navona Gange fontana dei Fiumi Roma.jpg",
+  "author": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_Gange_fontana_dei_Fiumi_Roma.jpg"
+ },
+ "images/piazza-navona/church.jpg": {
+  "file": "File:0 Sant'Agnese in Agone - Piazza Nanona - Rome 2.JPG",
+  "author": "Jean-Pol GRANDMONT",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:0_Sant%27Agnese_in_Agone_-_Piazza_Nanona_-_Rome_2.JPG"
+ },
+ "images/piazza-navona/moor.jpg": {
+  "file": "File:Statue fountain piazza Navona, Rome, Italy.jpg",
+  "author": "Jebulon",
+  "license": "CC0",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_fountain_piazza_Navona,_Rome,_Italy.jpg"
+ },
+ "images/piazza-navona/neptune.jpg": {
+  "file": "File:Fountain of Neptune (Fontana del Nettuno) Piazza Navona Rome, Italy (Ank Kumar, Infosys Limited) 03.jpg",
+  "author": "Ank Kumar",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fountain_of_Neptune_(Fontana_del_Nettuno)_Piazza_Navona_Rome,_Italy_(Ank_Kumar,_Infosys_Limited)_03.jpg"
+ },
+ "images/spanish-steps/stairs.jpg": {
+  "file": "File:Rome Trinita dei Monti 2020 P11 Scalinata.jpg",
+  "author": "Fallaner",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Rome_Trinita_dei_Monti_2020_P11_Scalinata.jpg"
+ },
+ "images/spanish-steps/boat.jpg": {
+  "file": "File:Fontana della Barcaccia in Rome, Italy, July 2011.jpg",
+  "author": "MichalPL",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fontana_della_Barcaccia_in_Rome,_Italy,_July_2011.jpg"
+ },
+ "images/spanish-steps/top.jpg": {
+  "file": "File:Sallustiano obelisk -leaning towards- the background of the Church of the Santissima Trinità dei Monti. Rome, Italy.jpg",
+  "author": "Mstyslav Chernov",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Sallustiano_obelisk_-leaning_towards-_the_background_of_the_Church_of_the_Santissima_Trinit%C3%A0_dei_Monti._Rome,_Italy.jpg"
+ },
+ "images/spanish-steps/rules.jpg": {
+  "file": "File:The Spanish Steps, as seen from the Fontana della Barcaccia in the Piazza di Spagna, Sallustiano obelisk against background of the Church of the Santissima Trinità dei Monti. Rome, Italy.jpg",
+  "author": "Mstyslav Chernov",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:The_Spanish_Steps,_as_seen_from_the_Fontana_della_Barcaccia_in_the_Piazza_di_Spagna,_Sallustiano_obelisk_against_background_of_the_Church_of_the_Santissima_Trinit%C3%A0_dei_Monti._Rome,_Italy.jpg"
+ },
+ "images/spanish-steps/poet.jpg": {
+  "file": "File:Keats-Shelley House.jpg",
+  "author": "Keats1795",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Keats-Shelley_House.jpg"
+ },
+ "images/piazza-del-popolo/obelisk.jpg": {
+  "file": "File:Obelisco Flaminio, Plaza del Pueblo, Roma, Italia, 2022-09-14, DD 04.jpg",
+  "author": "Diego Delso",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Obelisco_Flaminio,_Plaza_del_Pueblo,_Roma,_Italia,_2022-09-14,_DD_04.jpg"
+ },
+ "images/piazza-del-popolo/lions.jpg": {
+  "file": "File:Fontana dell' Obelisco 1 (15618018390).jpg",
+  "author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fontana_dell%27_Obelisco_1_(15618018390).jpg"
+ },
+ "images/piazza-del-popolo/twins.jpg": {
+  "file": "File:20140803 Santa Maria dei Miracoli and Santa Maria in Montesanto 0173.jpg",
+  "author": "Jakub Hałun",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:20140803_Santa_Maria_dei_Miracoli_and_Santa_Maria_in_Montesanto_0173.jpg"
+ },
+ "images/piazza-del-popolo/gate.jpg": {
+  "file": "File:0 Porta del Popolo (Rome).JPG",
+  "author": "Jean-Pol GRANDMONT",
+  "license": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:0_Porta_del_Popolo_(Rome).JPG"
+ },
+ "images/piazza-del-popolo/terrace.jpg": {
+  "file": "File:Fontana della Dea di Roma (15804435382).jpg",
+  "author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fontana_della_Dea_di_Roma_(15804435382).jpg"
+ },
+ "images/villa-borghese/park.jpg": {
+  "file": "File:Pines - Villa Borghese - Rome, Italy - DSC04555.jpg",
+  "author": "Daderot",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Pines_-_Villa_Borghese_-_Rome,_Italy_-_DSC04555.jpg"
+ },
+ "images/villa-borghese/lake.jpg": {
+  "file": "File:Laghetto and Tempio di Esculapio in Villa Borghese 08.jpg",
+  "author": "Krzysztof Golik",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Laghetto_and_Tempio_di_Esculapio_in_Villa_Borghese_08.jpg"
+ },
+ "images/villa-borghese/water-clock.jpg": {
+  "file": "File:Hydrochronometer by Embriaco (total view with signs).jpg",
+  "author": "User:Mattes",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Hydrochronometer_by_Embriaco_(total_view_with_signs).jpg"
+ },
+ "images/villa-borghese/gallery.jpg": {
+  "file": "File:Galleria borghese facade.jpg",
+  "author": "Alessio Damato",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Galleria_borghese_facade.jpg"
+ },
+ "images/villa-borghese/view.jpg": {
+  "file": "File:Statue of Annibale Caro.jpg",
+  "author": "Krzysztof Golik",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Annibale_Caro.jpg"
  }
 }

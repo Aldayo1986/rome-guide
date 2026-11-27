@@ -12,7 +12,7 @@
     "es": "Bienvenida a la Fontana de Trevi"
    },
    "text": {
-    "en": "Te doy la bienvenida a la gran fuente de Trevi. Look up at the huge white stone wall. Can you see all the carved statues and tall pillars? This place is taller than a tall house. Water is rushing down over the rocks everywhere. Listen to the loud splashing sounds all around you. People come from all over the world to see it. Look down at the deep blue water in the pool. It is very cold and very clear today. Can you spot the shiny coins resting at the bottom? Millions of people throw coins into the water every year. Close your eyes and listen to the water sing. Open them again and look at the huge stone palace. This is a very magical place right in the middle of Rome.",
+    "en": "Welcome to the great Trevi Fountain. Look up at the huge white stone wall. Can you see all the carved statues and tall pillars? This place is taller than a tall house. Water is rushing down over the rocks everywhere. Listen to the loud splashing sounds all around you. People come from all over the world to see it. Look down at the deep blue water in the pool. It is very cold and very clear today. Can you spot the shiny coins resting at the bottom? Millions of people throw coins into the water every year. Close your eyes and listen to the water sing. Open them again and look at the huge stone palace. This is a very magical place right in the middle of Rome.",
     "es": "Te doy la bienvenida a la gran fuente de Trevi. Mira hacia arriba y observa el gran muro de piedra blanca. ¿Puedes ver todas las estatuas talladas y las altas columnas? Este lugar es mucho más alto que una casa grande. El agua cae con fuerza sobre las rocas por todas partes. Escucha los fuertes sonidos de salpicaduras a tu alrededor. La gente viene de todo el mundo para contemplarla hoy. Mira hacia abajo al agua de color azul profundo de la piscina. Está muy fría y muy clara en este momento. ¿Puedes ver las monedas brillantes que descansan en el fondo? Millones de personas lanzan monedas al agua cada año. Cierra los ojos y escucha cómo canta el agua. Vuelve a abrirlos y mira el gran palacio de piedra. Este es un sitio muy mágico situado en el centro de Roma."
    },
    "photo": "Trevi Fountain grand facade and pool"
@@ -57,5 +57,8 @@
  "sources": [
   "https://en.wikipedia.org/wiki/Trevi_Fountain",
   "https://www.turismoroma.it/en/places/trevi-fountain"
+ ],
+ "corrected_by_claude": [
+  "introduction (en)"
  ]
 }

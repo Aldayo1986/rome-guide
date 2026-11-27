@@ -1,0 +1,62 @@
+{
+ "id": "palazzo-borghese",
+ "name": {
+  "en": "Palazzo Borghese",
+  "es": "El Palacio Borghese"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "piano",
+   "title": {
+    "en": "The Palace Shaped Like an Instrument",
+    "es": "El palacio con forma de instrumento"
+   },
+   "text": {
+    "en": "This long building is Palazzo Borghese. A palazzo is a very grand house in a city. This one has a funny nickname. Romans call it the harpsichord. A harpsichord is an old instrument with keys, a bit like a piano. Why? Because from above, the palace has a similar shape. It is wide at one end and narrow at the other. Walk along one side and look at all the windows. Does the wall go straight, or does it turn? If your home had an instrument shape, which instrument would you choose?",
+    "es": "Este edificio tan largo es el Palacio Borghese. Un palacio es una casa muy grandiosa. Este tiene un apodo divertido. Los romanos lo llaman el clavecín. Un clavecín es un instrumento antiguo con teclas, parecido a un piano. ¿Por qué? Porque visto desde arriba, el palacio tiene una forma parecida. Es ancho por un extremo y estrecho por el otro. Camina junto a un lado y mira todas las ventanas. ¿El muro sigue recto o cambia de dirección? Si tu casa tuviera forma de instrumento, ¿cuál elegirías?"
+   },
+   "photo": "Palazzo Borghese Rome facade"
+  },
+  {
+   "id": "keyboard",
+   "title": {
+    "en": "The Keyboard",
+    "es": "El teclado"
+   },
+   "text": {
+    "en": "Now find the narrow end of the palace, near the river. Romans call this part the keyboard. It is a small front with balconies, one above another. A balcony is a little platform outside a window. People inside could step out and look at the view. Long ago, the river came with boats close by. Look up and count the balconies you can see. How many did you find? Imagine you are standing up there. What would you wave at? Pretend to play a tune on a giant keyboard.",
+    "es": "Ahora busca el extremo estrecho del palacio, cerca del río. Los romanos llaman a esta parte el teclado. Es una fachada pequeña con balcones, uno encima de otro. Un balcón es una plataforma que sobresale delante de una ventana. Desde dentro se podía salir a mirar el paisaje. Hace mucho, por el río cercano pasaban barcos. Mira hacia arriba y cuenta los balcones que ves. ¿Cuántos has encontrado? Imagina que estás allí arriba. ¿A quién saludarías? Haz como si tocaras una canción en un teclado gigante."
+   },
+   "photo": "Palazzo Borghese Via di Ripetta facade balconies"
+  },
+  {
+   "id": "family",
+   "title": {
+    "en": "The Eagle and the Dragon",
+    "es": "El águila y el dragón"
+   },
+   "text": {
+    "en": "Whose house was this? It belonged to the Borghese family. They were very rich and important. One of them became the Pope, called Paul the Fifth. Rich families had a special picture to show who they were. The Borghese picture has two creatures. There is an eagle above and a dragon below. Go on a hunt around the walls and doorways. Can you find an eagle or a dragon carved in stone? If you had a family picture, which two animals would be on it? Tell your grown-up why.",
+    "es": "¿De quién era esta casa? Pertenecía a la familia Borghese. Eran muy ricos e importantes. Uno de ellos llegó a ser Papa, con el nombre de Pablo Quinto. Las familias ricas tenían un dibujo especial para presentarse. El dibujo de los Borghese tiene dos criaturas. Arriba hay un águila y abajo un dragón. Sal de caza por las paredes y las puertas. ¿Puedes encontrar un águila o un dragón tallados en piedra? Si tu familia tuviera un dibujo así, ¿qué dos animales pondrías? Explica por qué."
+   },
+   "photo": "Borghese coat of arms eagle dragon"
+  },
+  {
+   "id": "courtyard",
+   "title": {
+    "en": "A Peek Inside",
+    "es": "Un vistazo adentro"
+   },
+   "text": {
+    "en": "People still use this palace, so most of it is private. Sometimes a big door is open. If it is, you can peek politely from outside. Inside there is a courtyard. A courtyard is an open space in the middle of a building. This one has many columns, standing in pairs like friends. There are statues and green plants too. Count one pair of columns, then another. How many pairs can you see from the door? If the door is closed, look at it closely. What would you hope to find behind it?",
+    "es": "Este palacio todavía se usa, así que casi todo es privado. A veces hay una puerta grande abierta. Si lo está, puedes asomarte con educación desde fuera. Dentro hay un patio. Un patio es un espacio al aire libre en medio de un edificio. Este tiene muchas columnas, puestas de dos en dos como amigas. También hay estatuas y plantas verdes. Cuenta una pareja de columnas y luego otra. ¿Cuántas parejas ves desde la puerta? Si está cerrada, mírala bien. ¿Qué te gustaría encontrar detrás?"
+   },
+   "photo": "Palazzo Borghese courtyard columns"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Palazzo_Borghese",
+  "https://www.turismoroma.it/en/places/palazzo-borghese"
+ ]
+}

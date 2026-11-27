@@ -1,0 +1,110 @@
+{
+ "id": "vatican",
+ "name": {
+  "en": "The Vatican",
+  "es": "El Vaticano"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "square",
+   "title": {
+    "en": "The Giant Hug",
+    "es": "El abrazo gigante"
+   },
+   "text": {
+    "en": "You are about to visit the smallest country in the world. It is called Vatican City. Look at the big square around you. Two curved rows of columns reach out from the church. People say they are like two giant arms giving a hug. There are two hundred and eighty-four columns. Here is a magic trick. Find a round stone in the ground between the obelisk and a fountain. Stand on it and look at the columns. Four rows seem to turn into one! Did it work for you? Where do you think the other columns went?",
+    "es": "Vas a visitar el país más pequeño del mundo. Se llama Ciudad del Vaticano. Mira la gran plaza que te rodea. Dos filas curvas de columnas salen desde la iglesia. Dicen que son como dos brazos gigantes dando un abrazo. Hay doscientas ochenta y cuatro columnas. Aquí va un truco de magia. Busca una piedra redonda en el suelo, entre el obelisco y una fuente. Ponte encima y mira las columnas. ¡Cuatro filas parecen convertirse en una! ¿Te ha salido? ¿Dónde crees que se han escondido las demás?"
+   },
+   "photo": "Saint Peter's Square colonnade"
+  },
+  {
+   "id": "obelisk",
+   "title": {
+    "en": "The Stone That Travelled",
+    "es": "La piedra viajera"
+   },
+   "text": {
+    "en": "In the middle stands a tall pointed stone. It is called an obelisk. It was made in Egypt a very long time ago. Romans brought it here on an enormous ship. Much later, it had to be moved to this spot. Hundreds of people pulled with ropes, and many horses helped. An old story says everyone had to stay silent. Then a sailor saw the ropes getting too hot. He shouted to pour water on them, and saved the day. Can you find the cross on the very top? Would you have dared to shout?",
+    "es": "En el centro hay una piedra alta y puntiaguda. Se llama obelisco. La hicieron en Egipto hace muchísimo tiempo. Los romanos la trajeron en un barco enorme. Mucho después, hubo que moverla hasta este sitio. Cientos de personas tiraron de cuerdas y muchos caballos ayudaron. Una vieja historia dice que todos debían estar callados. Entonces un marinero vio que las cuerdas se calentaban demasiado. Gritó que les echaran agua y salvó la situación. ¿Puedes encontrar la cruz en la punta? ¿Te habrías atrevido a gritar?"
+   },
+   "photo": "Vatican obelisk Saint Peter's Square"
+  },
+  {
+   "id": "guards",
+   "title": {
+    "en": "The Striped Guards",
+    "es": "Los guardias de rayas"
+   },
+   "text": {
+    "en": "Look near the doors and gates. Can you see guards in very bright clothes? Their uniforms have stripes of blue, yellow and red. They are the Swiss Guard. Their job is to protect the Pope. The Pope is the leader of the Catholic Church. These guards come from Switzerland, a country with tall mountains. They have been doing this job for about five hundred years. Sometimes they stand very, very still. Can you stand as still as a guard while you count to ten? Which colour in their uniform do you like best?",
+    "es": "Mira cerca de las puertas y las verjas. ¿Ves unos guardias con ropa de colores muy vivos? Sus uniformes tienen rayas azules, amarillas y rojas. Son la Guardia Suiza. Su trabajo es proteger al Papa. El Papa es el jefe de la Iglesia católica. Estos guardias vienen de Suiza, un país con montañas muy altas. Llevan haciendo este trabajo unos quinientos años. A veces se quedan muy, muy quietos. ¿Puedes estar tan quieto como un guardia mientras cuentas hasta diez? ¿Qué color de su uniforme te gusta más?"
+   },
+   "photo": "Swiss Guard Vatican uniform"
+  },
+  {
+   "id": "pieta",
+   "title": {
+    "en": "The Soft Stone",
+    "es": "La piedra que parece blanda"
+   },
+   "text": {
+    "en": "Just inside the church, find a white statue behind glass. It shows Mary holding her son Jesus on her lap. It is called the Pietà. A young man called Michelangelo carved it. He was only about twenty-four years old. He started with one big block of hard marble. Yet the cloth looks soft enough to move. Michelangelo wrote his name on the band across Mary's chest. Can you see that band? Look at her face and her open hand. What do you think she is feeling? Show that feeling with your own face.",
+    "es": "Nada más entrar en la iglesia, busca una estatua blanca tras un cristal. Muestra a María con su hijo Jesús en el regazo. Se llama la Piedad. La talló un joven llamado Miguel Ángel. Solo tenía unos veinticuatro años. Empezó con un gran bloque de mármol muy duro. Aun así, la tela parece suave y capaz de moverse. Miguel Ángel escribió su nombre en la cinta del pecho de María. ¿Puedes ver esa cinta? Mira su cara y su mano abierta. ¿Qué crees que siente? Muéstralo con tu propia cara."
+   },
+   "photo": "Michelangelo Pieta Saint Peter's Basilica"
+  },
+  {
+   "id": "canopy",
+   "title": {
+    "en": "Bees on the Twisty Columns",
+    "es": "Abejas en las columnas retorcidas"
+   },
+   "text": {
+    "en": "Walk toward the middle of this huge church. See the giant dark canopy with golden decorations? Its four columns twist like sticks of twisted candy. It is made of bronze, a strong metal. It is about as tall as a nine floor building. An artist called Bernini made it, with many helpers. Now for a treasure hunt. There are bees hiding on it! Bees were the sign of the Pope's family at that time. Can you find one? Look at the columns and the hanging flaps. How many bees can you spot?",
+    "es": "Camina hacia el centro de esta iglesia enorme. ¿Ves el gigantesco techito oscuro con adornos dorados? Sus cuatro columnas se retuercen como caramelos de palo. Es de bronce, un metal muy fuerte. Es casi tan alto como un edificio de nueve pisos. Lo hizo un artista llamado Bernini, con muchos ayudantes. Ahora, a buscar el tesoro. ¡Hay abejas escondidas! Las abejas eran el símbolo de la familia del Papa de entonces. ¿Puedes encontrar una? Mira las columnas y los faldones que cuelgan. ¿Cuántas abejas ves?"
+   },
+   "photo": "Baldacchino Bernini Saint Peter's"
+  },
+  {
+   "id": "dome",
+   "title": {
+    "en": "The Biggest Hat",
+    "es": "El sombrero más grande"
+   },
+   "text": {
+    "en": "Now look up, as high as you can. That round roof is called a dome. Michelangelo planned it when he was already an old man. He never saw it finished, so others completed it. Light comes in through windows all around it. The people painted up there look small from here. They are really much taller than you. Outside, a golden ball sits on the very top with a cross. Strong climbers can go up many stairs to the dome. If you stood up there, what do you think you could see?",
+    "es": "Ahora mira hacia arriba, lo más alto que puedas. Ese techo redondo se llama cúpula. Miguel Ángel la diseñó cuando ya era muy mayor. No llegó a verla terminada, así que otros la acabaron. La luz entra por ventanas colocadas alrededor. Las personas pintadas allí arriba se ven pequeñas desde aquí. En realidad son mucho más altas que tú. Por fuera, una bola dorada corona la punta con una cruz. Quien tenga buenas piernas puede subir muchas escaleras hasta ella. Si estuvieras allí arriba, ¿qué crees que verías?"
+   },
+   "photo": "Saint Peter's Basilica dome"
+  },
+  {
+   "id": "sistine-ceiling",
+   "title": {
+    "en": "Painting Above Your Head",
+    "es": "Pintar mirando al techo"
+   },
+   "text": {
+    "en": "In the Sistine Chapel, everyone looks up. Michelangelo painted this whole ceiling. It took him about four years. He did not lie down. He stood on a wooden platform, with his head tipped back. Paint dripped on his face, and his neck ached. He even wrote a funny poem to complain about it. Hunt for two hands whose fingers almost touch. That is God giving life to the first man, Adam. Can you find them? Hold your finger close to your grown-up's finger, without touching.",
+    "es": "En la Capilla Sixtina, todo el mundo mira hacia arriba. Miguel Ángel pintó todo este techo. Tardó unos cuatro años. No lo hizo tumbado. Estaba de pie en un andamio de madera, con la cabeza hacia atrás. La pintura le goteaba en la cara y le dolía el cuello. Hasta escribió un poema gracioso para quejarse. Busca dos manos cuyos dedos casi se tocan. Es Dios dando vida al primer hombre, Adán. ¿Las encuentras? Acerca tu dedo al de la persona mayor, sin llegar a tocarlo."
+   },
+   "photo": "Sistine Chapel ceiling"
+  },
+  {
+   "id": "judgement-wall",
+   "title": {
+    "en": "The Wall of Blue Sky",
+    "es": "La pared de cielo azul"
+   },
+   "text": {
+    "en": "Look at the huge painting on the end wall. Michelangelo painted this one many years after the ceiling. It is called the Last Judgement. In the middle, Jesus raises one arm. All around him, people float in a bright blue sky. Angels blow long trumpets to wake everyone up. That blue paint was made from a precious blue stone. This is a quiet room, so use your tiniest whisper. Taking photos is not allowed here. Can you find the angels with trumpets? Puff your cheeks like them, without making a sound.",
+    "es": "Mira la enorme pintura de la pared del fondo. Miguel Ángel la pintó muchos años después del techo. Se llama el Juicio Final. En el centro, Jesús levanta un brazo. A su alrededor, muchas personas flotan en un cielo azul brillante. Unos ángeles tocan largas trompetas para despertar a todos. Esa pintura azul se hacía con una piedra azul muy valiosa. Esta sala es silenciosa, así que habla en un susurro diminuto. Aquí no se pueden hacer fotos. ¿Encuentras los ángeles con trompetas? Infla los carrillos como ellos, sin hacer ruido."
+   },
+   "photo": "Michelangelo Last Judgement Sistine Chapel"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/St._Peter%27s_Square",
+  "https://www.turismoroma.it/en/node/1518"
+ ]
+}

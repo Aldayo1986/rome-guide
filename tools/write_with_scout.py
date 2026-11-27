@@ -2,6 +2,7 @@
 The conversation is saved as a normal Scout chat. Usage: python3 write_with_scout.py <id> "<place name>" """
 import json
 import os
+import re
 import sys
 import time
 
@@ -17,8 +18,17 @@ def extract(answer):
     return json.loads(answer[a:b + 1]) if a >= 0 and b > a else None
 
 
+def merge(kept, new):
+    """A reply holding only some sections replaces those sections in the last complete draft."""
+    if not kept or not isinstance(new, dict) or "name" in new or not new.get("sections"):
+        return new
+    fixed = {s.get("id"): s for s in new["sections"]}
+    return {**kept, "sections": [fixed.get(s.get("id"), s) for s in kept["sections"]]}
+
+
 def main():
     pid, place = sys.argv[1], sys.argv[2]
+    note = sys.argv[3] if len(sys.argv) > 3 else ""
     brief = open(os.path.join(REPO, "BRIEF.md"), encoding="utf-8").read()
     sid = core.new_session_id()
     work = core.new_chat_dir(os.path.expanduser("~"))
@@ -26,14 +36,16 @@ def main():
     core.set_chat_allowed([])       # nothing risky is allowed: the default answer to a confirmation is no
     core.set_chat_id(sid)
     now = time.strftime("%Y-%m-%d %H:%M")
-    history = [{"role": "user", "parts": [{"text": f"{brief}\n\nThe place: {place}\nThe id: {pid}"}]}]
+    history = [{"role": "user", "parts": [{"text": f"{brief}\n\nThe place: {place}\nThe id: {pid}\n{note}"}]}]
     reviewed = False
-    for attempt in range(1, 9):
+    kept = None          # the last complete draft: later fixes may send only the sections that were wrong
+    for attempt in range(1, 15):
         answer = core.run_turn(history, lambda *a: print("  ", *a, flush=True))
         core.update_session(sid, {"title": f"Rome guide: {place}", "created": now, "updated": time.strftime("%Y-%m-%d %H:%M"),
                                   "history": history, "cwd": work})
         try:
-            data = extract(answer)
+            data = merge(kept, extract(answer))
+            kept = data or kept
             found = problems(data) if data else ["no JSON object in the reply"]
         except (ValueError, AttributeError, TypeError) as e:
             data, found = None, [f"the reply is not valid JSON in the right shape: {e}"]
@@ -50,7 +62,14 @@ def main():
             print("WRITTEN", pid)
             return 0
         print("\n".join(found[:20]), flush=True)
-        history.append({"role": "user", "parts": [{"text": "Not accepted. Fix every point below and send the whole JSON object again, nothing else:\n- " + "\n- ".join(found[:25])}]})
+        bad = sorted({int(m.group(1)) for m in (re.match(r"section (\d+)", f) for f in found) if m})
+        if kept and bad and all(f.startswith("section ") for f in found):
+            ids = ", ".join(kept["sections"][n - 1].get("id", "?") for n in bad[:4])
+            ask = ('Not accepted. Rewrite ONLY these sections: ' + ids + '. Reply with one JSON object {"sections": [ ...only those sections, complete, same ids, both languages... ]}, '
+                   'nothing else. Fix every point:\n- ' + "\n- ".join(f for f in found if int(re.match(r"section (\d+)", f).group(1)) in bad[:4]))
+        else:
+            ask = "Not accepted. Fix every point below and send the whole JSON object again, nothing else:\n- " + "\n- ".join(found[:25])
+        history.append({"role": "user", "parts": [{"text": ask}]})
     print("NOT WRITTEN", pid)
     return 1
 

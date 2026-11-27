@@ -16,6 +16,17 @@ A 6-year-old, standing in front of the thing, holding a parent's hand. The text 
 - Write numbers as words. No abbreviations, no Roman numerals, no lists, no emojis, no markdown, no brackets.
 - Spanish is Spanish from Spain, written naturally for a child, not translated word for word.
 
+## Forbidden words (the draft is thrown out if one appears, anywhere)
+Only two: love and babe. Never use either one.
+
+## Make it interesting
+- Open each section with something that grabs a six-year-old: a surprising true thing, a riddle, a secret to find. Do not open every section with "Look".
+- Each section tells one small true story, about a person, an animal or how something was done, not a list of measurements and names.
+- Compare things to what a child knows: taller than a giraffe, heavier than many cars, older than your grandparent's grandparent. Only if it is true.
+- A six-year-old's words. Avoid facade, niche, emperor, architect, ancient, chariot and the like, or explain them in the very next sentence.
+- At most one hard name per section. No dates.
+- No empty praise: never "it is very magical" or "every muscle looks strong" instead of telling something.
+
 ## Quality rules (a draft that breaks them is useless)
 - Spanish MUST have every accent, every ñ and both question marks: ¿...? A computer voice reads it, and missing accents make it say the words wrong.
 - The grammar must be perfect in both languages. Read every sentence again before sending.
@@ -25,7 +36,7 @@ A 6-year-old, standing in front of the thing, holding a parent's hand. The text 
 - Disputed claims are left out. The child may be a boy or a girl: do not guess ("Bienvenido" only inside "Te doy la bienvenida").
 
 ## What to include
-4 to 6 sections, each about a different thing you can actually see or stand near at this place.
+4 to 6 sections unless the place line below asks for more, each about a different thing you can actually see or stand near at this place.
 The first section says what the place is and welcomes the child.
 
 ## Reply format (exact keys)

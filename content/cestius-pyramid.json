@@ -1,0 +1,66 @@
+{
+ "id": "cestius-pyramid",
+ "name": {
+  "en": "The Pyramid of Cestius",
+  "es": "La Pirámide de Cestio"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "surprise",
+   "title": {
+    "en": "A Pyramid in Rome",
+    "es": "Una pirámide en Roma"
+   },
+   "text": {
+    "en": "Wait a minute, is that a pyramid? Are we in Egypt? No, we are still in Rome! This pointy white building is the Pyramid of Cestius. Cestius was a Roman man who lived about two thousand years ago. His job was to help get big holy feasts ready. Back then, many Romans thought things from Egypt were very exciting. So Cestius wanted a pyramid as his resting place. It is about as tall as a building with twelve floors. How many sides of the pyramid can you see from where you stand? How many do you think it has in all?",
+    "es": "Un momento, ¿eso es una pirámide? ¿Estamos en Egipto? ¡No, seguimos en Roma! Este edificio blanco y puntiagudo es la Pirámide de Cestio. Cestio fue un romano que vivió hace unos dos mil años. Su trabajo era preparar grandes banquetes sagrados. En aquella época, a muchos romanos les fascinaban las cosas de Egipto. Así que Cestio quiso descansar dentro de una pirámide. Es tan alta como un edificio de doce pisos. ¿Cuántas caras de la pirámide ves desde donde estás? ¿Cuántas crees que tiene en total?"
+   },
+   "photo": "Pyramid of Cestius Rome"
+  },
+  {
+   "id": "race",
+   "title": {
+    "en": "The Race Against Time",
+    "es": "La carrera contra el reloj"
+   },
+   "text": {
+    "en": "Here is a true story about a big hurry. Cestius left a rule for the people who got his money. They had to finish this pyramid in three hundred and thirty days. That is less than one year. If they were too slow, they would lose what he left them. So the workers got busy! They stacked bricks and cement, then covered everything with white marble. And they finished in time. We know this because it is written on the pyramid. Can you find the big letters carved on its side? Could you build something huge before your next birthday?",
+    "es": "Esta es una historia real sobre muchas prisas. Cestio dejó una norma a quienes recibían su dinero. Tenían que terminar la pirámide en trescientos treinta días. Eso es menos de un año. Si tardaban demasiado, perdían lo que él les dejaba. ¡Así que los obreros se pusieron a trabajar! Juntaron ladrillos y cemento, y lo cubrieron todo de mármol blanco. Y terminaron a tiempo. Lo sabemos porque está escrito en la propia pirámide. ¿Puedes encontrar las letras grandes talladas en un lado? ¿Podrías construir algo enorme antes de tu próximo cumpleaños?"
+   },
+   "photo": "Pyramid of Cestius inscription"
+  },
+  {
+   "id": "walls",
+   "title": {
+    "en": "The Wall That Hugged It",
+    "es": "La muralla que la abrazó"
+   },
+   "text": {
+    "en": "Look at the long brick wall touching the pyramid. Why would a wall run straight into it? Many years after Cestius, Rome needed a wall to protect itself. The builders worked fast. Instead of knocking the pyramid down, they made it part of the wall. That was very lucky for the pyramid. Other pyramids in Rome were taken apart, and people reused their stones. This one stayed standing. Follow the wall with your eyes. Can you find the old gate with its towers nearby? Imagine a guard looking down from the top. What would he shout when visitors arrived?",
+    "es": "Mira el largo muro de ladrillo que toca la pirámide. ¿Por qué una muralla choca contra ella? Muchos años después de Cestio, Roma necesitó una muralla para protegerse. Los constructores tenían prisa. En vez de derribar la pirámide, la metieron dentro de la muralla. Fue una gran suerte para la pirámide. Otras pirámides de Roma se desmontaron y la gente reutilizó sus piedras. Esta siguió en pie. Sigue la muralla con la mirada. ¿Ves la puerta antigua con sus torres? Imagina un guardia mirando desde arriba. ¿Qué gritaría al llegar los visitantes?"
+   },
+   "photo": "Aurelian Walls Porta San Paolo pyramid"
+  },
+  {
+   "id": "inside",
+   "title": {
+    "en": "What Is Inside",
+    "es": "Qué hay dentro"
+   },
+   "text": {
+    "en": "What do you think is inside a pyramid? Gold? A maze? Inside this one there is a small room. Most of the pyramid is solid. So the room is tiny. Its walls were decorated with delicate paintings. Some of them can still be seen today. The room is usually closed, to keep it safe. On a few special days, people can book a visit. Look at the walls from outside. Can you guess where the room hides? Imagine your own secret pyramid room. What would you paint there? Tell your grown-up your idea.",
+    "es": "¿Qué crees que hay dentro de una pirámide? ¿Oro? ¿Un laberinto? Dentro de esta hay una sala pequeña. Casi toda la pirámide es maciza, así que la sala es diminuta. Sus paredes se adornaron con pinturas muy finas. Algunas todavía se pueden ver hoy. La sala suele estar cerrada para protegerla. Algunos días especiales se puede reservar una visita. Mira las paredes desde fuera. ¿Dónde crees que se esconde la sala? Si tuvieras una sala secreta dentro de una pirámide, ¿qué pintarías en las paredes? Cuéntale tu idea a la persona mayor que te acompaña."
+   },
+   "photo": "Pyramid of Cestius interior painting"
+  }
+ ],
+ "sources": [
+  "https://www.turismoroma.it/en/events/piramide-cestia-un-nuovo-ciclo-di-aperture-dopo-i-lavori-pnrr",
+  "https://www.wantedinrome.com/news/rome-pyramid-of-cestius-reopens-for-visits.html"
+ ],
+ "corrected_by_claude": [
+  "inside (en)",
+  "inside (es)"
+ ]
+}

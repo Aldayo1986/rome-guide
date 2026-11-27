@@ -1,0 +1,74 @@
+{
+ "id": "largo-argentina",
+ "name": {
+  "en": "Largo di Torre Argentina",
+  "es": "Largo di Torre Argentina"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "hole",
+   "title": {
+    "en": "The Square Below the Street",
+    "es": "La plaza bajo la calle"
+   },
+   "text": {
+    "en": "Stop and look down. There is an old world below the busy street! This is Largo di Torre Argentina. Down there are the remains of four temples. A temple is a house built to honour a god. They are more than two thousand years old. For a long time, buildings covered them. Workers found them about a hundred years ago. Today there is even a walkway where visitors can go down. Cars and buses rush past up here. Down there it is calm. How many columns can you see standing up?",
+    "es": "Párate y mira hacia abajo. ¡Hay un mundo antiguo debajo de la calle llena de coches! Esto es el Largo di Torre Argentina. Allí abajo quedan restos de cuatro templos. Un templo es una casa para honrar a un dios. Tienen más de dos mil años. Durante mucho tiempo hubo edificios encima de ellos. Unos obreros los encontraron hace unos cien años. Hoy incluso hay una pasarela para bajar a visitarlos. Aquí arriba pasan coches y autobuses con prisa. Abajo hay calma. ¿Cuántas columnas ves en pie?"
+   },
+   "photo": "Largo di Torre Argentina ruins overview"
+  },
+  {
+   "id": "round",
+   "title": {
+    "en": "The Round Temple",
+    "es": "El templo redondo"
+   },
+   "text": {
+    "en": "Can you find the temple that is shaped like a circle? Most of the others had straight sides. This round one still has some of its columns. Once, they went all around like a ring. It once had a huge statue of a goddess of good luck. Pieces of that statue were found, including a giant head. The head was taller than a small child! Draw a circle in the air following the round base. If you could ask a goddess of luck for something, what would you ask?",
+    "es": "¿Puedes encontrar el templo que tiene forma de círculo? Casi todos los demás tenían lados rectos. Este redondo todavía conserva algunas columnas. Antes lo rodeaban todo como un anillo. Tuvo una enorme estatua de una diosa de la buena suerte. Se encontraron trozos de ella, incluida una cabeza gigante. ¡La cabeza era más alta que un niño pequeño! Dibuja un círculo en el aire siguiendo la base redonda. Si pudieras pedirle algo a una diosa de la suerte, ¿qué le pedirías?"
+   },
+   "photo": "Largo Argentina Temple B round columns"
+  },
+  {
+   "id": "cats",
+   "title": {
+    "en": "The Cats of the Temples",
+    "es": "Los gatos de los templos"
+   },
+   "text": {
+    "en": "Look very carefully among the old stones. Is something moving? Cats live here! Some people had left them without a home. Now volunteers look after them. A volunteer is someone who helps without being paid. They bring food and take the cats to the animal doctor. The cats nap on warm stones, as if the temples were theirs. Some cats find new families. How many cats can you spot? Look in shady corners and on top of broken columns. Whisper a name for your favourite one.",
+    "es": "Mira con mucha atención entre las piedras viejas. ¿Se mueve algo? ¡Aquí viven gatos! A algunos los dejaron sin hogar. Ahora los cuidan unos voluntarios. Un voluntario es alguien que ayuda sin cobrar. Les traen comida y los llevan al veterinario. Los gatos duermen sobre las piedras calientes, como si los templos fueran suyos. Algunos encuentran una nueva familia. ¿Cuántos gatos ves? Busca en los rincones con sombra y encima de las columnas rotas. Ponle un nombre bajito a tu favorito."
+   },
+   "photo": "Cat Torre Argentina sanctuary"
+  },
+  {
+   "id": "caesar",
+   "title": {
+    "en": "Where Julius Caesar Was Stopped",
+    "es": "Donde detuvieron a Julio César"
+   },
+   "text": {
+    "en": "Have you heard of Julius Caesar? He was a very famous Roman leader. He led armies and had very big plans. Some people thought he had too much power. At one edge of this place stood a meeting hall. Important men met there to make decisions. One day in March, Caesar walked into that hall. A group of those men attacked him, and he never came out. That was more than two thousand years ago. Do you know anything named after him? Hint: look at a calendar and find July.",
+    "es": "¿Has oído hablar de Julio César? Fue un jefe romano muy famoso. Mandaba ejércitos y tenía planes enormes. Algunas personas pensaban que tenía demasiado poder. En un borde de este lugar había una sala de reuniones. Allí se juntaban hombres importantes para tomar decisiones. Un día de marzo, César entró en esa sala. Un grupo de esos hombres lo atacó, y ya no salió. Fue hace más de dos mil años. ¿Conoces algo que lleve su nombre? Pista: busca el mes de julio en un calendario."
+   },
+   "photo": "Curia of Pompey Largo Argentina tuff podium"
+  },
+  {
+   "id": "tower",
+   "title": {
+    "en": "The Tower With a Tricky Name",
+    "es": "La torre del nombre engañoso"
+   },
+   "text": {
+    "en": "Now a riddle about the name. Argentina is a country far away in South America. So is this square named after it? No! Look for the old tower at one side. It gave the square its name. The man who owned it came from the city of Strasbourg. In the old Roman language, Latin, that city had another name. It sounded like Argentoratum, and it is linked with silver. So the name means something like the tower from the silver city. Can you spot the tower? How many windows does it have?",
+    "es": "Ahora, un acertijo sobre el nombre. Argentina es un país lejano de América del Sur. Entonces, ¿la plaza se llama así por ese país? ¡No! Busca la vieja torre a un lado. Ella dio nombre a la plaza. Su dueño venía de la ciudad de Estrasburgo. En latín, la antigua lengua de los romanos, esa ciudad tenía otro nombre. Sonaba como Argentoratum y se relaciona con la plata. Así que viene a significar la torre de la ciudad de la plata. ¿Ves la torre? ¿Cuántas ventanas tiene?"
+   },
+   "photo": "Torre Argentina tower Rome"
+  }
+ ],
+ "sources": [
+  "https://www.turismoroma.it/en/places/sacred-area-largo-di-torre-argentina",
+  "https://www.italia.it/en/lazio/rome/largo-di-torre-argentina"
+ ]
+}

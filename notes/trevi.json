@@ -1,0 +1,10 @@
+{
+ "checked_by": "Gemini",
+ "notes": [
+  {
+   "section": "introduction",
+   "problem": "The English text starts with Spanish: 'Te doy la bienvenida a la gran fuente de Trevi.'",
+   "evidence": "introduction.text.en"
+  }
+ ]
+}

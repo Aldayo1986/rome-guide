@@ -1,0 +1,74 @@
+{
+ "id": "vatican-museums",
+ "name": {
+  "en": "The Vatican Museums",
+  "es": "Los Museos Vaticanos"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "pinecone",
+   "title": {
+    "en": "The Giant Pinecone",
+    "es": "La piña gigante"
+   },
+   "text": {
+    "en": "Have you ever seen a pinecone taller than a grown-up? Here is one! This giant pinecone is made of bronze. In Roman times, it was part of a fountain. Water trickled out of it. On each side stands a peacock with a long tail. These museums hold treasures that Popes collected for hundreds of years. In the same courtyard, find a huge shiny golden ball. It is cracked open, with another ball inside. It can even be turned around. Which do you like better, the old pinecone or the new ball?",
+    "es": "¿Has visto alguna vez una piña más alta que una persona mayor? ¡Aquí hay una! Esta piña gigante es de bronce. En tiempos romanos formaba parte de una fuente. El agua salía por ella. A cada lado hay un pavo real de cola larga. Estos museos guardan tesoros que los Papas reunieron durante cientos de años. En el mismo patio, busca una enorme bola dorada y brillante. Está abierta por fuera, con otra bola dentro. Hasta se puede hacer girar. ¿Qué te gusta más, la piña antigua o la bola nueva?"
+   },
+   "photo": "Cortile della Pigna Vatican pinecone"
+  },
+  {
+   "id": "laocoon",
+   "title": {
+    "en": "The Statue in the Vineyard",
+    "es": "La estatua de la viña"
+   },
+   "text": {
+    "en": "Imagine digging in a field and finding a giant statue. That really happened, about five hundred years ago. This statue was buried under a vineyard in Rome. A vineyard is a field where grapes grow. Michelangelo hurried to see it come out of the ground. It shows a father and two sons tangled with huge sea snakes. It comes from an old story about the city of Troy. Everyone is twisting and pulling. Can you follow one snake with your eyes? Try to find where it starts and where it ends.",
+    "es": "Imagina que cavas en un campo y encuentras una estatua gigante. Eso pasó de verdad hace unos quinientos años. Esta estatua estaba enterrada bajo una viña de Roma. Una viña es un campo donde crecen uvas. Miguel Ángel corrió a ver cómo salía de la tierra. Muestra a un padre y dos hijos enredados con enormes serpientes marinas. Viene de una vieja historia sobre la ciudad de Troya. Todos se retuercen y tiran. ¿Puedes seguir una serpiente con la mirada? Intenta encontrar dónde empieza y dónde termina."
+   },
+   "photo": "Laocoon and his sons Vatican"
+  },
+  {
+   "id": "maps",
+   "title": {
+    "en": "The Hallway of Maps",
+    "es": "El pasillo de los mapas"
+   },
+   "text": {
+    "en": "This hallway is longer than a football pitch. On both walls there are enormous painted maps. There are forty of them. They show the different parts of Italy, about four hundred years ago. There were no satellites and no photos from the sky. People measured the land and painted what they learned. Italy is shaped like a boot. Can you find that boot on a map? Look for blue sea, mountains and tiny towns. You might even spot little ships. Now look up. What colour shines most on the ceiling?",
+    "es": "Este pasillo es más largo que un campo de fútbol. En las dos paredes hay mapas pintados enormes. Son cuarenta. Muestran las distintas partes de Italia hace unos cuatrocientos años. No había satélites ni fotos desde el cielo. La gente medía la tierra y pintaba lo que averiguaba. Italia tiene forma de bota. ¿Puedes encontrar esa bota en un mapa? Busca el mar azul, las montañas y los pueblos diminutos. Quizá veas barquitos. Ahora mira hacia arriba. ¿Qué color brilla más en el techo?"
+   },
+   "photo": "Gallery of Maps Vatican"
+  },
+  {
+   "id": "raphael-school",
+   "title": {
+    "en": "Find the Painter",
+    "es": "Busca al pintor"
+   },
+   "text": {
+    "en": "In these rooms, a young artist called Raphael painted the walls. One painting is called the School of Athens. It shows wise people from long ago, all thinking and talking. One draws shapes. One sits on the steps. Two walk in the middle, deep in conversation. Here is the secret. Raphael painted himself in there too! He is near the right edge, wearing a dark cap. He is looking straight out at you. Can you find him? Wave to him with a tiny wave.",
+    "es": "En estas salas, un joven artista llamado Rafael pintó las paredes. Una pintura se llama La escuela de Atenas. Muestra a sabios de hace mucho tiempo, pensando y hablando. Uno dibuja figuras. Otro está sentado en los escalones. Dos caminan por el centro, conversando muy concentrados. Este es el secreto. ¡Rafael también se pintó a sí mismo! Está cerca del borde derecho, con una gorra oscura. Te está mirando directamente. ¿Puedes encontrarlo? Salúdalo con la mano, muy bajito."
+   },
+   "photo": "School of Athens Raphael"
+  },
+  {
+   "id": "spiral",
+   "title": {
+    "en": "The Stairs That Never Meet",
+    "es": "Las escaleras que no se cruzan"
+   },
+   "text": {
+    "en": "Near the way out there is a very curious ramp. It goes round and round like a snail shell. Look closely, because it is really two paths twisted together. People going up use one. People going down use the other. They can see each other, but they never bump into each other. It was made less than a hundred years ago. Look over the side, holding your grown-up's hand. What shape do you see from above? Can you draw a spiral in the air with your finger?",
+    "es": "Cerca de la salida hay una rampa muy curiosa. Da vueltas y vueltas como el caparazón de un caracol. Mira bien, porque en realidad son dos caminos enroscados. La gente que sube usa uno. La gente que baja usa el otro. Pueden verse, pero nunca se chocan. La hicieron hace menos de cien años. Asómate un poco, dando la mano a la persona mayor. ¿Qué forma ves desde arriba? ¿Puedes dibujar una espiral en el aire con el dedo?"
+   },
+   "photo": "Momo spiral staircase Vatican Museums"
+  }
+ ],
+ "sources": [
+  "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/tour-virtuale.html",
+  "https://en.wikipedia.org/wiki/Vatican_Museums"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "id": "villa-borghese",
+ "name": {
+  "en": "The Villa Borghese Gardens",
+  "es": "Los Jardines de Villa Borghese"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "park",
+   "title": {
+    "en": "A Family's Giant Garden",
+    "es": "El jardín gigante de una familia"
+   },
+   "text": {
+    "en": "Imagine having a garden so big you could get lost in it. The Borghese family made this one about four hundred years ago. Back then, it was their private place. Today, everyone can come in. Look at the trees with tall bare trunks and flat green tops. They are called umbrella pines. Can you see why? There are paths for walking, bikes and little pedal cars. Take a deep breath. What can you smell? Make yourself into an umbrella pine, with your arms as the branches.",
+    "es": "Imagina tener un jardín tan grande que puedas perderte en él. La familia Borghese creó este hace unos cuatrocientos años. Entonces era un lugar privado para ellos. Hoy puede entrar todo el mundo. Mira esos árboles de tronco alto y copa verde y plana. Se llaman pinos piñoneros, o pinos paraguas. ¿Entiendes por qué? Hay caminos para pasear, ir en bici o en cochecitos de pedales. Respira hondo. ¿A qué huele? Conviértete en un pino paraguas, usando tus brazos como ramas."
+   },
+   "photo": "Villa Borghese gardens path pine trees"
+  },
+  {
+   "id": "lake",
+   "title": {
+    "en": "The Temple on the Water",
+    "es": "El templo sobre el agua"
+   },
+   "text": {
+    "en": "Find the little lake in the park. On it stands a small temple with columns. It seems to float on the water. It honours Aesculapius, the old god of healing. He was said to help sick people get better. His sign is a stick with a snake around it. You can rent a rowing boat and glide past. Look for ducks and turtles near the edge. How many can you count? Can you see your reflection, or the temple's, in the water? Which one wobbles more?",
+    "es": "Busca el pequeño lago del parque. En él hay un templito con columnas. Parece que flota sobre el agua. Está dedicado a Esculapio, el antiguo dios de la medicina. Decían que ayudaba a los enfermos a curarse. Su símbolo es un bastón con una serpiente enroscada. Se puede alquilar una barca de remos y pasar por delante. Busca patos y tortugas cerca de la orilla. ¿Cuántos cuentas? ¿Ves en el agua tu reflejo o el del templo? ¿Cuál tiembla más?"
+   },
+   "photo": "Villa Borghese lake Temple of Aesculapius"
+  },
+  {
+   "id": "water-clock",
+   "title": {
+    "en": "The Clock That Drinks Water",
+    "es": "El reloj que funciona con agua"
+   },
+   "text": {
+    "en": "On the Pincio side of the park there is a very odd clock. It looks as if it grew out of a tree. It stands in a little pool. Water pushes it along, so it does not need batteries. A priest who liked inventing things designed it. It has been here for about one hundred and fifty years. Listen for the splashing. The clock has faces looking different ways. Can you find one? What time does it show? Check with your grown-up's phone to see if it agrees.",
+    "es": "En la zona del Pincio hay un reloj muy raro. Parece que ha brotado de un árbol. Está en medio de un pequeño estanque. Lo mueve el agua, así que no necesita pilas. Lo diseñó un sacerdote al que le gustaba inventar cosas. Lleva aquí unos ciento cincuenta años. Escucha cómo salpica el agua. El reloj tiene esferas que miran a distintos lados. ¿Puedes encontrar una? ¿Qué hora marca? Compárala con la del teléfono de la persona mayor para ver si coinciden."
+   },
+   "photo": "Pincio water clock Rome"
+  },
+  {
+   "id": "gallery",
+   "title": {
+    "en": "The House Full of Statues",
+    "es": "La casa llena de estatuas"
+   },
+   "text": {
+    "en": "This white house in the park is the Borghese Gallery. It is full of paintings and statues. You need a ticket booked ahead to go in. One famous statue shows a girl called Daphne running from a god. In the old story, she asks for help and turns into a tree. Bernini carved the very moment she changes. Her fingers are becoming leaves! If you go inside, look for them. If you stay outside, act it out. Stretch your fingers slowly into leaves. Which tree would you become?",
+    "es": "Esta casa blanca del parque es la Galería Borghese. Está llena de cuadros y estatuas. Para entrar hay que reservar la entrada antes. Una estatua famosa muestra a una chica, Dafne, huyendo de un dios. En el viejo cuento, ella pide ayuda y se convierte en árbol. Bernini talló el instante justo en que cambia. ¡Sus dedos se están volviendo hojas! Si entras, búscalos. Si te quedas fuera, represéntalo. Estira los dedos despacio hasta que sean hojas. ¿En qué árbol te convertirías?"
+   },
+   "photo": "Galleria Borghese building facade"
+  },
+  {
+   "id": "view",
+   "title": {
+    "en": "The Path of Stone Heads",
+    "es": "El paseo de las cabezas de piedra"
+   },
+   "text": {
+    "en": "Walk along the paths of the Pincio. Do you notice something funny? There are rows of heads on stone stands! These are called busts. A bust shows only a person's head and shoulders. There are more than two hundred of them. They show people from Italy who did important things. Some wrote, some painted and some studied the stars. Find the one with the biggest beard. Then find the one who looks most serious. Which one looks like someone you know? Copy that face.",
+    "es": "Camina por los paseos del Pincio. ¿Notas algo curioso? ¡Hay filas de cabezas sobre pedestales de piedra! Se llaman bustos. Un busto muestra solo la cabeza y los hombros de una persona. Hay más de doscientos. Representan a personas de Italia que hicieron cosas importantes. Unos escribían, otros pintaban y otros estudiaban las estrellas. Encuentra al que tenga la barba más grande. Luego busca al más serio. ¿Cuál se parece a alguien que conoces? Imita esa cara."
+   },
+   "photo": "Pincio busts statues Rome"
+  }
+ ],
+ "sources": [
+  "https://www.turismoroma.it/en/places/villa-borghese",
+  "https://www.througheternity.com/travel-guide/water-clock-villa-borghese-pincio"
+ ]
+}

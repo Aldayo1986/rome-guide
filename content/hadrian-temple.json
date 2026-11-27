@@ -1,0 +1,62 @@
+{
+ "id": "hadrian-temple",
+ "name": {
+  "en": "The Temple of Hadrian",
+  "es": "El Templo de Adriano"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "columns",
+   "title": {
+    "en": "The Eleven Giants",
+    "es": "Los once gigantes"
+   },
+   "text": {
+    "en": "Count the giant columns in front of you. Go slowly, from one side to the other. Did you get eleven? These stone giants once belonged to a temple. A temple is a special house built to honour a god. This one honoured a Roman ruler called Hadrian. After Hadrian was gone, the next ruler finished it for him. Each column is about as tall as a five floor building. Once there were many more columns, all around the temple. These eleven are the ones still standing. Which one looks the most worn and bumpy to you?",
+    "es": "Cuenta las columnas gigantes que tienes delante. Ve despacio, de un lado al otro. ¿Te han salido once? Estos gigantes de piedra formaban parte de un templo. Un templo es una casa especial para honrar a un dios. Este honraba a un gobernante romano llamado Adriano. Cuando Adriano ya no estaba, el siguiente gobernante lo terminó. Cada columna es tan alta como un edificio de cinco pisos. Antes había muchas más columnas alrededor de todo el templo. Estas once son las que siguen en pie. ¿Cuál te parece la más gastada y rugosa?"
+   },
+   "photo": "Temple of Hadrian Piazza di Pietra columns"
+  },
+  {
+   "id": "leaves",
+   "title": {
+    "en": "Lions and Leaves",
+    "es": "Leones y hojas"
+   },
+   "text": {
+    "en": "Now stretch your neck and look at the very tops. Each column wears a stone hat made of curly leaves. The leaves come from a plant called acanthus. Someone carved every leaf by hand, with a hammer and chisel. Higher still, there is a long band of decoration. Look carefully, because there are lions hiding up there! Only their heads show. Rain could pour out through their mouths, away from the walls. Can you find a lion head? How many can you count? Try making your best lion face, without roaring too loudly.",
+    "es": "Ahora estira el cuello y mira lo más alto. Cada columna lleva un sombrero de piedra con hojas rizadas. Son las hojas de una planta llamada acanto. Alguien talló cada hoja a mano, con martillo y cincel. Todavía más arriba hay una larga franja de adornos. Mira bien, ¡porque allí se esconden leones! Solo se ven sus cabezas. Por sus bocas podía salir el agua de lluvia, lejos de las paredes. ¿Puedes encontrar una cabeza de león? ¿Cuántas cuentas? Pon tu mejor cara de león, sin rugir muy fuerte."
+   },
+   "photo": "Temple of Hadrian Corinthian capitals cornice"
+  },
+  {
+   "id": "below",
+   "title": {
+    "en": "The Sunken Floor",
+    "es": "El suelo hundido"
+   },
+   "text": {
+    "en": "Here is a puzzle. Why do the columns start below the street? Look down over the railing. The bottom of the temple is much lower than your shoes. The temple did not sink very far. Instead, the city grew up around it! Over many hundreds of years, dirt, broken bricks and new floors piled up. Little by little, the street got higher. So you are standing above the old Roman ground. Can you guess how many of you, standing on shoulders, would reach the street? The square is called Piazza di Pietra. That means Stone Square.",
+    "es": "Tengo un acertijo. ¿Por qué las columnas empiezan por debajo de la calle? Asómate a la barandilla. La base del templo está mucho más baja que tus zapatos. El templo no es el que se ha hundido tanto. ¡Fue la ciudad la que creció a su alrededor! Durante cientos de años se amontonaron tierra, ladrillos rotos y suelos nuevos. Poco a poco, la calle subió. Así que estás pisando por encima del antiguo suelo romano. ¿Cuántos niños como tú, subidos a hombros, llegarían hasta la calle? La plaza se llama Piazza di Pietra. Significa Plaza de Piedra."
+   },
+   "photo": "Temple of Hadrian base below street level"
+  },
+  {
+   "id": "new-house",
+   "title": {
+    "en": "A Building Wearing Columns",
+    "es": "Un edificio con columnas puestas"
+   },
+   "text": {
+    "en": "Look behind the columns. Do you see windows? A newer building has been built right against the old temple. It is as if the building is wearing the columns like a costume. Over time, this place has had different jobs. For a while it was a stock exchange. That is a noisy place where grown-ups buy and sell shares of companies. Today it is used for meetings and events. The columns have watched all of it. Which windows are new, and which stones are old? Point to one of each. How can you tell them apart?",
+    "es": "Mira detrás de las columnas. ¿Ves ventanas? Un edificio más nuevo se construyó pegado al viejo templo. Es como si el edificio llevara las columnas de disfraz. Con el tiempo, este lugar ha tenido distintos trabajos. Durante una época fue una bolsa de valores. Es un sitio ruidoso donde los mayores compran y venden partes de empresas. Hoy se usa para reuniones y actos. Las columnas lo han visto todo. ¿Qué cosas son nuevas y qué piedras son viejas? Señala una de cada. ¿Cómo las distingues?"
+   },
+   "photo": "Temple of Hadrian facade windows building"
+  }
+ ],
+ "sources": [
+  "https://www.turismoroma.it/en/node/1521",
+  "https://www.wikipedia.org/wiki/Temple_of_Hadrian"
+ ]
+}

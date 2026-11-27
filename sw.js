@@ -1,7 +1,7 @@
 'use strict';
 // Offline first: what is on the phone is used straight away; the internet is only asked for what is not saved.
 // The page itself is refreshed quietly in the background when there is a connection, so changes show next time.
-const SHELL = 'guide-shell-5dc4f38d99';
+const SHELL = 'guide-shell-cc8573cebc';
 const CONTENT = 'guide-content';
 const FILES = ['./', 'index.html', 'style.css', 'app.js', 'data.json', 'manifest.webmanifest', 'icons/icon-180.jpg', 'icons/icon-512.jpg'];
 

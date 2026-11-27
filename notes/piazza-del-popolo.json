@@ -1,0 +1,10 @@
+{
+ "checked_by": "Gemini",
+ "notes": [
+  {
+   "section": "twins",
+   "problem": "The text asks the child to count the sides of the domes (\"count their sides\"), but dome structures in architecture (like Santa Maria in Monte Santo and Santa Maria dei Miracoli) are circular or oval, not faceted with discrete \"sides\", making this instruction confusing or impossible for a six-year-old to execute.",
+   "evidence": ""
+  }
+ ]
+}

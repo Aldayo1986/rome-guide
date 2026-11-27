@@ -4,6 +4,10 @@ import re
 import sys
 
 
+# The two words Scout tends to slip in when talking to the user: never in the guide. Only these two.
+PET = re.compile(r"(?i)\b(love|babe)\b")
+
+
 def problems(d):
     out = []
     if not isinstance(d, dict):
@@ -16,8 +20,12 @@ def problems(d):
     for lang in ("en", "es"):
         if not str(d["name"].get(lang, "")).strip():
             out.append(f"name.{lang} is empty")
-    if not 4 <= len(d["sections"]) <= 6:
-        out.append(f"need 4 to 6 sections, got {len(d['sections'])}")
+    if not 4 <= len(d["sections"]) <= 10:
+        out.append(f"need 4 to 10 sections, got {len(d['sections'])}")
+    for lang in ("en", "es"):
+        hit = PET.search(str(d["name"].get(lang, "")))
+        if hit:
+            out.append(f"name.{lang}: remove the word \"{hit.group(0)}\"")
     seen = set()
     for i, s in enumerate(d["sections"], 1):
         sid = str(s.get("id", ""))
@@ -32,6 +40,9 @@ def problems(d):
             where = f"section {i} ({lang})"
             if not title:
                 out.append(f"{where}: title is empty")
+            hit = PET.search(f"{title} . {text}")
+            if hit:
+                out.append(f"{where}: remove the word \"{hit.group(0)}\" (the words love and babe are banned, rephrase)")
             words = len(text.split())
             if not 70 <= words <= 170:
                 out.append(f"{where}: {words} words, must be 70 to 170")

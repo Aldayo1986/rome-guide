@@ -1,0 +1,10 @@
+{
+ "checked_by": "Gemini",
+ "notes": [
+  {
+   "section": "raphael",
+   "problem": "The English and Spanish versions ask the child to find the name using different clues ('rabbit' in English vs 'Raffaello' in Spanish). They do not match.",
+   "evidence": "English: 'It begins with the same sound as rabbit.' / Spanish: 'En italiano se escribe Raffaello.'"
+  }
+ ]
+}

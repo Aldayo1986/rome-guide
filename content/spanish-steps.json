@@ -1,0 +1,74 @@
+{
+ "id": "spanish-steps",
+ "name": {
+  "en": "The Spanish Steps",
+  "es": "La Escalinata de la Plaza de España"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "stairs",
+   "title": {
+    "en": "The Giant Staircase",
+    "es": "La escalera gigante"
+   },
+   "text": {
+    "en": "Look up at this enormous staircase. These are the Spanish Steps. It is not a staircase to a bedroom. It joins a square down here with a church up there. The steps split apart, curve around, and meet again. Why are they called Spanish, if we are in Rome? Because Spain's ambassador to the Pope had a house in the square. An ambassador is someone who speaks for their country. Climb slowly and count as you go. Most people count about one hundred and thirty-five. What number do you get? Hold your grown-up's hand on the way.",
+    "es": "Mira esta escalera enorme. Es la escalinata de la Plaza de España. No es una escalera para subir a un dormitorio. Une la plaza de abajo con una iglesia de arriba. Los escalones se separan, hacen curvas y vuelven a juntarse. ¿Por qué se llama de España, si estamos en Roma? Porque el embajador de España ante el Papa tenía casa en la plaza. Un embajador es alguien que habla en nombre de su país. Sube despacio y cuenta mientras subes. La mayoría cuenta unos ciento treinta y cinco. ¿Qué número te sale a ti? Dale la mano a la persona mayor al subir."
+   },
+   "photo": "Spanish Steps Rome from Piazza di Spagna"
+  },
+  {
+   "id": "boat",
+   "title": {
+    "en": "The Sinking Boat",
+    "es": "La barca que se hunde"
+   },
+   "text": {
+    "en": "At the bottom there is a very funny fountain. It looks like a boat that is sinking! Water spills over its sides. It is called the Barcaccia, which means something like clumsy old boat. An artist called Bernini made it, with help from his family. There is a story about it. Once the river flooded the city, and a boat was left stranded right here. Nobody is sure it really happened. But it is a good story. Can you find where the water comes out? Which end do you think is the front of the boat?",
+    "es": "Abajo hay una fuente muy graciosa. ¡Parece una barca que se está hundiendo! El agua se desborda por los lados. Se llama Barcaccia, que significa algo así como barca vieja y torpe. La hizo un artista llamado Bernini, con ayuda de su familia. Hay una historia sobre ella. Una vez el río inundó la ciudad y una barca quedó varada justo aquí. Nadie sabe si pasó de verdad. Pero es una buena historia. ¿Puedes encontrar por dónde sale el agua? ¿Cuál crees que es la parte delantera de la barca?"
+   },
+   "photo": "Fontana della Barcaccia Rome"
+  },
+  {
+   "id": "top",
+   "title": {
+    "en": "The Church at the Top",
+    "es": "La iglesia de arriba"
+   },
+   "text": {
+    "en": "Have you reached the top? Well done, climber! Here stands a church with two towers that look like twins. Its name is Trinità dei Monti. That means the Trinity of the Hills. In front of it there is a tall, thin, pointy stone. It is called an obelisk. People in Egypt first invented that shape, and Romans liked it very much. This one has little pictures and signs carved on it. Can you find a bird or another shape? Now turn around. Look how far you have climbed. Can you spot the boat fountain down below?",
+    "es": "¿Has llegado arriba? ¡Muy bien, escalador! Aquí hay una iglesia con dos torres que parecen gemelas. Se llama Trinità dei Monti. Significa la Trinidad de los Montes. Delante hay una piedra alta, fina y puntiaguda. Se llama obelisco. Esa forma la inventaron en Egipto, y a los romanos les gustaba mucho. Este tiene pequeños dibujos y signos tallados. ¿Puedes encontrar un pájaro o alguna otra figura? Ahora date la vuelta. Mira cuánto has subido. ¿Ves la fuente de la barca allá abajo?"
+   },
+   "photo": "Trinita dei Monti church obelisk"
+  },
+  {
+   "id": "rules",
+   "title": {
+    "en": "Flowers and Rules",
+    "es": "Flores y normas"
+   },
+   "text": {
+    "en": "These steps have a special rule. You may walk on them, but you may not sit down. Eating on them is not allowed either. Why do you think that is? The stone is old, and thousands of feet cross it. Crumbs, drinks and heavy bags can stain it or chip it. So guards sometimes blow a whistle to remind people. In spring, something lovely happens here. Pots full of pink flowers, called azaleas, are placed on the steps. Is there any pink today? What other colours can you find around you? Remember, rest your legs somewhere else!",
+    "es": "Esta escalera tiene una norma especial. Puedes caminar por ella, pero no puedes sentarte. Tampoco se puede comer en los escalones. ¿Por qué crees que es así? La piedra es antigua y la pisan miles de pies. Las migas, las bebidas y las mochilas pueden mancharla o romperla. Por eso a veces los guardias tocan un silbato para recordarlo. En primavera pasa algo precioso. Ponen en los escalones macetas llenas de flores rosas llamadas azaleas. ¿Ves algo rosa hoy? ¿Qué otros colores encuentras a tu alrededor? Recuerda: ¡las piernas se descansan en otro sitio!"
+   },
+   "photo": "Spanish Steps flowers azaleas"
+  },
+  {
+   "id": "poet",
+   "title": {
+    "en": "The Poet's Window",
+    "es": "La ventana del poeta"
+   },
+   "text": {
+    "en": "Look at the tall house right beside the bottom of the steps. A young poet from England once lived there. His name was John Keats. A poet plays with words, to make them sound like music. He came to Rome because he was ill, hoping the warm air would help. From his room he could hear the water of the boat fountain. Today the house is a small museum about him and other poets. Can you find which window might be his? Now close your eyes. What can you hear? Make up two words that rhyme about it.",
+    "es": "Mira la casa alta que está justo al lado del pie de la escalera. Allí vivió un joven poeta de Inglaterra. Se llamaba John Keats. Un poeta juega con las palabras para que suenen como música. Vino a Roma porque estaba enfermo, esperando que el aire suave le ayudara. Desde su habitación podía oír el agua de la fuente de la barca. Hoy la casa es un pequeño museo sobre él y otros poetas. ¿Qué ventana crees que era la suya? Ahora cierra los ojos. ¿Qué oyes? Inventa dos palabras que rimen sobre eso."
+   },
+   "photo": "Keats-Shelley House Rome Spanish Steps"
+  }
+ ],
+ "sources": [
+  "https://www.britannica.com/place/Spanish-Steps",
+  "https://romewise.com/spanish-steps/what-are-the-spanish-steps-and-their-interesting-history/"
+ ]
+}

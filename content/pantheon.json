@@ -1,0 +1,77 @@
+{
+ "id": "pantheon",
+ "name": {
+  "en": "The Pantheon",
+  "es": "El Panteón"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "porch",
+   "title": {
+    "en": "The Giant Stone Trunks",
+    "es": "Los troncos de piedra gigantes"
+   },
+   "text": {
+    "en": "Here is a building with a secret hole in its roof. It is called the Pantheon. First, meet the giant columns at the front. They look like stone tree trunks. Each one is a single piece of rock. The rock came all the way from Egypt. Boats carried it across the sea and up the river. Imagine moving something heavier than many cars, without any trucks! People built this place about one thousand nine hundred years ago. It is much older than your grandparent's grandparent. Can you wrap your arms around one column? How many people would you need to circle it?",
+    "es": "Aquí hay un edificio con un agujero secreto en el techo. Se llama el Panteón. Primero, saluda a las enormes columnas de la entrada. Parecen troncos de árbol hechos de piedra. Cada una es una sola pieza de roca. La roca vino desde el lejano Egipto. Unos barcos la trajeron por el mar y por el río. ¡Imagina mover algo más pesado que muchos coches, sin camiones! La gente construyó este lugar hace unos mil novecientos años. Es mucho más viejo que los abuelos de tus abuelos. ¿Puedes abrazar una columna entera? ¿Cuántas personas harían falta para rodearla?"
+   },
+   "photo": "Pantheon Rome front columns"
+  },
+  {
+   "id": "dome",
+   "title": {
+    "en": "The Upside Down Bowl",
+    "es": "El cuenco al revés"
+   },
+   "text": {
+    "en": "Now step inside and look straight up. The roof is round, like a giant bowl turned upside down. This round roof is called a dome. Here is a surprise. If you had a ball as big as the room, it would fit perfectly. The ball would touch the floor and the top of the dome. The builders made the dome from a kind of concrete. They used heavy stones at the bottom and light stones near the top. That way the roof was not too heavy. Can you see the square dents in the ceiling? Try counting one row from bottom to top.",
+    "es": "Ahora entra y mira hacia arriba. El techo es redondo, como un cuenco gigante puesto al revés. Este techo redondo se llama cúpula. Aquí va una sorpresa. Imagina una pelota tan ancha como toda la sala. Cabría justo, tocando el suelo y lo alto de la cúpula. Los constructores hicieron la cúpula con una especie de cemento. Abajo usaron piedras pesadas y arriba piedras muy ligeras. Así el techo no pesaba demasiado. ¿Ves los huecos cuadrados del techo? Intenta contar una fila desde abajo hasta arriba."
+   },
+   "photo": "Pantheon Rome dome interior"
+  },
+  {
+   "id": "oculus",
+   "title": {
+    "en": "The Hole in the Sky",
+    "es": "El agujero del cielo"
+   },
+   "text": {
+    "en": "Find the big round hole at the very top. It is called the oculus, which means eye. It is about as wide as two cars in a line. It has no glass and no lid. So sunshine comes in, and rain comes in too! The sun makes a bright circle that slowly moves around the walls. It is like a giant clock made of light. Where is the circle of light right now? Point at it with your finger. If clouds are passing, watch what happens to the light. At night you might even see the sky through that eye.",
+    "es": "Busca el gran agujero redondo en lo más alto. Se llama óculo, que significa ojo. Es más o menos tan ancho como dos coches en fila. No tiene cristal ni tapa. ¡Por eso entra el sol y también entra la lluvia! El sol dibuja un círculo brillante que se mueve despacio por las paredes. Es como un reloj gigante hecho de luz. ¿Dónde está ahora el círculo de luz? Señálalo con el dedo. Si pasan nubes, mira qué le ocurre a la luz. De noche se puede ver el cielo por ese ojo."
+   },
+   "photo": "Pantheon Rome oculus"
+  },
+  {
+   "id": "floor",
+   "title": {
+    "en": "The Secret Rain Drains",
+    "es": "Los desagües secretos"
+   },
+   "text": {
+    "en": "If rain falls through the roof, why is there no lake in here? The secret is under your feet. The floor is very slightly curved, so water rolls away. Then it slips into small holes hidden in the floor. There are twenty-two of them. It is like having tiny bathtub drains inside a building. Look near the middle, under the big eye. Can you find a little drain hole? How many can you spot? Walk gently, because many other people are looking too. Today the Pantheon is a church. So we use our quiet voices in here.",
+    "es": "Si la lluvia entra por el techo, ¿por qué no hay un lago aquí? El secreto está bajo tus pies. El suelo está un poquito curvado y el agua resbala. Después se cuela por unos agujeritos escondidos en el suelo. Hay veintidós. Es como tener desagües de bañera dentro de un edificio. Mira cerca del centro, debajo del gran ojo. ¿Puedes encontrar un agujerito? ¿Cuántos ves? Camina con cuidado, porque hay mucha gente mirando. Hoy el Panteón es una iglesia. Por eso aquí hablamos bajito."
+   },
+   "photo": "Pantheon Rome floor drain holes"
+  },
+  {
+   "id": "raphael",
+   "title": {
+    "en": "The Painter Who Rests Here",
+    "es": "El pintor que descansa aquí"
+   },
+   "text": {
+    "en": "Some famous people have their resting places inside these walls. One of them was a painter called Raphael. He lived about five hundred years ago. He could paint faces so well that they seemed ready to talk. He liked this building very much, and asked to rest here. Two kings and a queen of Italy have places here too. Walk slowly along the round wall. Look for names carved in the stone. Can you find the painter's name? In Italian it is written Raffaello. What would you paint if you were him?",
+    "es": "Algunas personas famosas descansan dentro de estas paredes. Una de ellas fue un pintor llamado Rafael. Vivió hace unos quinientos años. Pintaba caras tan bien que parecían a punto de hablar. Le gustaba mucho este edificio y pidió descansar aquí. También descansan aquí dos reyes y una reina de Italia. Camina despacio junto a la pared redonda. Busca nombres tallados en la piedra. ¿Puedes encontrar el nombre del pintor? En italiano se escribe Raffaello. ¿Qué pintarías tú si fueras él?"
+   },
+   "photo": "Raphael tomb Pantheon Rome"
+  }
+ ],
+ "sources": [
+  "https://www.turismoroma.it/en/places/pantheon",
+  "https://italia.it/en/lazio/rome/pantheon"
+ ],
+ "corrected_by_claude": [
+  "raphael (en)"
+ ]
+}

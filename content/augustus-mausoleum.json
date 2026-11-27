@@ -1,0 +1,66 @@
+{
+ "id": "augustus-mausoleum",
+ "name": {
+  "en": "The Mausoleum of Augustus",
+  "es": "El Mausoleo de Augusto"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "circle",
+   "title": {
+    "en": "The Giant Round House",
+    "es": "La gran casa redonda"
+   },
+   "text": {
+    "en": "Can you walk in a circle? This building needs a very long walk to circle it. It is called the Mausoleum of Augustus. A mausoleum is a grand resting place for important people. Augustus was the first emperor of Rome. An emperor is the biggest boss of a huge land. He had this built more than two thousand years ago. His family rested here too. It is almost as wide as a football pitch is long. Look at the curved brick walls. Can you find a place where the curve disappears from view? What shape would you see from a bird's back?",
+    "es": "¿Sabes caminar en círculo? Para rodear este edificio hay que dar un buen paseo. Se llama Mausoleo de Augusto. Un mausoleo es un lugar de descanso grandioso para personas importantes. Augusto fue el primer emperador de Roma. Un emperador es el jefe más grande de unas tierras enormes. Mandó construirlo hace más de dos mil años. Su familia también descansó aquí. Es casi tan ancho como largo es un campo de fútbol. Mira las paredes curvas de ladrillo. ¿Dónde deja de verse la curva? ¿Qué forma verías montado en un pájaro?"
+   },
+   "photo": "Mausoleum of Augustus Rome exterior"
+  },
+  {
+   "id": "garden-roof",
+   "title": {
+    "en": "The Hill with Trees",
+    "es": "La colina con árboles"
+   },
+   "text": {
+    "en": "Look at the top. Can you see any trees up there? When it was new, it looked like a round green hill. Trees that stay green all year grew over it. Right at the very top stood a shiny statue of Augustus. People could see him from far away. The statue is not there now. Close your eyes and imagine it, gleaming in the sun above the leaves. Now open them again. What would you put on top of your own round hill? A statue of you? A dog? A giant ice cream? Tell your grown-up.",
+    "es": "Mira la parte de arriba. ¿Ves algún árbol ahí arriba? Cuando era nuevo, parecía una colina redonda y verde. Encima crecían árboles que no pierden las hojas en todo el año. En lo más alto había una estatua brillante de Augusto. La gente lo veía desde muy lejos. Ahora la estatua ya no está. Cierra los ojos e imagínala, brillando al sol sobre las hojas. Ahora ábrelos otra vez. ¿Qué pondrías encima de tu propia colina redonda? ¿Una estatua tuya? ¿Un perro? ¿Un helado gigante? Cuéntalo."
+   },
+   "photo": "Mausoleum of Augustus trees on top"
+  },
+  {
+   "id": "many-lives",
+   "title": {
+    "en": "The Building of Many Jobs",
+    "es": "El edificio de los mil oficios"
+   },
+   "text": {
+    "en": "This building has had more jobs than anyone you know. First it was a resting place for a family. Hundreds of years later, people turned it into a castle. After that, it became a pretty garden for a rich family. Later it was a place for shows. And then it became a concert hall, full of music! Finally, people decided to uncover the old Roman building again. Look at the walls. Can you see different kinds of bricks and patches? Those are clues from different times. Which job would you choose for it: castle, garden or concert hall?",
+    "es": "Este edificio ha tenido más oficios que cualquier persona que conozcas. Primero fue el lugar de descanso de una familia. Cientos de años después, lo convirtieron en un castillo. Luego fue un bonito jardín de una familia rica. Más tarde fue un lugar de espectáculos. ¡Y después una sala de conciertos, llena de música! Al final decidieron dejar a la vista el viejo edificio romano. Mira las paredes. ¿Ves ladrillos distintos y remiendos? Son pistas de épocas diferentes. ¿Qué oficio le darías tú: castillo, jardín o sala de conciertos?"
+   },
+   "photo": "Mausoleum of Augustus brick walls close"
+  },
+  {
+   "id": "square",
+   "title": {
+    "en": "The River and the Square",
+    "es": "El río y la plaza"
+   },
+   "text": {
+    "en": "Turn around and look at the square. The mausoleum sits low, because the city ground has risen around it. Not far away flows the river of Rome. It is called the Tiber. Long ago, Augustus chose a spot beside it. Many people could see it there. Nearby there is a modern white building. Inside it is a beautiful marble altar from the time of Augustus. An altar is a special table for offering gifts to the gods. Can you find that white building? Can you spot something old and something new in the same view?",
+    "es": "Date la vuelta y mira la plaza. El mausoleo está más bajo, porque el suelo de la ciudad ha subido. No muy lejos corre el río de Roma. Se llama Tíber. Hace mucho, Augusto eligió un sitio a su lado, muy a la vista. Cerca hay un edificio blanco y moderno. Dentro se guarda un precioso altar de mármol de tiempos de Augusto. Un altar es una mesa especial para ofrecer regalos a los dioses. ¿Puedes encontrar ese edificio blanco? ¿Ves algo antiguo y algo nuevo a la vez?"
+   },
+   "photo": "Piazza Augusto Imperatore Rome"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Mausoleum_of_Augustus",
+  "https://www.romewise.com/mausoleum-of-augustus.html"
+ ],
+ "corrected_by_claude": [
+  "garden-roof (en)",
+  "garden-roof (es)"
+ ]
+}

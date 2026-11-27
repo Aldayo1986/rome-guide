@@ -1,0 +1,74 @@
+{
+ "id": "piazza-navona",
+ "name": {
+  "en": "Piazza Navona",
+  "es": "La Piazza Navona"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "shape",
+   "title": {
+    "en": "The Running Track",
+    "es": "La pista de carreras"
+   },
+   "text": {
+    "en": "Look at the shape of this square. It is long, with one rounded end. Can you guess why? Almost two thousand years ago, there was a stadium here. Romans watched runners and other athletes compete in it. Later, people built houses right on top of the old seats. So the square kept the shape of the stadium. You are standing where the runners ran! Ask your grown-up if you may run a few steps. Ready, steady, go! Can you see where the square curves? Point to it.",
+    "es": "Fíjate en la forma de esta plaza. Es alargada y redondeada por un extremo. ¿Adivinas por qué? Hace casi dos mil años, aquí había un estadio. Los romanos veían competir a corredores y otros atletas. Más tarde se construyeron casas encima de las antiguas gradas. Así la plaza conservó la forma del estadio. ¡Estás donde corrían los atletas! Pregunta a la persona mayor si puedes correr unos pasos. Preparados, listos, ¡ya! ¿Ves dónde se curva la plaza? Señálalo."
+   },
+   "photo": "Piazza Navona panorama"
+  },
+  {
+   "id": "rivers",
+   "title": {
+    "en": "Four Giants, Four Rivers",
+    "es": "Cuatro gigantes, cuatro ríos"
+   },
+   "text": {
+    "en": "In the middle, four stone giants sit around a tall obelisk. Each giant stands for a great river. They are the Nile, the Ganges, the Danube and the River Plate. Bernini designed this fountain. One giant hides his head under a cloth. That is the Nile. Back then, nobody in Europe knew where that river began. Now start an animal hunt. There is a horse, a lion and a snake. There are some very odd creatures too. How many animals can you find? Which one looks strangest to you?",
+    "es": "En el centro, cuatro gigantes de piedra rodean un alto obelisco. Cada gigante representa un gran río. Son el Nilo, el Ganges, el Danubio y el Río de la Plata. Bernini diseñó esta fuente. Un gigante esconde la cabeza bajo una tela. Es el Nilo. Entonces, en Europa nadie sabía dónde nacía ese río. Ahora, a cazar animales. Hay un caballo, un león y una serpiente. También hay criaturas muy raras. ¿Cuántos animales encuentras? ¿Cuál te parece el más extraño?"
+   },
+   "photo": "Fountain of the Four Rivers Bernini"
+  },
+  {
+   "id": "church",
+   "title": {
+    "en": "The Story That Cannot Be True",
+    "es": "La historia que no puede ser"
+   },
+   "text": {
+    "en": "Look at the church facing the big fountain. It has a dome and two towers. It is called Sant'Agnese. A man called Borromini worked on it. People say he and Bernini were rivals. So Romans tell a joke. One river giant raises his hand, they say, in case the church falls down. It is a funny story, but it cannot be true. The fountain was finished before Borromini started on the church. Find the giant with the raised hand. What else could he be doing? Make up your own story.",
+    "es": "Mira la iglesia que está frente a la fuente grande. Tiene una cúpula y dos torres. Se llama Sant'Agnese. En ella trabajó un hombre llamado Borromini. Dicen que él y Bernini eran rivales. Por eso los romanos cuentan un chiste. Un gigante levanta la mano, dicen, por si se cae la iglesia. Es una historia divertida, pero no puede ser verdad. La fuente se terminó antes de que Borromini empezara la iglesia. Busca al gigante de la mano levantada. ¿Qué otra cosa podría estar haciendo? Inventa tu propia historia."
+   },
+   "photo": "Sant'Agnese in Agone facade Piazza Navona"
+  },
+  {
+   "id": "moor",
+   "title": {
+    "en": "The Man and the Dolphin",
+    "es": "El hombre y el delfín"
+   },
+   "text": {
+    "en": "Walk to the fountain at one end, called the Fountain of the Moor. A strong man stands on a big shell. He is holding a dolphin by the tail. The dolphin squirms and spouts water. Around the edge, sea creatures with puffy cheeks blow into shells. Walk all the way round. The man looks different from each side. Can you stand twisted just like him? Count the places where water comes out. Where is the dolphin's face? Show how you would hold such a slippery friend.",
+    "es": "Camina hasta la fuente de un extremo, llamada Fuente del Moro. Un hombre fuerte está de pie sobre una gran concha. Sujeta un delfín por la cola. El delfín se retuerce y echa agua. En el borde, unos seres marinos con los carrillos inflados soplan caracolas. Da toda la vuelta. El hombre se ve distinto desde cada lado. ¿Puedes girar el cuerpo igual que él? Cuenta los sitios por donde sale agua. ¿Dónde está la cara del delfín? Enseña cómo sujetarías a un amigo tan resbaladizo."
+   },
+   "photo": "Fontana del Moro Piazza Navona"
+  },
+  {
+   "id": "neptune",
+   "title": {
+    "en": "Neptune and the Octopus",
+    "es": "Neptuno y el pulpo"
+   },
+   "text": {
+    "en": "At the other end, find Neptune, the Roman god of the sea. He is fighting a giant octopus. Its arms wrap around him, and he holds a pointed spear. Around them are sea horses and water maidens. For a long time, this fountain had no statues at all. They were added about one hundred and fifty years ago. Count the octopus arms you can see. An octopus has eight. How many are showing? Wiggle your own arms like an octopus. Who do you think will win?",
+    "es": "En el otro extremo, busca a Neptuno, el dios romano del mar. Está luchando contra un pulpo gigante. Los brazos del pulpo lo rodean y él sostiene una lanza puntiaguda. A su alrededor hay caballos de mar y ninfas del agua. Durante mucho tiempo, esta fuente no tuvo ninguna estatua. Se añadieron hace unos ciento cincuenta años. Cuenta los brazos del pulpo que se ven. Un pulpo tiene ocho. ¿Cuántos asoman? Mueve tus brazos como un pulpo. ¿Quién crees que ganará?"
+   },
+   "photo": "Fountain of Neptune Piazza Navona"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Piazza_Navona",
+  "https://vive.cultura.gov.it/en/history-and-iconography-fountain-four-rivers"
+ ]
+}

@@ -1,12 +1,248 @@
 {
  "places": [
   {
+   "id": "vatican",
+   "name": {
+    "en": "The Vatican",
+    "es": "El Vaticano"
+   },
+   "image": "images/vatican/square.jpg?v=74582f3cbb",
+   "sections": [
+    {
+     "id": "square",
+     "title": {
+      "en": "The Giant Hug",
+      "es": "El abrazo gigante"
+     },
+     "text": {
+      "en": "You are about to visit the smallest country in the world. It is called Vatican City. Look at the big square around you. Two curved rows of columns reach out from the church. People say they are like two giant arms giving a hug. There are two hundred and eighty-four columns. Here is a magic trick. Find a round stone in the ground between the obelisk and a fountain. Stand on it and look at the columns. Four rows seem to turn into one! Did it work for you? Where do you think the other columns went?",
+      "es": "Vas a visitar el país más pequeño del mundo. Se llama Ciudad del Vaticano. Mira la gran plaza que te rodea. Dos filas curvas de columnas salen desde la iglesia. Dicen que son como dos brazos gigantes dando un abrazo. Hay doscientas ochenta y cuatro columnas. Aquí va un truco de magia. Busca una piedra redonda en el suelo, entre el obelisco y una fuente. Ponte encima y mira las columnas. ¡Cuatro filas parecen convertirse en una! ¿Te ha salido? ¿Dónde crees que se han escondido las demás?"
+     },
+     "image": "images/vatican/square.jpg?v=74582f3cbb",
+     "audio": {
+      "en": "audio/vatican/square.en.mp3?v=63ae20fc94",
+      "es": "audio/vatican/square.es.mp3?v=58b3fc4b07"
+     }
+    },
+    {
+     "id": "obelisk",
+     "title": {
+      "en": "The Stone That Travelled",
+      "es": "La piedra viajera"
+     },
+     "text": {
+      "en": "In the middle stands a tall pointed stone. It is called an obelisk. It was made in Egypt a very long time ago. Romans brought it here on an enormous ship. Much later, it had to be moved to this spot. Hundreds of people pulled with ropes, and many horses helped. An old story says everyone had to stay silent. Then a sailor saw the ropes getting too hot. He shouted to pour water on them, and saved the day. Can you find the cross on the very top? Would you have dared to shout?",
+      "es": "En el centro hay una piedra alta y puntiaguda. Se llama obelisco. La hicieron en Egipto hace muchísimo tiempo. Los romanos la trajeron en un barco enorme. Mucho después, hubo que moverla hasta este sitio. Cientos de personas tiraron de cuerdas y muchos caballos ayudaron. Una vieja historia dice que todos debían estar callados. Entonces un marinero vio que las cuerdas se calentaban demasiado. Gritó que les echaran agua y salvó la situación. ¿Puedes encontrar la cruz en la punta? ¿Te habrías atrevido a gritar?"
+     },
+     "image": "images/vatican/obelisk.jpg?v=82807c9505",
+     "audio": {
+      "en": "audio/vatican/obelisk.en.mp3?v=c18af69eec",
+      "es": "audio/vatican/obelisk.es.mp3?v=cd211c8861"
+     }
+    },
+    {
+     "id": "guards",
+     "title": {
+      "en": "The Striped Guards",
+      "es": "Los guardias de rayas"
+     },
+     "text": {
+      "en": "Look near the doors and gates. Can you see guards in very bright clothes? Their uniforms have stripes of blue, yellow and red. They are the Swiss Guard. Their job is to protect the Pope. The Pope is the leader of the Catholic Church. These guards come from Switzerland, a country with tall mountains. They have been doing this job for about five hundred years. Sometimes they stand very, very still. Can you stand as still as a guard while you count to ten? Which colour in their uniform do you like best?",
+      "es": "Mira cerca de las puertas y las verjas. ¿Ves unos guardias con ropa de colores muy vivos? Sus uniformes tienen rayas azules, amarillas y rojas. Son la Guardia Suiza. Su trabajo es proteger al Papa. El Papa es el jefe de la Iglesia católica. Estos guardias vienen de Suiza, un país con montañas muy altas. Llevan haciendo este trabajo unos quinientos años. A veces se quedan muy, muy quietos. ¿Puedes estar tan quieto como un guardia mientras cuentas hasta diez? ¿Qué color de su uniforme te gusta más?"
+     },
+     "image": "images/vatican/guards.jpg?v=cdfd92c7e9",
+     "audio": {
+      "en": "audio/vatican/guards.en.mp3?v=ea3d4e0947",
+      "es": "audio/vatican/guards.es.mp3?v=e8c213b509"
+     }
+    },
+    {
+     "id": "pieta",
+     "title": {
+      "en": "The Soft Stone",
+      "es": "La piedra que parece blanda"
+     },
+     "text": {
+      "en": "Just inside the church, find a white statue behind glass. It shows Mary holding her son Jesus on her lap. It is called the Pietà. A young man called Michelangelo carved it. He was only about twenty-four years old. He started with one big block of hard marble. Yet the cloth looks soft enough to move. Michelangelo wrote his name on the band across Mary's chest. Can you see that band? Look at her face and her open hand. What do you think she is feeling? Show that feeling with your own face.",
+      "es": "Nada más entrar en la iglesia, busca una estatua blanca tras un cristal. Muestra a María con su hijo Jesús en el regazo. Se llama la Piedad. La talló un joven llamado Miguel Ángel. Solo tenía unos veinticuatro años. Empezó con un gran bloque de mármol muy duro. Aun así, la tela parece suave y capaz de moverse. Miguel Ángel escribió su nombre en la cinta del pecho de María. ¿Puedes ver esa cinta? Mira su cara y su mano abierta. ¿Qué crees que siente? Muéstralo con tu propia cara."
+     },
+     "image": "images/vatican/pieta.jpg?v=c596800a48",
+     "audio": {
+      "en": "audio/vatican/pieta.en.mp3?v=5075b81926",
+      "es": "audio/vatican/pieta.es.mp3?v=210aa1d359"
+     }
+    },
+    {
+     "id": "canopy",
+     "title": {
+      "en": "Bees on the Twisty Columns",
+      "es": "Abejas en las columnas retorcidas"
+     },
+     "text": {
+      "en": "Walk toward the middle of this huge church. See the giant dark canopy with golden decorations? Its four columns twist like sticks of twisted candy. It is made of bronze, a strong metal. It is about as tall as a nine floor building. An artist called Bernini made it, with many helpers. Now for a treasure hunt. There are bees hiding on it! Bees were the sign of the Pope's family at that time. Can you find one? Look at the columns and the hanging flaps. How many bees can you spot?",
+      "es": "Camina hacia el centro de esta iglesia enorme. ¿Ves el gigantesco techito oscuro con adornos dorados? Sus cuatro columnas se retuercen como caramelos de palo. Es de bronce, un metal muy fuerte. Es casi tan alto como un edificio de nueve pisos. Lo hizo un artista llamado Bernini, con muchos ayudantes. Ahora, a buscar el tesoro. ¡Hay abejas escondidas! Las abejas eran el símbolo de la familia del Papa de entonces. ¿Puedes encontrar una? Mira las columnas y los faldones que cuelgan. ¿Cuántas abejas ves?"
+     },
+     "image": "images/vatican/canopy.jpg?v=dac35db352",
+     "audio": {
+      "en": "audio/vatican/canopy.en.mp3?v=d481e97a59",
+      "es": "audio/vatican/canopy.es.mp3?v=ad63f511cd"
+     }
+    },
+    {
+     "id": "dome",
+     "title": {
+      "en": "The Biggest Hat",
+      "es": "El sombrero más grande"
+     },
+     "text": {
+      "en": "Now look up, as high as you can. That round roof is called a dome. Michelangelo planned it when he was already an old man. He never saw it finished, so others completed it. Light comes in through windows all around it. The people painted up there look small from here. They are really much taller than you. Outside, a golden ball sits on the very top with a cross. Strong climbers can go up many stairs to the dome. If you stood up there, what do you think you could see?",
+      "es": "Ahora mira hacia arriba, lo más alto que puedas. Ese techo redondo se llama cúpula. Miguel Ángel la diseñó cuando ya era muy mayor. No llegó a verla terminada, así que otros la acabaron. La luz entra por ventanas colocadas alrededor. Las personas pintadas allí arriba se ven pequeñas desde aquí. En realidad son mucho más altas que tú. Por fuera, una bola dorada corona la punta con una cruz. Quien tenga buenas piernas puede subir muchas escaleras hasta ella. Si estuvieras allí arriba, ¿qué crees que verías?"
+     },
+     "image": "images/vatican/dome.jpg?v=f3a575fb69",
+     "audio": {
+      "en": "audio/vatican/dome.en.mp3?v=25e10fc910",
+      "es": "audio/vatican/dome.es.mp3?v=6f98e21b19"
+     }
+    },
+    {
+     "id": "sistine-ceiling",
+     "title": {
+      "en": "Painting Above Your Head",
+      "es": "Pintar mirando al techo"
+     },
+     "text": {
+      "en": "In the Sistine Chapel, everyone looks up. Michelangelo painted this whole ceiling. It took him about four years. He did not lie down. He stood on a wooden platform, with his head tipped back. Paint dripped on his face, and his neck ached. He even wrote a funny poem to complain about it. Hunt for two hands whose fingers almost touch. That is God giving life to the first man, Adam. Can you find them? Hold your finger close to your grown-up's finger, without touching.",
+      "es": "En la Capilla Sixtina, todo el mundo mira hacia arriba. Miguel Ángel pintó todo este techo. Tardó unos cuatro años. No lo hizo tumbado. Estaba de pie en un andamio de madera, con la cabeza hacia atrás. La pintura le goteaba en la cara y le dolía el cuello. Hasta escribió un poema gracioso para quejarse. Busca dos manos cuyos dedos casi se tocan. Es Dios dando vida al primer hombre, Adán. ¿Las encuentras? Acerca tu dedo al de la persona mayor, sin llegar a tocarlo."
+     },
+     "image": "images/vatican/sistine-ceiling.jpg?v=13cf65bfde",
+     "audio": {
+      "en": "audio/vatican/sistine-ceiling.en.mp3?v=1f7df10fc5",
+      "es": "audio/vatican/sistine-ceiling.es.mp3?v=ebec15ce1b"
+     }
+    },
+    {
+     "id": "judgement-wall",
+     "title": {
+      "en": "The Wall of Blue Sky",
+      "es": "La pared de cielo azul"
+     },
+     "text": {
+      "en": "Look at the huge painting on the end wall. Michelangelo painted this one many years after the ceiling. It is called the Last Judgement. In the middle, Jesus raises one arm. All around him, people float in a bright blue sky. Angels blow long trumpets to wake everyone up. That blue paint was made from a precious blue stone. This is a quiet room, so use your tiniest whisper. Taking photos is not allowed here. Can you find the angels with trumpets? Puff your cheeks like them, without making a sound.",
+      "es": "Mira la enorme pintura de la pared del fondo. Miguel Ángel la pintó muchos años después del techo. Se llama el Juicio Final. En el centro, Jesús levanta un brazo. A su alrededor, muchas personas flotan en un cielo azul brillante. Unos ángeles tocan largas trompetas para despertar a todos. Esa pintura azul se hacía con una piedra azul muy valiosa. Esta sala es silenciosa, así que habla en un susurro diminuto. Aquí no se pueden hacer fotos. ¿Encuentras los ángeles con trompetas? Infla los carrillos como ellos, sin hacer ruido."
+     },
+     "image": "images/vatican/judgement-wall.jpg?v=cbe3c8d70a",
+     "audio": {
+      "en": "audio/vatican/judgement-wall.en.mp3?v=d7abe69a79",
+      "es": "audio/vatican/judgement-wall.es.mp3?v=5c80fd457f"
+     }
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/St._Peter%27s_Square",
+    "https://www.turismoroma.it/en/node/1518"
+   ]
+  },
+  {
+   "id": "vatican-museums",
+   "name": {
+    "en": "The Vatican Museums",
+    "es": "Los Museos Vaticanos"
+   },
+   "image": "images/vatican-museums/pinecone.jpg?v=649b10fa27",
+   "sections": [
+    {
+     "id": "pinecone",
+     "title": {
+      "en": "The Giant Pinecone",
+      "es": "La piña gigante"
+     },
+     "text": {
+      "en": "Have you ever seen a pinecone taller than a grown-up? Here is one! This giant pinecone is made of bronze. In Roman times, it was part of a fountain. Water trickled out of it. On each side stands a peacock with a long tail. These museums hold treasures that Popes collected for hundreds of years. In the same courtyard, find a huge shiny golden ball. It is cracked open, with another ball inside. It can even be turned around. Which do you like better, the old pinecone or the new ball?",
+      "es": "¿Has visto alguna vez una piña más alta que una persona mayor? ¡Aquí hay una! Esta piña gigante es de bronce. En tiempos romanos formaba parte de una fuente. El agua salía por ella. A cada lado hay un pavo real de cola larga. Estos museos guardan tesoros que los Papas reunieron durante cientos de años. En el mismo patio, busca una enorme bola dorada y brillante. Está abierta por fuera, con otra bola dentro. Hasta se puede hacer girar. ¿Qué te gusta más, la piña antigua o la bola nueva?"
+     },
+     "image": "images/vatican-museums/pinecone.jpg?v=649b10fa27",
+     "audio": {
+      "en": "audio/vatican-museums/pinecone.en.mp3?v=c2a245cb59",
+      "es": "audio/vatican-museums/pinecone.es.mp3?v=136c271c8f"
+     }
+    },
+    {
+     "id": "laocoon",
+     "title": {
+      "en": "The Statue in the Vineyard",
+      "es": "La estatua de la viña"
+     },
+     "text": {
+      "en": "Imagine digging in a field and finding a giant statue. That really happened, about five hundred years ago. This statue was buried under a vineyard in Rome. A vineyard is a field where grapes grow. Michelangelo hurried to see it come out of the ground. It shows a father and two sons tangled with huge sea snakes. It comes from an old story about the city of Troy. Everyone is twisting and pulling. Can you follow one snake with your eyes? Try to find where it starts and where it ends.",
+      "es": "Imagina que cavas en un campo y encuentras una estatua gigante. Eso pasó de verdad hace unos quinientos años. Esta estatua estaba enterrada bajo una viña de Roma. Una viña es un campo donde crecen uvas. Miguel Ángel corrió a ver cómo salía de la tierra. Muestra a un padre y dos hijos enredados con enormes serpientes marinas. Viene de una vieja historia sobre la ciudad de Troya. Todos se retuercen y tiran. ¿Puedes seguir una serpiente con la mirada? Intenta encontrar dónde empieza y dónde termina."
+     },
+     "image": "images/vatican-museums/laocoon.jpg?v=76bf31e223",
+     "audio": {
+      "en": "audio/vatican-museums/laocoon.en.mp3?v=94297fe904",
+      "es": "audio/vatican-museums/laocoon.es.mp3?v=c1ba9a231b"
+     }
+    },
+    {
+     "id": "maps",
+     "title": {
+      "en": "The Hallway of Maps",
+      "es": "El pasillo de los mapas"
+     },
+     "text": {
+      "en": "This hallway is longer than a football pitch. On both walls there are enormous painted maps. There are forty of them. They show the different parts of Italy, about four hundred years ago. There were no satellites and no photos from the sky. People measured the land and painted what they learned. Italy is shaped like a boot. Can you find that boot on a map? Look for blue sea, mountains and tiny towns. You might even spot little ships. Now look up. What colour shines most on the ceiling?",
+      "es": "Este pasillo es más largo que un campo de fútbol. En las dos paredes hay mapas pintados enormes. Son cuarenta. Muestran las distintas partes de Italia hace unos cuatrocientos años. No había satélites ni fotos desde el cielo. La gente medía la tierra y pintaba lo que averiguaba. Italia tiene forma de bota. ¿Puedes encontrar esa bota en un mapa? Busca el mar azul, las montañas y los pueblos diminutos. Quizá veas barquitos. Ahora mira hacia arriba. ¿Qué color brilla más en el techo?"
+     },
+     "image": "images/vatican-museums/maps.jpg?v=00f68cea36",
+     "audio": {
+      "en": "audio/vatican-museums/maps.en.mp3?v=6e562ee602",
+      "es": "audio/vatican-museums/maps.es.mp3?v=a0d99d8d07"
+     }
+    },
+    {
+     "id": "raphael-school",
+     "title": {
+      "en": "Find the Painter",
+      "es": "Busca al pintor"
+     },
+     "text": {
+      "en": "In these rooms, a young artist called Raphael painted the walls. One painting is called the School of Athens. It shows wise people from long ago, all thinking and talking. One draws shapes. One sits on the steps. Two walk in the middle, deep in conversation. Here is the secret. Raphael painted himself in there too! He is near the right edge, wearing a dark cap. He is looking straight out at you. Can you find him? Wave to him with a tiny wave.",
+      "es": "En estas salas, un joven artista llamado Rafael pintó las paredes. Una pintura se llama La escuela de Atenas. Muestra a sabios de hace mucho tiempo, pensando y hablando. Uno dibuja figuras. Otro está sentado en los escalones. Dos caminan por el centro, conversando muy concentrados. Este es el secreto. ¡Rafael también se pintó a sí mismo! Está cerca del borde derecho, con una gorra oscura. Te está mirando directamente. ¿Puedes encontrarlo? Salúdalo con la mano, muy bajito."
+     },
+     "image": "images/vatican-museums/raphael-school.jpg?v=d5ef83cfe0",
+     "audio": {
+      "en": "audio/vatican-museums/raphael-school.en.mp3?v=50c28b7ca4",
+      "es": "audio/vatican-museums/raphael-school.es.mp3?v=9ea8506440"
+     }
+    },
+    {
+     "id": "spiral",
+     "title": {
+      "en": "The Stairs That Never Meet",
+      "es": "Las escaleras que no se cruzan"
+     },
+     "text": {
+      "en": "Near the way out there is a very curious ramp. It goes round and round like a snail shell. Look closely, because it is really two paths twisted together. People going up use one. People going down use the other. They can see each other, but they never bump into each other. It was made less than a hundred years ago. Look over the side, holding your grown-up's hand. What shape do you see from above? Can you draw a spiral in the air with your finger?",
+      "es": "Cerca de la salida hay una rampa muy curiosa. Da vueltas y vueltas como el caparazón de un caracol. Mira bien, porque en realidad son dos caminos enroscados. La gente que sube usa uno. La gente que baja usa el otro. Pueden verse, pero nunca se chocan. La hicieron hace menos de cien años. Asómate un poco, dando la mano a la persona mayor. ¿Qué forma ves desde arriba? ¿Puedes dibujar una espiral en el aire con el dedo?"
+     },
+     "image": "images/vatican-museums/spiral.jpg?v=0d0fa5e055",
+     "audio": {
+      "en": "audio/vatican-museums/spiral.en.mp3?v=26408831bb",
+      "es": "audio/vatican-museums/spiral.es.mp3?v=da79b2f49c"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/tour-virtuale.html",
+    "https://en.wikipedia.org/wiki/Vatican_Museums"
+   ]
+  },
+  {
    "id": "colosseum",
    "name": {
     "en": "The Colosseum",
     "es": "El Coliseo"
    },
-   "image": "images/colosseum/welcome.jpg?v=6fe139ede4",
+   "image": "images/colosseum/welcome.jpg?v=919966db24",
    "sections": [
     {
      "id": "welcome",
@@ -18,10 +254,10 @@
       "en": "Look up at the huge ring of stone walls around you. You are standing inside the Colosseum in Rome. Emperors and people of ancient Rome built this giant theatre. It is almost two thousand years old. Can you see the tall arches rising into the sky? People called it the Flavian Amphitheatre long ago. Millions of visitors come here every single year to see it. Touch the weathered stone wall with your hand right now. Can you feel how rough and old it is?",
       "es": "Mira los grandes muros de piedra que te rodean ahora. Estás dentro del famoso Coliseo en la ciudad de Roma. Los antiguos emperadores construyeron este teatro gigante hace muchos años. Este edificio tiene casi dos mil años de edad. ¿Ves los altos arcos que suben hacia el cielo azul? La gente lo llamaba anfiteatro Flavio en el pasado. Millones de personas vienen cada año para mirar este lugar. Toca la piedra vieja con tu mano derecha con cuidado. ¿Sientes lo áspera y fría que está?"
      },
-     "image": "images/colosseum/welcome.jpg?v=6fe139ede4",
+     "image": "images/colosseum/welcome.jpg?v=919966db24",
      "audio": {
       "en": "audio/colosseum/welcome.en.mp3?v=c75391978c",
-      "es": "audio/colosseum/welcome.es.mp3?v=2b8a3ee554"
+      "es": "audio/colosseum/welcome.es.mp3?v=47f9d22155"
      }
     },
     {
@@ -34,10 +270,10 @@
       "en": "Count the rows of curved arches stacked on top of each other. There are three main rows with columns between them. The builders used strong concrete and brick to make them stay up. Look closely at the shapes of the curved openings. Can you find the empty spaces where statues used to stand? The top part has small square windows and holes for wooden poles. Those poles held up a giant cloth roof to shade the crowd. Can you imagine how bright the sunny Italian sky looks through them?",
       "es": "Cuenta las filas de arcos curvos colocados unos sobre otros. Hay tres niveles principales con columnas bonitas entre ellos. Los constructores usaron ladrillo fuerte para mantener todo en pie. Mira de cerca las formas de las aberturas curvas hoy. ¿Ves espacios vacíos donde antes había estatuas de mármol? Arriba hay pequeñas ventanas cuadradas para los postes altos. Un gran techo de tela daba sombra a la gran multitud. ¿Ves el cielo azul a través de los arcos?"
      },
-     "image": "images/colosseum/arches.jpg?v=e6bc26acd4",
+     "image": "images/colosseum/arches.jpg?v=78a771761c",
      "audio": {
       "en": "audio/colosseum/arches.en.mp3?v=475fcb4731",
-      "es": "audio/colosseum/arches.es.mp3?v=ba3a814866"
+      "es": "audio/colosseum/arches.es.mp3?v=6d23ae4458"
      }
     },
     {
@@ -50,10 +286,10 @@
       "en": "Look down at the partial wooden floor stretching across the middle. Long ago, the entire floor was covered in wooden boards and sand. Gladiators and performers walked right on that level surface. The sand was used to soak up any liquid during the shows. Can you see the open gaps where the floor is missing? Those gaps show you the underground rooms hidden below. Thousands of cheering spectators sat on stone seats all around this space. Can you hear the imaginary roar of the ancient crowd in your mind?",
       "es": "Mira el suelo de madera parcial en el centro mismo. Antes todo el suelo tenía tablas de madera y arena. Los gladiadores caminaban sobre esa superficie plana todos los días. La arena servía para absorber cualquier líquido de los juegos. ¿Ves los huecos abiertos donde falta el piso viejo? Esos huecos muestran las habitaciones oscuras ocultas abajo. Miles de personas se sentaban en gradas de piedra alrededor. ¿Oyes el gran ruido de la multitud antigua?"
      },
-     "image": "images/colosseum/arena-floor.jpg?v=ebf368f697",
+     "image": "images/colosseum/arena-floor.jpg?v=7cecf01d1d",
      "audio": {
       "en": "audio/colosseum/arena-floor.en.mp3?v=abb91d5dfc",
-      "es": "audio/colosseum/arena-floor.es.mp3?v=4603f90476"
+      "es": "audio/colosseum/arena-floor.es.mp3?v=a6c611f34f"
      }
     },
     {
@@ -66,10 +302,10 @@
       "en": "Peer down into the open channels and stone walls below the floor. That hidden area is called the hypogeum, which means underground. Workers built many tunnels, rooms, and cages down there. Actors and animals waited in those dark rooms before their turn. Hidden elevators made of ropes and wooden pulleys lifted them up. Can you spot the narrow stone corridors where the workers walked? It was like a busy backstage area for ancient Roman shows. Can you picture how dark and busy it was down there?",
       "es": "Mira los canales de piedra que están bajo el suelo. Esa zona secreta se llama hipogeo o área subterránea. Los obreros hicieron muchos túneles y jaulas allí abajo. Los actores y animales esperaban en la oscuridad más total. Ascensores especiales con cuerdas los subían hasta arriba. ¿Ves los pasillos estrechos por donde caminaba la gente? Era como un gran camerino para los artistas de Roma. ¿Te imaginas la gran actividad que había abajo?"
      },
-     "image": "images/colosseum/hypogeum.jpg?v=087cfd2de9",
+     "image": "images/colosseum/hypogeum.jpg?v=1caf4704c1",
      "audio": {
       "en": "audio/colosseum/hypogeum.en.mp3?v=5225d8b2e8",
-      "es": "audio/colosseum/hypogeum.es.mp3?v=f69639ff64"
+      "es": "audio/colosseum/hypogeum.es.mp3?v=e33fb8e691"
      }
     },
     {
@@ -82,10 +318,10 @@
       "en": "Look all the way up at the highest part of the stone wall. That topmost section is called the attic level of the ancient building. Workers placed ornate corbels and brackets near the very top edge. Sailors used ropes anchored to those brackets to stretch a giant canvas awning. Can you see the small rectangular holes where the wooden beams once went? Those beams held up the fabric roof to protect people from the sun. Can you spot the brackets carved into the stone up there?",
       "es": "Mira hacia arriba del todo en la parte más alta del muro. Esa zona superior se llama nivel de ático en el gran edificio. Los constructores colocaron ménsulas de piedra cerca del borde superior. Los marineros usaban cuerdas atadas allí para estirar un gran toldo de tela. ¿Ves los pequeños agujeros rectangulares donde iban las vigas de madera? Esos soportes sujetaban el techo de lona contra el sol intenso. ¿Puedes ver las ménsulas talladas en la piedra de arriba?"
      },
-     "image": "images/colosseum/attic-wall.jpg?v=fe508cfa34",
+     "image": "images/colosseum/attic-wall.jpg?v=ec1cf99ead",
      "audio": {
       "en": "audio/colosseum/attic-wall.en.mp3?v=ada007995c",
-      "es": "audio/colosseum/attic-wall.es.mp3?v=a856187360"
+      "es": "audio/colosseum/attic-wall.es.mp3?v=d2064b636d"
      }
     }
    ],
@@ -95,12 +331,512 @@
    ]
   },
   {
+   "id": "pantheon",
+   "name": {
+    "en": "The Pantheon",
+    "es": "El Panteón"
+   },
+   "image": "images/pantheon/porch.jpg?v=efb87e40d1",
+   "sections": [
+    {
+     "id": "porch",
+     "title": {
+      "en": "The Giant Stone Trunks",
+      "es": "Los troncos de piedra gigantes"
+     },
+     "text": {
+      "en": "Here is a building with a secret hole in its roof. It is called the Pantheon. First, meet the giant columns at the front. They look like stone tree trunks. Each one is a single piece of rock. The rock came all the way from Egypt. Boats carried it across the sea and up the river. Imagine moving something heavier than many cars, without any trucks! People built this place about one thousand nine hundred years ago. It is much older than your grandparent's grandparent. Can you wrap your arms around one column? How many people would you need to circle it?",
+      "es": "Aquí hay un edificio con un agujero secreto en el techo. Se llama el Panteón. Primero, saluda a las enormes columnas de la entrada. Parecen troncos de árbol hechos de piedra. Cada una es una sola pieza de roca. La roca vino desde el lejano Egipto. Unos barcos la trajeron por el mar y por el río. ¡Imagina mover algo más pesado que muchos coches, sin camiones! La gente construyó este lugar hace unos mil novecientos años. Es mucho más viejo que los abuelos de tus abuelos. ¿Puedes abrazar una columna entera? ¿Cuántas personas harían falta para rodearla?"
+     },
+     "image": "images/pantheon/porch.jpg?v=efb87e40d1",
+     "audio": {
+      "en": "audio/pantheon/porch.en.mp3?v=7e7528f5fb",
+      "es": "audio/pantheon/porch.es.mp3?v=123effb129"
+     }
+    },
+    {
+     "id": "dome",
+     "title": {
+      "en": "The Upside Down Bowl",
+      "es": "El cuenco al revés"
+     },
+     "text": {
+      "en": "Now step inside and look straight up. The roof is round, like a giant bowl turned upside down. This round roof is called a dome. Here is a surprise. If you had a ball as big as the room, it would fit perfectly. The ball would touch the floor and the top of the dome. The builders made the dome from a kind of concrete. They used heavy stones at the bottom and light stones near the top. That way the roof was not too heavy. Can you see the square dents in the ceiling? Try counting one row from bottom to top.",
+      "es": "Ahora entra y mira hacia arriba. El techo es redondo, como un cuenco gigante puesto al revés. Este techo redondo se llama cúpula. Aquí va una sorpresa. Imagina una pelota tan ancha como toda la sala. Cabría justo, tocando el suelo y lo alto de la cúpula. Los constructores hicieron la cúpula con una especie de cemento. Abajo usaron piedras pesadas y arriba piedras muy ligeras. Así el techo no pesaba demasiado. ¿Ves los huecos cuadrados del techo? Intenta contar una fila desde abajo hasta arriba."
+     },
+     "image": "images/pantheon/dome.jpg?v=7dc81f4ce2",
+     "audio": {
+      "en": "audio/pantheon/dome.en.mp3?v=5c9cd15f21",
+      "es": "audio/pantheon/dome.es.mp3?v=7d2dd7cb33"
+     }
+    },
+    {
+     "id": "oculus",
+     "title": {
+      "en": "The Hole in the Sky",
+      "es": "El agujero del cielo"
+     },
+     "text": {
+      "en": "Find the big round hole at the very top. It is called the oculus, which means eye. It is about as wide as two cars in a line. It has no glass and no lid. So sunshine comes in, and rain comes in too! The sun makes a bright circle that slowly moves around the walls. It is like a giant clock made of light. Where is the circle of light right now? Point at it with your finger. If clouds are passing, watch what happens to the light. At night you might even see the sky through that eye.",
+      "es": "Busca el gran agujero redondo en lo más alto. Se llama óculo, que significa ojo. Es más o menos tan ancho como dos coches en fila. No tiene cristal ni tapa. ¡Por eso entra el sol y también entra la lluvia! El sol dibuja un círculo brillante que se mueve despacio por las paredes. Es como un reloj gigante hecho de luz. ¿Dónde está ahora el círculo de luz? Señálalo con el dedo. Si pasan nubes, mira qué le ocurre a la luz. De noche se puede ver el cielo por ese ojo."
+     },
+     "image": "images/pantheon/oculus.jpg?v=5a2be42348",
+     "audio": {
+      "en": "audio/pantheon/oculus.en.mp3?v=54d2dfc5cb",
+      "es": "audio/pantheon/oculus.es.mp3?v=56a728cda0"
+     }
+    },
+    {
+     "id": "floor",
+     "title": {
+      "en": "The Secret Rain Drains",
+      "es": "Los desagües secretos"
+     },
+     "text": {
+      "en": "If rain falls through the roof, why is there no lake in here? The secret is under your feet. The floor is very slightly curved, so water rolls away. Then it slips into small holes hidden in the floor. There are twenty-two of them. It is like having tiny bathtub drains inside a building. Look near the middle, under the big eye. Can you find a little drain hole? How many can you spot? Walk gently, because many other people are looking too. Today the Pantheon is a church. So we use our quiet voices in here.",
+      "es": "Si la lluvia entra por el techo, ¿por qué no hay un lago aquí? El secreto está bajo tus pies. El suelo está un poquito curvado y el agua resbala. Después se cuela por unos agujeritos escondidos en el suelo. Hay veintidós. Es como tener desagües de bañera dentro de un edificio. Mira cerca del centro, debajo del gran ojo. ¿Puedes encontrar un agujerito? ¿Cuántos ves? Camina con cuidado, porque hay mucha gente mirando. Hoy el Panteón es una iglesia. Por eso aquí hablamos bajito."
+     },
+     "image": "images/pantheon/floor.jpg?v=5c35e9cac8",
+     "audio": {
+      "en": "audio/pantheon/floor.en.mp3?v=0da06e99a7",
+      "es": "audio/pantheon/floor.es.mp3?v=3ac22f32d4"
+     }
+    },
+    {
+     "id": "raphael",
+     "title": {
+      "en": "The Painter Who Rests Here",
+      "es": "El pintor que descansa aquí"
+     },
+     "text": {
+      "en": "Some famous people have their resting places inside these walls. One of them was a painter called Raphael. He lived about five hundred years ago. He could paint faces so well that they seemed ready to talk. He liked this building very much, and asked to rest here. Two kings and a queen of Italy have places here too. Walk slowly along the round wall. Look for names carved in the stone. Can you find the painter's name? In Italian it is written Raffaello. What would you paint if you were him?",
+      "es": "Algunas personas famosas descansan dentro de estas paredes. Una de ellas fue un pintor llamado Rafael. Vivió hace unos quinientos años. Pintaba caras tan bien que parecían a punto de hablar. Le gustaba mucho este edificio y pidió descansar aquí. También descansan aquí dos reyes y una reina de Italia. Camina despacio junto a la pared redonda. Busca nombres tallados en la piedra. ¿Puedes encontrar el nombre del pintor? En italiano se escribe Raffaello. ¿Qué pintarías tú si fueras él?"
+     },
+     "image": "images/pantheon/raphael.jpg?v=7b77016b0f",
+     "audio": {
+      "en": "audio/pantheon/raphael.en.mp3?v=4df1ec54ed",
+      "es": "audio/pantheon/raphael.es.mp3?v=5045ff0677"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.turismoroma.it/en/places/pantheon",
+    "https://italia.it/en/lazio/rome/pantheon"
+   ]
+  },
+  {
+   "id": "cestius-pyramid",
+   "name": {
+    "en": "The Pyramid of Cestius",
+    "es": "La Pirámide de Cestio"
+   },
+   "image": "images/cestius-pyramid/surprise.jpg?v=e0b1093c15",
+   "sections": [
+    {
+     "id": "surprise",
+     "title": {
+      "en": "A Pyramid in Rome",
+      "es": "Una pirámide en Roma"
+     },
+     "text": {
+      "en": "Wait a minute, is that a pyramid? Are we in Egypt? No, we are still in Rome! This pointy white building is the Pyramid of Cestius. Cestius was a Roman man who lived about two thousand years ago. His job was to help get big holy feasts ready. Back then, many Romans thought things from Egypt were very exciting. So Cestius wanted a pyramid as his resting place. It is about as tall as a building with twelve floors. How many sides of the pyramid can you see from where you stand? How many do you think it has in all?",
+      "es": "Un momento, ¿eso es una pirámide? ¿Estamos en Egipto? ¡No, seguimos en Roma! Este edificio blanco y puntiagudo es la Pirámide de Cestio. Cestio fue un romano que vivió hace unos dos mil años. Su trabajo era preparar grandes banquetes sagrados. En aquella época, a muchos romanos les fascinaban las cosas de Egipto. Así que Cestio quiso descansar dentro de una pirámide. Es tan alta como un edificio de doce pisos. ¿Cuántas caras de la pirámide ves desde donde estás? ¿Cuántas crees que tiene en total?"
+     },
+     "image": "images/cestius-pyramid/surprise.jpg?v=e0b1093c15",
+     "audio": {
+      "en": "audio/cestius-pyramid/surprise.en.mp3?v=b3765ccaee",
+      "es": "audio/cestius-pyramid/surprise.es.mp3?v=dfe2b387fd"
+     }
+    },
+    {
+     "id": "race",
+     "title": {
+      "en": "The Race Against Time",
+      "es": "La carrera contra el reloj"
+     },
+     "text": {
+      "en": "Here is a true story about a big hurry. Cestius left a rule for the people who got his money. They had to finish this pyramid in three hundred and thirty days. That is less than one year. If they were too slow, they would lose what he left them. So the workers got busy! They stacked bricks and cement, then covered everything with white marble. And they finished in time. We know this because it is written on the pyramid. Can you find the big letters carved on its side? Could you build something huge before your next birthday?",
+      "es": "Esta es una historia real sobre muchas prisas. Cestio dejó una norma a quienes recibían su dinero. Tenían que terminar la pirámide en trescientos treinta días. Eso es menos de un año. Si tardaban demasiado, perdían lo que él les dejaba. ¡Así que los obreros se pusieron a trabajar! Juntaron ladrillos y cemento, y lo cubrieron todo de mármol blanco. Y terminaron a tiempo. Lo sabemos porque está escrito en la propia pirámide. ¿Puedes encontrar las letras grandes talladas en un lado? ¿Podrías construir algo enorme antes de tu próximo cumpleaños?"
+     },
+     "image": "images/cestius-pyramid/race.jpg?v=c0b54fdfb6",
+     "audio": {
+      "en": "audio/cestius-pyramid/race.en.mp3?v=e8fbaf2d70",
+      "es": "audio/cestius-pyramid/race.es.mp3?v=b92f7edbe2"
+     }
+    },
+    {
+     "id": "walls",
+     "title": {
+      "en": "The Wall That Hugged It",
+      "es": "La muralla que la abrazó"
+     },
+     "text": {
+      "en": "Look at the long brick wall touching the pyramid. Why would a wall run straight into it? Many years after Cestius, Rome needed a wall to protect itself. The builders worked fast. Instead of knocking the pyramid down, they made it part of the wall. That was very lucky for the pyramid. Other pyramids in Rome were taken apart, and people reused their stones. This one stayed standing. Follow the wall with your eyes. Can you find the old gate with its towers nearby? Imagine a guard looking down from the top. What would he shout when visitors arrived?",
+      "es": "Mira el largo muro de ladrillo que toca la pirámide. ¿Por qué una muralla choca contra ella? Muchos años después de Cestio, Roma necesitó una muralla para protegerse. Los constructores tenían prisa. En vez de derribar la pirámide, la metieron dentro de la muralla. Fue una gran suerte para la pirámide. Otras pirámides de Roma se desmontaron y la gente reutilizó sus piedras. Esta siguió en pie. Sigue la muralla con la mirada. ¿Ves la puerta antigua con sus torres? Imagina un guardia mirando desde arriba. ¿Qué gritaría al llegar los visitantes?"
+     },
+     "image": "images/cestius-pyramid/walls.jpg?v=2203bc0980",
+     "audio": {
+      "en": "audio/cestius-pyramid/walls.en.mp3?v=e5739f49df",
+      "es": "audio/cestius-pyramid/walls.es.mp3?v=33adc0c778"
+     }
+    },
+    {
+     "id": "inside",
+     "title": {
+      "en": "What Is Inside",
+      "es": "Qué hay dentro"
+     },
+     "text": {
+      "en": "What do you think is inside a pyramid? Gold? A maze? Inside this one there is a small room. Most of the pyramid is solid. So the room is tiny. Its walls were decorated with delicate paintings. Some of them can still be seen today. The room is usually closed, to keep it safe. On a few special days, people can book a visit. Look at the walls from outside. Can you guess where the room hides? Imagine your own secret pyramid room. What would you paint there? Tell your grown-up your idea.",
+      "es": "¿Qué crees que hay dentro de una pirámide? ¿Oro? ¿Un laberinto? Dentro de esta hay una sala pequeña. Casi toda la pirámide es maciza, así que la sala es diminuta. Sus paredes se adornaron con pinturas muy finas. Algunas todavía se pueden ver hoy. La sala suele estar cerrada para protegerla. Algunos días especiales se puede reservar una visita. Mira las paredes desde fuera. ¿Dónde crees que se esconde la sala? Si tuvieras una sala secreta dentro de una pirámide, ¿qué pintarías en las paredes? Cuéntale tu idea a la persona mayor que te acompaña."
+     },
+     "image": "images/cestius-pyramid/inside.jpg?v=522168d2ad",
+     "audio": {
+      "en": "audio/cestius-pyramid/inside.en.mp3?v=e81d4810f0",
+      "es": "audio/cestius-pyramid/inside.es.mp3?v=c0faef70cb"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.turismoroma.it/en/events/piramide-cestia-un-nuovo-ciclo-di-aperture-dopo-i-lavori-pnrr",
+    "https://www.wantedinrome.com/news/rome-pyramid-of-cestius-reopens-for-visits.html"
+   ]
+  },
+  {
+   "id": "hadrian-temple",
+   "name": {
+    "en": "The Temple of Hadrian",
+    "es": "El Templo de Adriano"
+   },
+   "image": "images/hadrian-temple/columns.jpg?v=91cae9e901",
+   "sections": [
+    {
+     "id": "columns",
+     "title": {
+      "en": "The Eleven Giants",
+      "es": "Los once gigantes"
+     },
+     "text": {
+      "en": "Count the giant columns in front of you. Go slowly, from one side to the other. Did you get eleven? These stone giants once belonged to a temple. A temple is a special house built to honour a god. This one honoured a Roman ruler called Hadrian. After Hadrian was gone, the next ruler finished it for him. Each column is about as tall as a five floor building. Once there were many more columns, all around the temple. These eleven are the ones still standing. Which one looks the most worn and bumpy to you?",
+      "es": "Cuenta las columnas gigantes que tienes delante. Ve despacio, de un lado al otro. ¿Te han salido once? Estos gigantes de piedra formaban parte de un templo. Un templo es una casa especial para honrar a un dios. Este honraba a un gobernante romano llamado Adriano. Cuando Adriano ya no estaba, el siguiente gobernante lo terminó. Cada columna es tan alta como un edificio de cinco pisos. Antes había muchas más columnas alrededor de todo el templo. Estas once son las que siguen en pie. ¿Cuál te parece la más gastada y rugosa?"
+     },
+     "image": "images/hadrian-temple/columns.jpg?v=91cae9e901",
+     "audio": {
+      "en": "audio/hadrian-temple/columns.en.mp3?v=6b4888f1bd",
+      "es": "audio/hadrian-temple/columns.es.mp3?v=ef974a380d"
+     }
+    },
+    {
+     "id": "leaves",
+     "title": {
+      "en": "Lions and Leaves",
+      "es": "Leones y hojas"
+     },
+     "text": {
+      "en": "Now stretch your neck and look at the very tops. Each column wears a stone hat made of curly leaves. The leaves come from a plant called acanthus. Someone carved every leaf by hand, with a hammer and chisel. Higher still, there is a long band of decoration. Look carefully, because there are lions hiding up there! Only their heads show. Rain could pour out through their mouths, away from the walls. Can you find a lion head? How many can you count? Try making your best lion face, without roaring too loudly.",
+      "es": "Ahora estira el cuello y mira lo más alto. Cada columna lleva un sombrero de piedra con hojas rizadas. Son las hojas de una planta llamada acanto. Alguien talló cada hoja a mano, con martillo y cincel. Todavía más arriba hay una larga franja de adornos. Mira bien, ¡porque allí se esconden leones! Solo se ven sus cabezas. Por sus bocas podía salir el agua de lluvia, lejos de las paredes. ¿Puedes encontrar una cabeza de león? ¿Cuántas cuentas? Pon tu mejor cara de león, sin rugir muy fuerte."
+     },
+     "image": "images/hadrian-temple/leaves.jpg?v=ddfb09961b",
+     "audio": {
+      "en": "audio/hadrian-temple/leaves.en.mp3?v=229abfaea8",
+      "es": "audio/hadrian-temple/leaves.es.mp3?v=1dd36a2b40"
+     }
+    },
+    {
+     "id": "below",
+     "title": {
+      "en": "The Sunken Floor",
+      "es": "El suelo hundido"
+     },
+     "text": {
+      "en": "Here is a puzzle. Why do the columns start below the street? Look down over the railing. The bottom of the temple is much lower than your shoes. The temple did not sink very far. Instead, the city grew up around it! Over many hundreds of years, dirt, broken bricks and new floors piled up. Little by little, the street got higher. So you are standing above the old Roman ground. Can you guess how many of you, standing on shoulders, would reach the street? The square is called Piazza di Pietra. That means Stone Square.",
+      "es": "Tengo un acertijo. ¿Por qué las columnas empiezan por debajo de la calle? Asómate a la barandilla. La base del templo está mucho más baja que tus zapatos. El templo no es el que se ha hundido tanto. ¡Fue la ciudad la que creció a su alrededor! Durante cientos de años se amontonaron tierra, ladrillos rotos y suelos nuevos. Poco a poco, la calle subió. Así que estás pisando por encima del antiguo suelo romano. ¿Cuántos niños como tú, subidos a hombros, llegarían hasta la calle? La plaza se llama Piazza di Pietra. Significa Plaza de Piedra."
+     },
+     "image": "images/hadrian-temple/below.jpg?v=f336a56fcd",
+     "audio": {
+      "en": "audio/hadrian-temple/below.en.mp3?v=4476ae0146",
+      "es": "audio/hadrian-temple/below.es.mp3?v=6d80c23e81"
+     }
+    },
+    {
+     "id": "new-house",
+     "title": {
+      "en": "A Building Wearing Columns",
+      "es": "Un edificio con columnas puestas"
+     },
+     "text": {
+      "en": "Look behind the columns. Do you see windows? A newer building has been built right against the old temple. It is as if the building is wearing the columns like a costume. Over time, this place has had different jobs. For a while it was a stock exchange. That is a noisy place where grown-ups buy and sell shares of companies. Today it is used for meetings and events. The columns have watched all of it. Which windows are new, and which stones are old? Point to one of each. How can you tell them apart?",
+      "es": "Mira detrás de las columnas. ¿Ves ventanas? Un edificio más nuevo se construyó pegado al viejo templo. Es como si el edificio llevara las columnas de disfraz. Con el tiempo, este lugar ha tenido distintos trabajos. Durante una época fue una bolsa de valores. Es un sitio ruidoso donde los mayores compran y venden partes de empresas. Hoy se usa para reuniones y actos. Las columnas lo han visto todo. ¿Qué cosas son nuevas y qué piedras son viejas? Señala una de cada. ¿Cómo las distingues?"
+     },
+     "image": "images/hadrian-temple/new-house.jpg?v=b314371763",
+     "audio": {
+      "en": "audio/hadrian-temple/new-house.en.mp3?v=901e843498",
+      "es": "audio/hadrian-temple/new-house.es.mp3?v=7fce24ccbb"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.turismoroma.it/en/node/1521",
+    "https://www.wikipedia.org/wiki/Temple_of_Hadrian"
+   ]
+  },
+  {
+   "id": "augustus-mausoleum",
+   "name": {
+    "en": "The Mausoleum of Augustus",
+    "es": "El Mausoleo de Augusto"
+   },
+   "image": "images/augustus-mausoleum/circle.jpg?v=444e7d76f8",
+   "sections": [
+    {
+     "id": "circle",
+     "title": {
+      "en": "The Giant Round House",
+      "es": "La gran casa redonda"
+     },
+     "text": {
+      "en": "Can you walk in a circle? This building needs a very long walk to circle it. It is called the Mausoleum of Augustus. A mausoleum is a grand resting place for important people. Augustus was the first emperor of Rome. An emperor is the biggest boss of a huge land. He had this built more than two thousand years ago. His family rested here too. It is almost as wide as a football pitch is long. Look at the curved brick walls. Can you find a place where the curve disappears from view? What shape would you see from a bird's back?",
+      "es": "¿Sabes caminar en círculo? Para rodear este edificio hay que dar un buen paseo. Se llama Mausoleo de Augusto. Un mausoleo es un lugar de descanso grandioso para personas importantes. Augusto fue el primer emperador de Roma. Un emperador es el jefe más grande de unas tierras enormes. Mandó construirlo hace más de dos mil años. Su familia también descansó aquí. Es casi tan ancho como largo es un campo de fútbol. Mira las paredes curvas de ladrillo. ¿Dónde deja de verse la curva? ¿Qué forma verías montado en un pájaro?"
+     },
+     "image": "images/augustus-mausoleum/circle.jpg?v=444e7d76f8",
+     "audio": {
+      "en": "audio/augustus-mausoleum/circle.en.mp3?v=7aac309277",
+      "es": "audio/augustus-mausoleum/circle.es.mp3?v=2dbd0bbe6a"
+     }
+    },
+    {
+     "id": "garden-roof",
+     "title": {
+      "en": "The Hill with Trees",
+      "es": "La colina con árboles"
+     },
+     "text": {
+      "en": "Look at the top. Can you see any trees up there? When it was new, it looked like a round green hill. Trees that stay green all year grew over it. Right at the very top stood a shiny statue of Augustus. People could see him from far away. The statue is not there now. Close your eyes and imagine it, gleaming in the sun above the leaves. Now open them again. What would you put on top of your own round hill? A statue of you? A dog? A giant ice cream? Tell your grown-up.",
+      "es": "Mira la parte de arriba. ¿Ves algún árbol ahí arriba? Cuando era nuevo, parecía una colina redonda y verde. Encima crecían árboles que no pierden las hojas en todo el año. En lo más alto había una estatua brillante de Augusto. La gente lo veía desde muy lejos. Ahora la estatua ya no está. Cierra los ojos e imagínala, brillando al sol sobre las hojas. Ahora ábrelos otra vez. ¿Qué pondrías encima de tu propia colina redonda? ¿Una estatua tuya? ¿Un perro? ¿Un helado gigante? Cuéntalo."
+     },
+     "image": "images/augustus-mausoleum/garden-roof.jpg?v=2a182ddf92",
+     "audio": {
+      "en": "audio/augustus-mausoleum/garden-roof.en.mp3?v=e207d80fba",
+      "es": "audio/augustus-mausoleum/garden-roof.es.mp3?v=40f166e56b"
+     }
+    },
+    {
+     "id": "many-lives",
+     "title": {
+      "en": "The Building of Many Jobs",
+      "es": "El edificio de los mil oficios"
+     },
+     "text": {
+      "en": "This building has had more jobs than anyone you know. First it was a resting place for a family. Hundreds of years later, people turned it into a castle. After that, it became a pretty garden for a rich family. Later it was a place for shows. And then it became a concert hall, full of music! Finally, people decided to uncover the old Roman building again. Look at the walls. Can you see different kinds of bricks and patches? Those are clues from different times. Which job would you choose for it: castle, garden or concert hall?",
+      "es": "Este edificio ha tenido más oficios que cualquier persona que conozcas. Primero fue el lugar de descanso de una familia. Cientos de años después, lo convirtieron en un castillo. Luego fue un bonito jardín de una familia rica. Más tarde fue un lugar de espectáculos. ¡Y después una sala de conciertos, llena de música! Al final decidieron dejar a la vista el viejo edificio romano. Mira las paredes. ¿Ves ladrillos distintos y remiendos? Son pistas de épocas diferentes. ¿Qué oficio le darías tú: castillo, jardín o sala de conciertos?"
+     },
+     "image": "images/augustus-mausoleum/many-lives.jpg?v=d937d0aade",
+     "audio": {
+      "en": "audio/augustus-mausoleum/many-lives.en.mp3?v=5216fab4aa",
+      "es": "audio/augustus-mausoleum/many-lives.es.mp3?v=4f6789db15"
+     }
+    },
+    {
+     "id": "square",
+     "title": {
+      "en": "The River and the Square",
+      "es": "El río y la plaza"
+     },
+     "text": {
+      "en": "Turn around and look at the square. The mausoleum sits low, because the city ground has risen around it. Not far away flows the river of Rome. It is called the Tiber. Long ago, Augustus chose a spot beside it. Many people could see it there. Nearby there is a modern white building. Inside it is a beautiful marble altar from the time of Augustus. An altar is a special table for offering gifts to the gods. Can you find that white building? Can you spot something old and something new in the same view?",
+      "es": "Date la vuelta y mira la plaza. El mausoleo está más bajo, porque el suelo de la ciudad ha subido. No muy lejos corre el río de Roma. Se llama Tíber. Hace mucho, Augusto eligió un sitio a su lado, muy a la vista. Cerca hay un edificio blanco y moderno. Dentro se guarda un precioso altar de mármol de tiempos de Augusto. Un altar es una mesa especial para ofrecer regalos a los dioses. ¿Puedes encontrar ese edificio blanco? ¿Ves algo antiguo y algo nuevo a la vez?"
+     },
+     "image": "images/augustus-mausoleum/square.jpg?v=ee9cdeb110",
+     "audio": {
+      "en": "audio/augustus-mausoleum/square.en.mp3?v=9a1065d22b",
+      "es": "audio/augustus-mausoleum/square.es.mp3?v=6ac4f31e3f"
+     }
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Mausoleum_of_Augustus",
+    "https://www.romewise.com/mausoleum-of-augustus.html"
+   ]
+  },
+  {
+   "id": "palazzo-borghese",
+   "name": {
+    "en": "Palazzo Borghese",
+    "es": "El Palacio Borghese"
+   },
+   "image": "images/palazzo-borghese/piano.jpg?v=4d33202f0e",
+   "sections": [
+    {
+     "id": "piano",
+     "title": {
+      "en": "The Palace Shaped Like an Instrument",
+      "es": "El palacio con forma de instrumento"
+     },
+     "text": {
+      "en": "This long building is Palazzo Borghese. A palazzo is a very grand house in a city. This one has a funny nickname. Romans call it the harpsichord. A harpsichord is an old instrument with keys, a bit like a piano. Why? Because from above, the palace has a similar shape. It is wide at one end and narrow at the other. Walk along one side and look at all the windows. Does the wall go straight, or does it turn? If your home had an instrument shape, which instrument would you choose?",
+      "es": "Este edificio tan largo es el Palacio Borghese. Un palacio es una casa muy grandiosa. Este tiene un apodo divertido. Los romanos lo llaman el clavecín. Un clavecín es un instrumento antiguo con teclas, parecido a un piano. ¿Por qué? Porque visto desde arriba, el palacio tiene una forma parecida. Es ancho por un extremo y estrecho por el otro. Camina junto a un lado y mira todas las ventanas. ¿El muro sigue recto o cambia de dirección? Si tu casa tuviera forma de instrumento, ¿cuál elegirías?"
+     },
+     "image": "images/palazzo-borghese/piano.jpg?v=4d33202f0e",
+     "audio": {
+      "en": "audio/palazzo-borghese/piano.en.mp3?v=eb6b63a625",
+      "es": "audio/palazzo-borghese/piano.es.mp3?v=9ddbef1017"
+     }
+    },
+    {
+     "id": "keyboard",
+     "title": {
+      "en": "The Keyboard",
+      "es": "El teclado"
+     },
+     "text": {
+      "en": "Now find the narrow end of the palace, near the river. Romans call this part the keyboard. It is a small front with balconies, one above another. A balcony is a little platform outside a window. People inside could step out and look at the view. Long ago, the river came with boats close by. Look up and count the balconies you can see. How many did you find? Imagine you are standing up there. What would you wave at? Pretend to play a tune on a giant keyboard.",
+      "es": "Ahora busca el extremo estrecho del palacio, cerca del río. Los romanos llaman a esta parte el teclado. Es una fachada pequeña con balcones, uno encima de otro. Un balcón es una plataforma que sobresale delante de una ventana. Desde dentro se podía salir a mirar el paisaje. Hace mucho, por el río cercano pasaban barcos. Mira hacia arriba y cuenta los balcones que ves. ¿Cuántos has encontrado? Imagina que estás allí arriba. ¿A quién saludarías? Haz como si tocaras una canción en un teclado gigante."
+     },
+     "image": "images/palazzo-borghese/keyboard.jpg?v=3ca62889be",
+     "audio": {
+      "en": "audio/palazzo-borghese/keyboard.en.mp3?v=9e2b4d4915",
+      "es": "audio/palazzo-borghese/keyboard.es.mp3?v=d6a357651c"
+     }
+    },
+    {
+     "id": "family",
+     "title": {
+      "en": "The Eagle and the Dragon",
+      "es": "El águila y el dragón"
+     },
+     "text": {
+      "en": "Whose house was this? It belonged to the Borghese family. They were very rich and important. One of them became the Pope, called Paul the Fifth. Rich families had a special picture to show who they were. The Borghese picture has two creatures. There is an eagle above and a dragon below. Go on a hunt around the walls and doorways. Can you find an eagle or a dragon carved in stone? If you had a family picture, which two animals would be on it? Tell your grown-up why.",
+      "es": "¿De quién era esta casa? Pertenecía a la familia Borghese. Eran muy ricos e importantes. Uno de ellos llegó a ser Papa, con el nombre de Pablo Quinto. Las familias ricas tenían un dibujo especial para presentarse. El dibujo de los Borghese tiene dos criaturas. Arriba hay un águila y abajo un dragón. Sal de caza por las paredes y las puertas. ¿Puedes encontrar un águila o un dragón tallados en piedra? Si tu familia tuviera un dibujo así, ¿qué dos animales pondrías? Explica por qué."
+     },
+     "image": "images/palazzo-borghese/family.jpg?v=be67148482",
+     "audio": {
+      "en": "audio/palazzo-borghese/family.en.mp3?v=91d328c208",
+      "es": "audio/palazzo-borghese/family.es.mp3?v=5eb328d8a0"
+     }
+    },
+    {
+     "id": "courtyard",
+     "title": {
+      "en": "A Peek Inside",
+      "es": "Un vistazo adentro"
+     },
+     "text": {
+      "en": "People still use this palace, so most of it is private. Sometimes a big door is open. If it is, you can peek politely from outside. Inside there is a courtyard. A courtyard is an open space in the middle of a building. This one has many columns, standing in pairs like friends. There are statues and green plants too. Count one pair of columns, then another. How many pairs can you see from the door? If the door is closed, look at it closely. What would you hope to find behind it?",
+      "es": "Este palacio todavía se usa, así que casi todo es privado. A veces hay una puerta grande abierta. Si lo está, puedes asomarte con educación desde fuera. Dentro hay un patio. Un patio es un espacio al aire libre en medio de un edificio. Este tiene muchas columnas, puestas de dos en dos como amigas. También hay estatuas y plantas verdes. Cuenta una pareja de columnas y luego otra. ¿Cuántas parejas ves desde la puerta? Si está cerrada, mírala bien. ¿Qué te gustaría encontrar detrás?"
+     },
+     "image": "images/palazzo-borghese/courtyard.jpg?v=9ccad4234a",
+     "audio": {
+      "en": "audio/palazzo-borghese/courtyard.en.mp3?v=681c7d6161",
+      "es": "audio/palazzo-borghese/courtyard.es.mp3?v=d284cffa8c"
+     }
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Palazzo_Borghese",
+    "https://www.turismoroma.it/en/places/palazzo-borghese"
+   ]
+  },
+  {
+   "id": "castel-santangelo",
+   "name": {
+    "en": "Castel Sant'Angelo",
+    "es": "El Castillo de Sant'Angelo"
+   },
+   "image": "images/castel-santangelo/round.jpg?v=926312843f",
+   "sections": [
+    {
+     "id": "round",
+     "title": {
+      "en": "The Round Castle",
+      "es": "El castillo redondo"
+     },
+     "text": {
+      "en": "Look at that big round castle beside the river. It is called Castel Sant'Angelo. That means Castle of the Holy Angel. Here is its secret: it did not start as a castle. A Roman ruler called Hadrian built it as his resting place. That was almost one thousand nine hundred years ago. Much later, people added strong walls and used it as a fortress. A fortress is a safe place, built to keep enemies out. Can you see the round middle and the square walls around it? Which part do you think came first? Make a guess before your grown-up tells you.",
+      "es": "Mira ese gran castillo redondo junto al río. Se llama Castel Sant'Angelo. Significa Castillo del Santo Ángel. Este es su secreto: al principio no era un castillo. Un gobernante romano llamado Adriano lo construyó como lugar de descanso. Fue hace casi mil novecientos años. Mucho después, se añadieron murallas fuertes y se usó como fortaleza. Una fortaleza es un sitio seguro, hecho para que no entren enemigos. ¿Ves la parte redonda y las murallas cuadradas que la rodean? ¿Cuál crees que se hizo primero? Adivina antes de preguntar a la persona mayor que te acompaña."
+     },
+     "image": "images/castel-santangelo/round.jpg?v=926312843f",
+     "audio": {
+      "en": "audio/castel-santangelo/round.en.mp3?v=946104275b",
+      "es": "audio/castel-santangelo/round.es.mp3?v=df593f247f"
+     }
+    },
+    {
+     "id": "angel",
+     "title": {
+      "en": "The Angel on Top",
+      "es": "El ángel de arriba"
+     },
+     "text": {
+      "en": "Look all the way to the top. Who is standing up there with big wings? It is an angel called Michael, holding a sword. There is an old story about him. Long ago, many people in Rome were very sick. The Pope led them through the streets, asking for help. Then he saw the angel above this building, putting his sword away. He understood that the sickness was ending. That is only a legend, but it gave the castle its name. Can you copy the angel's pose? Hold your pretend sword, then slide it gently away.",
+      "es": "Mira hacia lo más alto. ¿Quién está allí arriba con unas alas enormes? Es un ángel llamado Miguel y sostiene una espada. Hay una vieja historia sobre él. Hace mucho tiempo, mucha gente de Roma estaba muy enferma. El Papa los guio por las calles pidiendo ayuda. Entonces vio al ángel sobre este edificio, guardando su espada. Comprendió que la enfermedad se estaba acabando. Es solo una leyenda, pero dio nombre al castillo. ¿Puedes imitar la postura del ángel? Levanta tu espada imaginaria y guárdala muy despacio."
+     },
+     "image": "images/castel-santangelo/angel.jpg?v=3ac9aed0ea",
+     "audio": {
+      "en": "audio/castel-santangelo/angel.en.mp3?v=8d31e99eba",
+      "es": "audio/castel-santangelo/angel.es.mp3?v=c58729fdff"
+     }
+    },
+    {
+     "id": "bridge",
+     "title": {
+      "en": "The Bridge of Angels",
+      "es": "El puente de los ángeles"
+     },
+     "text": {
+      "en": "Now find the bridge in front of the castle. It is called Ponte Sant'Angelo. Angels stand along both sides, as if they are saying hello. Walk across slowly and count them. How many did you find? There should be ten big angels. A famous artist called Bernini planned them, and he and his helpers carved them. Look closely, because each angel holds something different. Their robes seem to flap in the wind, although they are made of stone. Choose your favourite angel. What is it holding? Which way is its head turned? Try standing just like it for a moment.",
+      "es": "Ahora busca el puente que hay delante del castillo. Se llama Ponte Sant'Angelo. Hay ángeles a los dos lados, como si saludaran. Crúzalo despacio y cuéntalos. ¿Cuántos has encontrado? Debería haber diez ángeles grandes. Un artista famoso llamado Bernini los diseñó, y él y sus ayudantes los tallaron. Fíjate bien, porque cada ángel sostiene algo diferente. Sus vestidos parecen volar con el viento, aunque son de piedra. Elige tu ángel favorito. ¿Qué lleva en las manos? ¿Hacia dónde mira? Intenta ponerte igual que él un momento."
+     },
+     "image": "images/castel-santangelo/bridge.jpg?v=8a8b39d449",
+     "audio": {
+      "en": "audio/castel-santangelo/bridge.en.mp3?v=42d7bf4d03",
+      "es": "audio/castel-santangelo/bridge.es.mp3?v=4070f07298"
+     }
+    },
+    {
+     "id": "passage",
+     "title": {
+      "en": "The Secret Escape Path",
+      "es": "El pasadizo de escape"
+     },
+     "text": {
+      "en": "Would you like to hear about a secret way out? A long high wall joins this castle to the Vatican, where the Pope lives. It is called the Passetto, which means little passage. A path runs along it, high above the street. When danger came, a Pope could hurry along it to the castle. There he would be safer behind the thick walls. One Pope really did escape this way when soldiers attacked Rome. Look toward the Vatican side. Can you find a long wall with arches under it? Imagine tiptoeing along it. Where would you hide?",
+      "es": "¿Quieres oír hablar de una salida secreta? Un largo muro alto une este castillo con el Vaticano, donde vive el Papa. Se llama Passetto, que significa pequeño pasadizo. Por él va un camino, muy por encima de la calle. Si había peligro, el Papa podía correr por allí hasta el castillo. Allí estaba más seguro, detrás de paredes muy gruesas. Un Papa escapó de verdad por ahí cuando unos soldados atacaron Roma. Mira hacia el lado del Vaticano. ¿Ves un muro largo con arcos debajo? Imagina que vas de puntillas por él. ¿Dónde te esconderías?"
+     },
+     "image": "images/castel-santangelo/passage.jpg?v=061c96e2bf",
+     "audio": {
+      "en": "audio/castel-santangelo/passage.en.mp3?v=d08db4e985",
+      "es": "audio/castel-santangelo/passage.es.mp3?v=7c83ab934e"
+     }
+    },
+    {
+     "id": "terrace",
+     "title": {
+      "en": "The View from the Top",
+      "es": "La vista desde arriba"
+     },
+     "text": {
+      "en": "If you go inside, you can climb up and up. The path first curls around inside the thick walls. It feels a bit like exploring a giant snail shell. Hadrian's own people walked through parts of this building long ago. Higher up, there are rooms with painted walls, where Popes once stayed. At the very top is a terrace, close to the angel's feet. From there you can see the river and many roofs. Can you find the huge dome of Saint Peter's? Can you find the bridge of angels below? How small do the people look from up here?",
+      "es": "Si entras, puedes subir y subir. Al principio el camino da vueltas por dentro de las gruesas paredes. Es como explorar el caparazón de un caracol gigante. Los antiguos romanos ya pasaron por partes de este edificio. Más arriba hay salas con las paredes pintadas, donde vivieron algunos Papas. En lo más alto hay una terraza, cerca de los pies del ángel. Desde allí se ven el río y muchos tejados. ¿Puedes encontrar la enorme cúpula de San Pedro? ¿Y el puente de los ángeles allá abajo? ¿Cómo de pequeña se ve la gente desde aquí?"
+     },
+     "image": "images/castel-santangelo/terrace.jpg?v=c668b5c96a",
+     "audio": {
+      "en": "audio/castel-santangelo/terrace.en.mp3?v=0b83139988",
+      "es": "audio/castel-santangelo/terrace.es.mp3?v=2b7fa9cdc2"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.britannica.com/place/Castel-SantAngelo",
+    "https://www.turismoroma.it/en/places/mausoleum-hadrian-saint-angel-castle"
+   ]
+  },
+  {
    "id": "trevi",
    "name": {
     "en": "The Trevi Fountain",
     "es": "La Fontana de Trevi"
    },
-   "image": "images/trevi/introduction.jpg?v=19877f3d50",
+   "image": "images/trevi/introduction.jpg?v=534b204b51",
    "sections": [
     {
      "id": "introduction",
@@ -109,13 +845,13 @@
       "es": "Bienvenida a la Fontana de Trevi"
      },
      "text": {
-      "en": "Te doy la bienvenida a la gran fuente de Trevi. Look up at the huge white stone wall. Can you see all the carved statues and tall pillars? This place is taller than a tall house. Water is rushing down over the rocks everywhere. Listen to the loud splashing sounds all around you. People come from all over the world to see it. Look down at the deep blue water in the pool. It is very cold and very clear today. Can you spot the shiny coins resting at the bottom? Millions of people throw coins into the water every year. Close your eyes and listen to the water sing. Open them again and look at the huge stone palace. This is a very magical place right in the middle of Rome.",
+      "en": "Welcome to the great Trevi Fountain. Look up at the huge white stone wall. Can you see all the carved statues and tall pillars? This place is taller than a tall house. Water is rushing down over the rocks everywhere. Listen to the loud splashing sounds all around you. People come from all over the world to see it. Look down at the deep blue water in the pool. It is very cold and very clear today. Can you spot the shiny coins resting at the bottom? Millions of people throw coins into the water every year. Close your eyes and listen to the water sing. Open them again and look at the huge stone palace. This is a very magical place right in the middle of Rome.",
       "es": "Te doy la bienvenida a la gran fuente de Trevi. Mira hacia arriba y observa el gran muro de piedra blanca. ¿Puedes ver todas las estatuas talladas y las altas columnas? Este lugar es mucho más alto que una casa grande. El agua cae con fuerza sobre las rocas por todas partes. Escucha los fuertes sonidos de salpicaduras a tu alrededor. La gente viene de todo el mundo para contemplarla hoy. Mira hacia abajo al agua de color azul profundo de la piscina. Está muy fría y muy clara en este momento. ¿Puedes ver las monedas brillantes que descansan en el fondo? Millones de personas lanzan monedas al agua cada año. Cierra los ojos y escucha cómo canta el agua. Vuelve a abrirlos y mira el gran palacio de piedra. Este es un sitio muy mágico situado en el centro de Roma."
      },
-     "image": "images/trevi/introduction.jpg?v=19877f3d50",
+     "image": "images/trevi/introduction.jpg?v=534b204b51",
      "audio": {
-      "en": "audio/trevi/introduction.en.mp3?v=19aca256d8",
-      "es": "audio/trevi/introduction.es.mp3?v=b0ab59aea1"
+      "en": "audio/trevi/introduction.en.mp3?v=3166dedfc8",
+      "es": "audio/trevi/introduction.es.mp3?v=5aef14482a"
      }
     },
     {
@@ -128,10 +864,10 @@
       "en": "Look right at the middle of the big stone wall. Can you see the giant man standing tall inside? His name is Oceanus and he is a water king. He has a big beard and a very serious face. He is wearing a cloak that falls around his strong shoulders. He looks out over the rushing water and the happy crowd. Can you find his giant stone shell chariot beneath him? Two strong horses are pulling his shell through the rushing water. One horse is calm and the other horse looks very wild. Can you spot the men guiding the sea horses through the waves? They are blowing into seashell horns to make music. Look at how big the king is compared to everyone else. He stands like a guardian over all the rushing water here.",
       "es": "Mira justo en el centro del gran muro de piedra. ¿Puedes ver al hombre gigante que se encuentra de pie adentro? Se llama Océano y es un rey del agua. Tiene una barba grande y un rostro muy serio. Lleva puesta una capa que cae sobre sus hombros fuertes. Mira hacia el agua que fluye y hacia la multitud alegre. ¿Puedes encontrar su carro de concha de piedra gigante debajo de él? Dos caballos fuertes tiran de su concha a través del agua rápida. Un caballo está tranquilo y el otro caballo se ve muy salvaje. ¿Puedes ver a los hombres guiando a los caballos marinos por las olas? Están soplando cuernos de caracol para hacer música. Mira qué tan grande es el rey en comparación con todos los demás. Se alza como un guardián sobre toda el agua que corre aquí."
      },
-     "image": "images/trevi/oceanus.jpg?v=8319c92b68",
+     "image": "images/trevi/oceanus.jpg?v=899a24b36b",
      "audio": {
       "en": "audio/trevi/oceanus.en.mp3?v=b368d5b25d",
-      "es": "audio/trevi/oceanus.es.mp3?v=1683806df8"
+      "es": "audio/trevi/oceanus.es.mp3?v=4ffd9e62b9"
      }
     },
     {
@@ -144,10 +880,10 @@
       "en": "Look closely at the creatures pulling the king in his shell. They are sea horses with the bodies of strong real horses. Their back halves end in curvy fish tails covered in scales. Can you see them splashing through the white foam of the water? One horse is turning its head to the left side. The other horse is looking straight ahead with wide open eyes. They look like they are swimming fast through a stormy sea. Can you find the men with them holding long reins? These helpers are called tritons and they help steer the chariot. Water is pouring out from under the heavy hooves of the horses. Every muscle on their stone bodies looks strong and ready to move. Touch the cold stone wall with your hand if you are close. Imagine these stone creatures coming alive to swim in the sea.",
       "es": "Mira de cerca a las criaturas que tiran del rey en su concha. Son caballos marinos con cuerpos de caballos reales y fuertes. Sus mitades traseras terminan en colas de pez con escamas. ¿Puedes verlos salpicando a través de la blanca espuma del agua? Un caballo está girando la cabeza hacia el lado izquierdo. El otro caballo mira directo hacia adelante con los ojos muy abiertos. Parece que están nadando rápido a través de un mar tormentoso. ¿Puedes encontrar a los hombres que los acompañan sosteniendo riendas largas? Estos ayudantes se llaman tritones y ayudan a conducir el carro. El agua sale brotando por debajo de los pesados cascos de los caballos. Cada músculo de sus cuerpos de piedra se ve fuerte y listo. Toca el muro de piedra fría con tu mano si estás cerca. Imagina que estas criaturas de piedra cobran vida para nadar."
      },
-     "image": "images/trevi/horses.jpg?v=af41d1194d",
+     "image": "images/trevi/horses.jpg?v=a1e04c5ab6",
      "audio": {
       "en": "audio/trevi/horses.en.mp3?v=d90f96c64f",
-      "es": "audio/trevi/horses.es.mp3?v=6d122403f8"
+      "es": "audio/trevi/horses.es.mp3?v=b9d09a6c84"
      }
     },
     {
@@ -160,10 +896,10 @@
       "en": "Look at the tall niches on the left and right sides. Can you see two stone ladies standing inside the high walls? Each lady is standing tall next to a column with a crown. The lady on the right is holding a cup for fresh water. She represents good health and the clean water of the spring. The lady on the left is holding a plate of rich fruits. She represents the crops that grow strong from the river water. Can you find the carved stone panels placed right above their heads? Those panels show stories from a long time ago in Rome. People carved every single flower and leaf on those stone walls. Look at the lovely details carved into their long flowing dresses. They have been standing there watching the fountain for hundreds of years. Can you count all the pillars standing around the two ladies now?",
       "es": "Mira los altos nichos en los lados izquierdo y derecho. ¿Puedes ver a dos señoras de piedra de pie dentro de los muros altos? Cada señora está de pie junto a una columna con una corona. La señora de la derecha sostiene una copa para agua fresca. Ella representa la buena salud y el agua limpia del manantial. La señora de la izquierda sostiene un plato lleno de frutas ricas. Ella representa las cosechas que crecen fuertes con el agua del río. ¿Puedes encontrar los paneles de piedra tallada colocados justo arriba de sus cabezas? Esos paneles muestran historias de hace mucho tiempo en Roma. La gente talló cada flor y cada hoja en esos muros de piedra. Mira los detalles bonitos tallados en sus vestidos largos y sueltos. Han estado allí de pie cuidando la fuente durante cientos de años. ¿Puedes contar todas las columnas que rodean a las dos señoras ahora?"
      },
-     "image": "images/trevi/statues.jpg?v=fb0805b9b8",
+     "image": "images/trevi/statues.jpg?v=dbcfe82571",
      "audio": {
       "en": "audio/trevi/statues.en.mp3?v=a8e0410fe9",
-      "es": "audio/trevi/statues.es.mp3?v=fe88bd637e"
+      "es": "audio/trevi/statues.es.mp3?v=2523a925a3"
      }
     }
    ],
@@ -171,9 +907,557 @@
     "https://en.wikipedia.org/wiki/Trevi_Fountain",
     "https://www.turismoroma.it/en/places/trevi-fountain"
    ]
+  },
+  {
+   "id": "largo-argentina",
+   "name": {
+    "en": "Largo di Torre Argentina",
+    "es": "Largo di Torre Argentina"
+   },
+   "image": "images/largo-argentina/hole.jpg?v=0fb2520c4f",
+   "sections": [
+    {
+     "id": "hole",
+     "title": {
+      "en": "The Square Below the Street",
+      "es": "La plaza bajo la calle"
+     },
+     "text": {
+      "en": "Stop and look down. There is an old world below the busy street! This is Largo di Torre Argentina. Down there are the remains of four temples. A temple is a house built to honour a god. They are more than two thousand years old. For a long time, buildings covered them. Workers found them about a hundred years ago. Today there is even a walkway where visitors can go down. Cars and buses rush past up here. Down there it is calm. How many columns can you see standing up?",
+      "es": "Párate y mira hacia abajo. ¡Hay un mundo antiguo debajo de la calle llena de coches! Esto es el Largo di Torre Argentina. Allí abajo quedan restos de cuatro templos. Un templo es una casa para honrar a un dios. Tienen más de dos mil años. Durante mucho tiempo hubo edificios encima de ellos. Unos obreros los encontraron hace unos cien años. Hoy incluso hay una pasarela para bajar a visitarlos. Aquí arriba pasan coches y autobuses con prisa. Abajo hay calma. ¿Cuántas columnas ves en pie?"
+     },
+     "image": "images/largo-argentina/hole.jpg?v=0fb2520c4f",
+     "audio": {
+      "en": "audio/largo-argentina/hole.en.mp3?v=78186523c0",
+      "es": "audio/largo-argentina/hole.es.mp3?v=e947f970fe"
+     }
+    },
+    {
+     "id": "round",
+     "title": {
+      "en": "The Round Temple",
+      "es": "El templo redondo"
+     },
+     "text": {
+      "en": "Can you find the temple that is shaped like a circle? Most of the others had straight sides. This round one still has some of its columns. Once, they went all around like a ring. It once had a huge statue of a goddess of good luck. Pieces of that statue were found, including a giant head. The head was taller than a small child! Draw a circle in the air following the round base. If you could ask a goddess of luck for something, what would you ask?",
+      "es": "¿Puedes encontrar el templo que tiene forma de círculo? Casi todos los demás tenían lados rectos. Este redondo todavía conserva algunas columnas. Antes lo rodeaban todo como un anillo. Tuvo una enorme estatua de una diosa de la buena suerte. Se encontraron trozos de ella, incluida una cabeza gigante. ¡La cabeza era más alta que un niño pequeño! Dibuja un círculo en el aire siguiendo la base redonda. Si pudieras pedirle algo a una diosa de la suerte, ¿qué le pedirías?"
+     },
+     "image": "images/largo-argentina/round.jpg?v=a24874364a",
+     "audio": {
+      "en": "audio/largo-argentina/round.en.mp3?v=0a00be47ad",
+      "es": "audio/largo-argentina/round.es.mp3?v=b3543eb346"
+     }
+    },
+    {
+     "id": "cats",
+     "title": {
+      "en": "The Cats of the Temples",
+      "es": "Los gatos de los templos"
+     },
+     "text": {
+      "en": "Look very carefully among the old stones. Is something moving? Cats live here! Some people had left them without a home. Now volunteers look after them. A volunteer is someone who helps without being paid. They bring food and take the cats to the animal doctor. The cats nap on warm stones, as if the temples were theirs. Some cats find new families. How many cats can you spot? Look in shady corners and on top of broken columns. Whisper a name for your favourite one.",
+      "es": "Mira con mucha atención entre las piedras viejas. ¿Se mueve algo? ¡Aquí viven gatos! A algunos los dejaron sin hogar. Ahora los cuidan unos voluntarios. Un voluntario es alguien que ayuda sin cobrar. Les traen comida y los llevan al veterinario. Los gatos duermen sobre las piedras calientes, como si los templos fueran suyos. Algunos encuentran una nueva familia. ¿Cuántos gatos ves? Busca en los rincones con sombra y encima de las columnas rotas. Ponle un nombre bajito a tu favorito."
+     },
+     "image": "images/largo-argentina/cats.jpg?v=db02b07922",
+     "audio": {
+      "en": "audio/largo-argentina/cats.en.mp3?v=a82d6132ff",
+      "es": "audio/largo-argentina/cats.es.mp3?v=6034d4bcf1"
+     }
+    },
+    {
+     "id": "caesar",
+     "title": {
+      "en": "Where Julius Caesar Was Stopped",
+      "es": "Donde detuvieron a Julio César"
+     },
+     "text": {
+      "en": "Have you heard of Julius Caesar? He was a very famous Roman leader. He led armies and had very big plans. Some people thought he had too much power. At one edge of this place stood a meeting hall. Important men met there to make decisions. One day in March, Caesar walked into that hall. A group of those men attacked him, and he never came out. That was more than two thousand years ago. Do you know anything named after him? Hint: look at a calendar and find July.",
+      "es": "¿Has oído hablar de Julio César? Fue un jefe romano muy famoso. Mandaba ejércitos y tenía planes enormes. Algunas personas pensaban que tenía demasiado poder. En un borde de este lugar había una sala de reuniones. Allí se juntaban hombres importantes para tomar decisiones. Un día de marzo, César entró en esa sala. Un grupo de esos hombres lo atacó, y ya no salió. Fue hace más de dos mil años. ¿Conoces algo que lleve su nombre? Pista: busca el mes de julio en un calendario."
+     },
+     "image": "images/largo-argentina/caesar.jpg?v=3a5ee6f4e0",
+     "audio": {
+      "en": "audio/largo-argentina/caesar.en.mp3?v=5f07edbfcd",
+      "es": "audio/largo-argentina/caesar.es.mp3?v=d5dfaff961"
+     }
+    },
+    {
+     "id": "tower",
+     "title": {
+      "en": "The Tower With a Tricky Name",
+      "es": "La torre del nombre engañoso"
+     },
+     "text": {
+      "en": "Now a riddle about the name. Argentina is a country far away in South America. So is this square named after it? No! Look for the old tower at one side. It gave the square its name. The man who owned it came from the city of Strasbourg. In the old Roman language, Latin, that city had another name. It sounded like Argentoratum, and it is linked with silver. So the name means something like the tower from the silver city. Can you spot the tower? How many windows does it have?",
+      "es": "Ahora, un acertijo sobre el nombre. Argentina es un país lejano de América del Sur. Entonces, ¿la plaza se llama así por ese país? ¡No! Busca la vieja torre a un lado. Ella dio nombre a la plaza. Su dueño venía de la ciudad de Estrasburgo. En latín, la antigua lengua de los romanos, esa ciudad tenía otro nombre. Sonaba como Argentoratum y se relaciona con la plata. Así que viene a significar la torre de la ciudad de la plata. ¿Ves la torre? ¿Cuántas ventanas tiene?"
+     },
+     "image": "images/largo-argentina/tower.jpg?v=6efb55980c",
+     "audio": {
+      "en": "audio/largo-argentina/tower.en.mp3?v=aa99dcc792",
+      "es": "audio/largo-argentina/tower.es.mp3?v=6283492a26"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.turismoroma.it/en/places/sacred-area-largo-di-torre-argentina",
+    "https://www.italia.it/en/lazio/rome/largo-di-torre-argentina"
+   ]
+  },
+  {
+   "id": "piazza-navona",
+   "name": {
+    "en": "Piazza Navona",
+    "es": "La Piazza Navona"
+   },
+   "image": "images/piazza-navona/shape.jpg?v=1226e79220",
+   "sections": [
+    {
+     "id": "shape",
+     "title": {
+      "en": "The Running Track",
+      "es": "La pista de carreras"
+     },
+     "text": {
+      "en": "Look at the shape of this square. It is long, with one rounded end. Can you guess why? Almost two thousand years ago, there was a stadium here. Romans watched runners and other athletes compete in it. Later, people built houses right on top of the old seats. So the square kept the shape of the stadium. You are standing where the runners ran! Ask your grown-up if you may run a few steps. Ready, steady, go! Can you see where the square curves? Point to it.",
+      "es": "Fíjate en la forma de esta plaza. Es alargada y redondeada por un extremo. ¿Adivinas por qué? Hace casi dos mil años, aquí había un estadio. Los romanos veían competir a corredores y otros atletas. Más tarde se construyeron casas encima de las antiguas gradas. Así la plaza conservó la forma del estadio. ¡Estás donde corrían los atletas! Pregunta a la persona mayor si puedes correr unos pasos. Preparados, listos, ¡ya! ¿Ves dónde se curva la plaza? Señálalo."
+     },
+     "image": "images/piazza-navona/shape.jpg?v=1226e79220",
+     "audio": {
+      "en": "audio/piazza-navona/shape.en.mp3?v=843f88fb81",
+      "es": "audio/piazza-navona/shape.es.mp3?v=e472118d7e"
+     }
+    },
+    {
+     "id": "rivers",
+     "title": {
+      "en": "Four Giants, Four Rivers",
+      "es": "Cuatro gigantes, cuatro ríos"
+     },
+     "text": {
+      "en": "In the middle, four stone giants sit around a tall obelisk. Each giant stands for a great river. They are the Nile, the Ganges, the Danube and the River Plate. Bernini designed this fountain. One giant hides his head under a cloth. That is the Nile. Back then, nobody in Europe knew where that river began. Now start an animal hunt. There is a horse, a lion and a snake. There are some very odd creatures too. How many animals can you find? Which one looks strangest to you?",
+      "es": "En el centro, cuatro gigantes de piedra rodean un alto obelisco. Cada gigante representa un gran río. Son el Nilo, el Ganges, el Danubio y el Río de la Plata. Bernini diseñó esta fuente. Un gigante esconde la cabeza bajo una tela. Es el Nilo. Entonces, en Europa nadie sabía dónde nacía ese río. Ahora, a cazar animales. Hay un caballo, un león y una serpiente. También hay criaturas muy raras. ¿Cuántos animales encuentras? ¿Cuál te parece el más extraño?"
+     },
+     "image": "images/piazza-navona/rivers.jpg?v=7b8a07244d",
+     "audio": {
+      "en": "audio/piazza-navona/rivers.en.mp3?v=4d4c08ec90",
+      "es": "audio/piazza-navona/rivers.es.mp3?v=e84b7ceb45"
+     }
+    },
+    {
+     "id": "church",
+     "title": {
+      "en": "The Story That Cannot Be True",
+      "es": "La historia que no puede ser"
+     },
+     "text": {
+      "en": "Look at the church facing the big fountain. It has a dome and two towers. It is called Sant'Agnese. A man called Borromini worked on it. People say he and Bernini were rivals. So Romans tell a joke. One river giant raises his hand, they say, in case the church falls down. It is a funny story, but it cannot be true. The fountain was finished before Borromini started on the church. Find the giant with the raised hand. What else could he be doing? Make up your own story.",
+      "es": "Mira la iglesia que está frente a la fuente grande. Tiene una cúpula y dos torres. Se llama Sant'Agnese. En ella trabajó un hombre llamado Borromini. Dicen que él y Bernini eran rivales. Por eso los romanos cuentan un chiste. Un gigante levanta la mano, dicen, por si se cae la iglesia. Es una historia divertida, pero no puede ser verdad. La fuente se terminó antes de que Borromini empezara la iglesia. Busca al gigante de la mano levantada. ¿Qué otra cosa podría estar haciendo? Inventa tu propia historia."
+     },
+     "image": "images/piazza-navona/church.jpg?v=19287916b2",
+     "audio": {
+      "en": "audio/piazza-navona/church.en.mp3?v=79bf07b4e7",
+      "es": "audio/piazza-navona/church.es.mp3?v=b4dce69c72"
+     }
+    },
+    {
+     "id": "moor",
+     "title": {
+      "en": "The Man and the Dolphin",
+      "es": "El hombre y el delfín"
+     },
+     "text": {
+      "en": "Walk to the fountain at one end, called the Fountain of the Moor. A strong man stands on a big shell. He is holding a dolphin by the tail. The dolphin squirms and spouts water. Around the edge, sea creatures with puffy cheeks blow into shells. Walk all the way round. The man looks different from each side. Can you stand twisted just like him? Count the places where water comes out. Where is the dolphin's face? Show how you would hold such a slippery friend.",
+      "es": "Camina hasta la fuente de un extremo, llamada Fuente del Moro. Un hombre fuerte está de pie sobre una gran concha. Sujeta un delfín por la cola. El delfín se retuerce y echa agua. En el borde, unos seres marinos con los carrillos inflados soplan caracolas. Da toda la vuelta. El hombre se ve distinto desde cada lado. ¿Puedes girar el cuerpo igual que él? Cuenta los sitios por donde sale agua. ¿Dónde está la cara del delfín? Enseña cómo sujetarías a un amigo tan resbaladizo."
+     },
+     "image": "images/piazza-navona/moor.jpg?v=4f98003074",
+     "audio": {
+      "en": "audio/piazza-navona/moor.en.mp3?v=6daecd29b8",
+      "es": "audio/piazza-navona/moor.es.mp3?v=3356b977ce"
+     }
+    },
+    {
+     "id": "neptune",
+     "title": {
+      "en": "Neptune and the Octopus",
+      "es": "Neptuno y el pulpo"
+     },
+     "text": {
+      "en": "At the other end, find Neptune, the Roman god of the sea. He is fighting a giant octopus. Its arms wrap around him, and he holds a pointed spear. Around them are sea horses and water maidens. For a long time, this fountain had no statues at all. They were added about one hundred and fifty years ago. Count the octopus arms you can see. An octopus has eight. How many are showing? Wiggle your own arms like an octopus. Who do you think will win?",
+      "es": "En el otro extremo, busca a Neptuno, el dios romano del mar. Está luchando contra un pulpo gigante. Los brazos del pulpo lo rodean y él sostiene una lanza puntiaguda. A su alrededor hay caballos de mar y ninfas del agua. Durante mucho tiempo, esta fuente no tuvo ninguna estatua. Se añadieron hace unos ciento cincuenta años. Cuenta los brazos del pulpo que se ven. Un pulpo tiene ocho. ¿Cuántos asoman? Mueve tus brazos como un pulpo. ¿Quién crees que ganará?"
+     },
+     "image": "images/piazza-navona/neptune.jpg?v=2818872186",
+     "audio": {
+      "en": "audio/piazza-navona/neptune.en.mp3?v=fc33947ee7",
+      "es": "audio/piazza-navona/neptune.es.mp3?v=5db77cd122"
+     }
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Piazza_Navona",
+    "https://vive.cultura.gov.it/en/history-and-iconography-fountain-four-rivers"
+   ]
+  },
+  {
+   "id": "spanish-steps",
+   "name": {
+    "en": "The Spanish Steps",
+    "es": "La Escalinata de la Plaza de España"
+   },
+   "image": "images/spanish-steps/stairs.jpg?v=711912f43a",
+   "sections": [
+    {
+     "id": "stairs",
+     "title": {
+      "en": "The Giant Staircase",
+      "es": "La escalera gigante"
+     },
+     "text": {
+      "en": "Look up at this enormous staircase. These are the Spanish Steps. It is not a staircase to a bedroom. It joins a square down here with a church up there. The steps split apart, curve around, and meet again. Why are they called Spanish, if we are in Rome? Because Spain's ambassador to the Pope had a house in the square. An ambassador is someone who speaks for their country. Climb slowly and count as you go. Most people count about one hundred and thirty-five. What number do you get? Hold your grown-up's hand on the way.",
+      "es": "Mira esta escalera enorme. Es la escalinata de la Plaza de España. No es una escalera para subir a un dormitorio. Une la plaza de abajo con una iglesia de arriba. Los escalones se separan, hacen curvas y vuelven a juntarse. ¿Por qué se llama de España, si estamos en Roma? Porque el embajador de España ante el Papa tenía casa en la plaza. Un embajador es alguien que habla en nombre de su país. Sube despacio y cuenta mientras subes. La mayoría cuenta unos ciento treinta y cinco. ¿Qué número te sale a ti? Dale la mano a la persona mayor al subir."
+     },
+     "image": "images/spanish-steps/stairs.jpg?v=711912f43a",
+     "audio": {
+      "en": "audio/spanish-steps/stairs.en.mp3?v=cb9b1fea9b",
+      "es": "audio/spanish-steps/stairs.es.mp3?v=484ef6d182"
+     }
+    },
+    {
+     "id": "boat",
+     "title": {
+      "en": "The Sinking Boat",
+      "es": "La barca que se hunde"
+     },
+     "text": {
+      "en": "At the bottom there is a very funny fountain. It looks like a boat that is sinking! Water spills over its sides. It is called the Barcaccia, which means something like clumsy old boat. An artist called Bernini made it, with help from his family. There is a story about it. Once the river flooded the city, and a boat was left stranded right here. Nobody is sure it really happened. But it is a good story. Can you find where the water comes out? Which end do you think is the front of the boat?",
+      "es": "Abajo hay una fuente muy graciosa. ¡Parece una barca que se está hundiendo! El agua se desborda por los lados. Se llama Barcaccia, que significa algo así como barca vieja y torpe. La hizo un artista llamado Bernini, con ayuda de su familia. Hay una historia sobre ella. Una vez el río inundó la ciudad y una barca quedó varada justo aquí. Nadie sabe si pasó de verdad. Pero es una buena historia. ¿Puedes encontrar por dónde sale el agua? ¿Cuál crees que es la parte delantera de la barca?"
+     },
+     "image": "images/spanish-steps/boat.jpg?v=70e855ed5d",
+     "audio": {
+      "en": "audio/spanish-steps/boat.en.mp3?v=840245e0e6",
+      "es": "audio/spanish-steps/boat.es.mp3?v=848777ace9"
+     }
+    },
+    {
+     "id": "top",
+     "title": {
+      "en": "The Church at the Top",
+      "es": "La iglesia de arriba"
+     },
+     "text": {
+      "en": "Have you reached the top? Well done, climber! Here stands a church with two towers that look like twins. Its name is Trinità dei Monti. That means the Trinity of the Hills. In front of it there is a tall, thin, pointy stone. It is called an obelisk. People in Egypt first invented that shape, and Romans liked it very much. This one has little pictures and signs carved on it. Can you find a bird or another shape? Now turn around. Look how far you have climbed. Can you spot the boat fountain down below?",
+      "es": "¿Has llegado arriba? ¡Muy bien, escalador! Aquí hay una iglesia con dos torres que parecen gemelas. Se llama Trinità dei Monti. Significa la Trinidad de los Montes. Delante hay una piedra alta, fina y puntiaguda. Se llama obelisco. Esa forma la inventaron en Egipto, y a los romanos les gustaba mucho. Este tiene pequeños dibujos y signos tallados. ¿Puedes encontrar un pájaro o alguna otra figura? Ahora date la vuelta. Mira cuánto has subido. ¿Ves la fuente de la barca allá abajo?"
+     },
+     "image": "images/spanish-steps/top.jpg?v=5b722625ec",
+     "audio": {
+      "en": "audio/spanish-steps/top.en.mp3?v=f35e0f778e",
+      "es": "audio/spanish-steps/top.es.mp3?v=87dee59e1b"
+     }
+    },
+    {
+     "id": "rules",
+     "title": {
+      "en": "Flowers and Rules",
+      "es": "Flores y normas"
+     },
+     "text": {
+      "en": "These steps have a special rule. You may walk on them, but you may not sit down. Eating on them is not allowed either. Why do you think that is? The stone is old, and thousands of feet cross it. Crumbs, drinks and heavy bags can stain it or chip it. So guards sometimes blow a whistle to remind people. In spring, something lovely happens here. Pots full of pink flowers, called azaleas, are placed on the steps. Is there any pink today? What other colours can you find around you? Remember, rest your legs somewhere else!",
+      "es": "Esta escalera tiene una norma especial. Puedes caminar por ella, pero no puedes sentarte. Tampoco se puede comer en los escalones. ¿Por qué crees que es así? La piedra es antigua y la pisan miles de pies. Las migas, las bebidas y las mochilas pueden mancharla o romperla. Por eso a veces los guardias tocan un silbato para recordarlo. En primavera pasa algo precioso. Ponen en los escalones macetas llenas de flores rosas llamadas azaleas. ¿Ves algo rosa hoy? ¿Qué otros colores encuentras a tu alrededor? Recuerda: ¡las piernas se descansan en otro sitio!"
+     },
+     "image": "images/spanish-steps/rules.jpg?v=57dce94985",
+     "audio": {
+      "en": "audio/spanish-steps/rules.en.mp3?v=86d2dfd792",
+      "es": "audio/spanish-steps/rules.es.mp3?v=6b3093e0d6"
+     }
+    },
+    {
+     "id": "poet",
+     "title": {
+      "en": "The Poet's Window",
+      "es": "La ventana del poeta"
+     },
+     "text": {
+      "en": "Look at the tall house right beside the bottom of the steps. A young poet from England once lived there. His name was John Keats. A poet plays with words, to make them sound like music. He came to Rome because he was ill, hoping the warm air would help. From his room he could hear the water of the boat fountain. Today the house is a small museum about him and other poets. Can you find which window might be his? Now close your eyes. What can you hear? Make up two words that rhyme about it.",
+      "es": "Mira la casa alta que está justo al lado del pie de la escalera. Allí vivió un joven poeta de Inglaterra. Se llamaba John Keats. Un poeta juega con las palabras para que suenen como música. Vino a Roma porque estaba enfermo, esperando que el aire suave le ayudara. Desde su habitación podía oír el agua de la fuente de la barca. Hoy la casa es un pequeño museo sobre él y otros poetas. ¿Qué ventana crees que era la suya? Ahora cierra los ojos. ¿Qué oyes? Inventa dos palabras que rimen sobre eso."
+     },
+     "image": "images/spanish-steps/poet.jpg?v=dca6cb4e57",
+     "audio": {
+      "en": "audio/spanish-steps/poet.en.mp3?v=ac9326b1a2",
+      "es": "audio/spanish-steps/poet.es.mp3?v=6adb5b2f34"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.britannica.com/place/Spanish-Steps",
+    "https://romewise.com/spanish-steps/what-are-the-spanish-steps-and-their-interesting-history/"
+   ]
+  },
+  {
+   "id": "piazza-del-popolo",
+   "name": {
+    "en": "Piazza del Popolo",
+    "es": "La Piazza del Popolo"
+   },
+   "image": "images/piazza-del-popolo/obelisk.jpg?v=2383cfbeec",
+   "sections": [
+    {
+     "id": "obelisk",
+     "title": {
+      "en": "The Very Old Needle",
+      "es": "La aguja viejísima"
+     },
+     "text": {
+      "en": "In the middle of this huge square stands an obelisk. It is a tall pointed stone from Egypt. It is more than three thousand years old. It was already very old when Romans carried it here. Look at its sides. They are covered with little carved pictures. That was Egyptian writing, called hieroglyphs. Birds, eyes and other shapes stood for sounds and words. Can you find a bird? Choose three pictures you can see. Then invent what secret message they might tell.",
+      "es": "En medio de esta plaza enorme hay un obelisco. Es una piedra alta y puntiaguda venida de Egipto. Tiene más de tres mil años. Ya era muy viejo cuando los romanos lo trajeron. Mira sus lados. Están cubiertos de pequeños dibujos tallados. Era la escritura egipcia, llamada jeroglíficos. Pájaros, ojos y otras figuras representaban sonidos y palabras. ¿Puedes encontrar un pájaro? Elige tres dibujos que veas. Luego inventa qué mensaje secreto podrían contar."
+     },
+     "image": "images/piazza-del-popolo/obelisk.jpg?v=2383cfbeec",
+     "audio": {
+      "en": "audio/piazza-del-popolo/obelisk.en.mp3?v=558df61e83",
+      "es": "audio/piazza-del-popolo/obelisk.es.mp3?v=f63f7dba6e"
+     }
+    },
+    {
+     "id": "lions",
+     "title": {
+      "en": "Four Water Lions",
+      "es": "Cuatro leones de agua"
+     },
+     "text": {
+      "en": "Around the obelisk, four lions are lying down. Each one sits on its own set of steps. They look calm, like cats resting after lunch. But look at their mouths. Water comes out in a wide, flat spray, like a fan. These lions look Egyptian, to match the old stone in the middle. They were put here about two hundred years ago. Walk round and find all four. Are they exactly the same? Lie your hands flat like paws. Then give your quietest lion roar.",
+      "es": "Alrededor del obelisco hay cuatro leones tumbados. Cada uno descansa sobre sus propios escalones. Parecen tranquilos, como gatos después de comer. Pero mira sus bocas. El agua sale en un chorro ancho y plano, como un abanico. Estos leones parecen egipcios, a juego con la piedra del centro. Los pusieron aquí hace unos doscientos años. Rodea el monumento y encuentra los cuatro. ¿Son exactamente iguales? Pon las manos planas como patas. Luego suelta tu rugido más bajito."
+     },
+     "image": "images/piazza-del-popolo/lions.jpg?v=1a5f1f6072",
+     "audio": {
+      "en": "audio/piazza-del-popolo/lions.en.mp3?v=051142a519",
+      "es": "audio/piazza-del-popolo/lions.es.mp3?v=09a3d20ffd"
+     }
+    },
+    {
+     "id": "twins",
+     "title": {
+      "en": "Twins That Are Not Twins",
+      "es": "Gemelas que no lo son"
+     },
+     "text": {
+      "en": "Look for two churches standing side by side. At first they look like twins. But there is a trick! The space for one was narrower than for the other. So the builders gave them different domes. One dome is round. The other is stretched, a bit like an egg. That way, from the square, they seem to match. Can you play spot the difference? Look at the domes and count their sides. Look at the little windows too. How many differences can you find before your grown-up does?",
+      "es": "Busca dos iglesias una al lado de la otra. Al principio parecen gemelas. ¡Pero hay truco! El hueco para una era más estrecho que para la otra. Por eso los constructores les pusieron cúpulas distintas. Una cúpula es redonda. La otra está estirada, un poco como un huevo. Así, desde la plaza, parecen iguales. ¿Juegas a buscar las diferencias? Mira las cúpulas y cuenta sus lados. Fíjate también en las ventanitas. ¿Cuántas diferencias encuentras antes que la persona mayor?"
+     },
+     "image": "images/piazza-del-popolo/twins.jpg?v=12e48d6d60",
+     "audio": {
+      "en": "audio/piazza-del-popolo/twins.en.mp3?v=58a619c9d3",
+      "es": "audio/piazza-del-popolo/twins.es.mp3?v=007aa3adff"
+     }
+    },
+    {
+     "id": "gate",
+     "title": {
+      "en": "The Door to the City",
+      "es": "La puerta de la ciudad"
+     },
+     "text": {
+      "en": "Find the great gate with arches on one side of the square. It is called Porta del Popolo. Long ago, Rome had a wall all around it. To get in, you needed to pass through a gate. Many travellers from the north saw Rome first from here. Once, a queen from Sweden arrived. The gate was decorated specially to welcome Queen Christina. Walk through one of the arches like an important visitor. How would a queen walk? How would you like to be welcomed to a new city?",
+      "es": "Busca la gran puerta con arcos en un lado de la plaza. Se llama Porta del Popolo. Hace mucho, Roma tenía una muralla que la rodeaba. Para entrar había que pasar por una puerta. Muchos viajeros del norte veían Roma por primera vez desde aquí. Una vez llegó una reina de Suecia. Adornaron la puerta especialmente para recibir a la reina Cristina. Cruza uno de los arcos como un visitante importante. ¿Cómo caminaría una reina? ¿Cómo te gustaría que te recibieran en una ciudad nueva?"
+     },
+     "image": "images/piazza-del-popolo/gate.jpg?v=7e53567782",
+     "audio": {
+      "en": "audio/piazza-del-popolo/gate.en.mp3?v=d684bf0bf7",
+      "es": "audio/piazza-del-popolo/gate.es.mp3?v=397eeee070"
+     }
+    },
+    {
+     "id": "terrace",
+     "title": {
+      "en": "The Hill With a View",
+      "es": "La colina mirador"
+     },
+     "text": {
+      "en": "Look up at the green hill beside the square. That is the Pincio. You can climb up by steps and paths to a terrace. A terrace is a flat place where you can look out. On the way, find the fountains on both sides of the square. One has Neptune, god of the sea, holding a fork with three points. Opposite is a figure who stands for Rome itself. From the top, the people below look tiny. Can you find the obelisk and the four lions? What else can you see?",
+      "es": "Mira la colina verde que hay junto a la plaza. Es el Pincio. Por escaleras y caminos se sube hasta un mirador. Un mirador es un sitio desde donde contemplar el paisaje. Antes, busca las fuentes de los dos lados de la plaza. Una tiene a Neptuno, dios del mar, con un tenedor de tres puntas. Enfrente hay una figura que representa a la propia Roma. Desde arriba, la gente de abajo se ve diminuta. ¿Puedes encontrar el obelisco y los cuatro leones? ¿Qué más ves?"
+     },
+     "image": "images/piazza-del-popolo/terrace.jpg?v=573895d1fc",
+     "audio": {
+      "en": "audio/piazza-del-popolo/terrace.en.mp3?v=b308ccc172",
+      "es": "audio/piazza-del-popolo/terrace.es.mp3?v=265bd2c549"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.turismoroma.it/en/places/piazza-del-popolo",
+    "https://en.wikipedia.org/wiki/Piazza_del_Popolo"
+   ]
+  },
+  {
+   "id": "villa-borghese",
+   "name": {
+    "en": "The Villa Borghese Gardens",
+    "es": "Los Jardines de Villa Borghese"
+   },
+   "image": "images/villa-borghese/park.jpg?v=4ca8e94605",
+   "sections": [
+    {
+     "id": "park",
+     "title": {
+      "en": "A Family's Giant Garden",
+      "es": "El jardín gigante de una familia"
+     },
+     "text": {
+      "en": "Imagine having a garden so big you could get lost in it. The Borghese family made this one about four hundred years ago. Back then, it was their private place. Today, everyone can come in. Look at the trees with tall bare trunks and flat green tops. They are called umbrella pines. Can you see why? There are paths for walking, bikes and little pedal cars. Take a deep breath. What can you smell? Make yourself into an umbrella pine, with your arms as the branches.",
+      "es": "Imagina tener un jardín tan grande que puedas perderte en él. La familia Borghese creó este hace unos cuatrocientos años. Entonces era un lugar privado para ellos. Hoy puede entrar todo el mundo. Mira esos árboles de tronco alto y copa verde y plana. Se llaman pinos piñoneros, o pinos paraguas. ¿Entiendes por qué? Hay caminos para pasear, ir en bici o en cochecitos de pedales. Respira hondo. ¿A qué huele? Conviértete en un pino paraguas, usando tus brazos como ramas."
+     },
+     "image": "images/villa-borghese/park.jpg?v=4ca8e94605",
+     "audio": {
+      "en": "audio/villa-borghese/park.en.mp3?v=8810382ef9",
+      "es": "audio/villa-borghese/park.es.mp3?v=a46e5ccdce"
+     }
+    },
+    {
+     "id": "lake",
+     "title": {
+      "en": "The Temple on the Water",
+      "es": "El templo sobre el agua"
+     },
+     "text": {
+      "en": "Find the little lake in the park. On it stands a small temple with columns. It seems to float on the water. It honours Aesculapius, the old god of healing. He was said to help sick people get better. His sign is a stick with a snake around it. You can rent a rowing boat and glide past. Look for ducks and turtles near the edge. How many can you count? Can you see your reflection, or the temple's, in the water? Which one wobbles more?",
+      "es": "Busca el pequeño lago del parque. En él hay un templito con columnas. Parece que flota sobre el agua. Está dedicado a Esculapio, el antiguo dios de la medicina. Decían que ayudaba a los enfermos a curarse. Su símbolo es un bastón con una serpiente enroscada. Se puede alquilar una barca de remos y pasar por delante. Busca patos y tortugas cerca de la orilla. ¿Cuántos cuentas? ¿Ves en el agua tu reflejo o el del templo? ¿Cuál tiembla más?"
+     },
+     "image": "images/villa-borghese/lake.jpg?v=0ed7e51e1c",
+     "audio": {
+      "en": "audio/villa-borghese/lake.en.mp3?v=6e904c590b",
+      "es": "audio/villa-borghese/lake.es.mp3?v=cbab3bed70"
+     }
+    },
+    {
+     "id": "water-clock",
+     "title": {
+      "en": "The Clock That Drinks Water",
+      "es": "El reloj que funciona con agua"
+     },
+     "text": {
+      "en": "On the Pincio side of the park there is a very odd clock. It looks as if it grew out of a tree. It stands in a little pool. Water pushes it along, so it does not need batteries. A priest who liked inventing things designed it. It has been here for about one hundred and fifty years. Listen for the splashing. The clock has faces looking different ways. Can you find one? What time does it show? Check with your grown-up's phone to see if it agrees.",
+      "es": "En la zona del Pincio hay un reloj muy raro. Parece que ha brotado de un árbol. Está en medio de un pequeño estanque. Lo mueve el agua, así que no necesita pilas. Lo diseñó un sacerdote al que le gustaba inventar cosas. Lleva aquí unos ciento cincuenta años. Escucha cómo salpica el agua. El reloj tiene esferas que miran a distintos lados. ¿Puedes encontrar una? ¿Qué hora marca? Compárala con la del teléfono de la persona mayor para ver si coinciden."
+     },
+     "image": "images/villa-borghese/water-clock.jpg?v=6e2f8b184b",
+     "audio": {
+      "en": "audio/villa-borghese/water-clock.en.mp3?v=4e2b459c77",
+      "es": "audio/villa-borghese/water-clock.es.mp3?v=fc732a59df"
+     }
+    },
+    {
+     "id": "gallery",
+     "title": {
+      "en": "The House Full of Statues",
+      "es": "La casa llena de estatuas"
+     },
+     "text": {
+      "en": "This white house in the park is the Borghese Gallery. It is full of paintings and statues. You need a ticket booked ahead to go in. One famous statue shows a girl called Daphne running from a god. In the old story, she asks for help and turns into a tree. Bernini carved the very moment she changes. Her fingers are becoming leaves! If you go inside, look for them. If you stay outside, act it out. Stretch your fingers slowly into leaves. Which tree would you become?",
+      "es": "Esta casa blanca del parque es la Galería Borghese. Está llena de cuadros y estatuas. Para entrar hay que reservar la entrada antes. Una estatua famosa muestra a una chica, Dafne, huyendo de un dios. En el viejo cuento, ella pide ayuda y se convierte en árbol. Bernini talló el instante justo en que cambia. ¡Sus dedos se están volviendo hojas! Si entras, búscalos. Si te quedas fuera, represéntalo. Estira los dedos despacio hasta que sean hojas. ¿En qué árbol te convertirías?"
+     },
+     "image": "images/villa-borghese/gallery.jpg?v=d3779e482e",
+     "audio": {
+      "en": "audio/villa-borghese/gallery.en.mp3?v=0d3603cbdd",
+      "es": "audio/villa-borghese/gallery.es.mp3?v=a56624ee53"
+     }
+    },
+    {
+     "id": "view",
+     "title": {
+      "en": "The Path of Stone Heads",
+      "es": "El paseo de las cabezas de piedra"
+     },
+     "text": {
+      "en": "Walk along the paths of the Pincio. Do you notice something funny? There are rows of heads on stone stands! These are called busts. A bust shows only a person's head and shoulders. There are more than two hundred of them. They show people from Italy who did important things. Some wrote, some painted and some studied the stars. Find the one with the biggest beard. Then find the one who looks most serious. Which one looks like someone you know? Copy that face.",
+      "es": "Camina por los paseos del Pincio. ¿Notas algo curioso? ¡Hay filas de cabezas sobre pedestales de piedra! Se llaman bustos. Un busto muestra solo la cabeza y los hombros de una persona. Hay más de doscientos. Representan a personas de Italia que hicieron cosas importantes. Unos escribían, otros pintaban y otros estudiaban las estrellas. Encuentra al que tenga la barba más grande. Luego busca al más serio. ¿Cuál se parece a alguien que conoces? Imita esa cara."
+     },
+     "image": "images/villa-borghese/view.jpg?v=84aa96a9eb",
+     "audio": {
+      "en": "audio/villa-borghese/view.en.mp3?v=0608962505",
+      "es": "audio/villa-borghese/view.es.mp3?v=e8df2ae85b"
+     }
+    }
+   ],
+   "sources": [
+    "https://www.turismoroma.it/en/places/villa-borghese",
+    "https://www.througheternity.com/travel-guide/water-clock-villa-borghese-pincio"
+   ]
   }
  ],
  "credits": [
+  {
+   "file": "File:Photographs of the Mausoleum of Augustus 14 (cropped).jpg",
+   "author": "MumblerJamie",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Photographs_of_the_Mausoleum_of_Augustus_14_(cropped).jpg"
+  },
+  {
+   "file": "File:Rinascita del Mausoleo di Augusto Roma Capitale e Fondazione TIM 2 maggio 2017 (6) (33551005774).jpg",
+   "author": "TIMnewsroom",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rinascita_del_Mausoleo_di_Augusto_Roma_Capitale_e_Fondazione_TIM_2_maggio_2017_(6)_(33551005774).jpg"
+  },
+  {
+   "file": "File:Roma-mausoleo di augusto.jpg",
+   "author": "ryarwood",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Roma-mausoleo_di_augusto.jpg"
+  },
+  {
+   "file": "File:Photographs of the Mausoleum of Augustus 22.jpg",
+   "author": "MumblerJamie",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Photographs_of_the_Mausoleum_of_Augustus_22.jpg"
+  },
+  {
+   "file": "File:Bronze statue of Saint Michael at Castel Sant'Angelo (Rome).JPG",
+   "author": "Alf van Beem",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bronze_statue_of_Saint_Michael_at_Castel_Sant%27Angelo_(Rome).JPG"
+  },
+  {
+   "file": "File:0 Ange à la couronne de P. Naldini - Ponte Sant'Angelo - Rome.JPG",
+   "author": "Jean-Pol GRANDMONT",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:0_Ange_%C3%A0_la_couronne_de_P._Naldini_-_Ponte_Sant%27Angelo_-_Rome.JPG"
+  },
+  {
+   "file": "File:Passetto vaticano 04.JPG",
+   "author": "Sailko",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Passetto_vaticano_04.JPG"
+  },
+  {
+   "file": "File:Rome (IT), Engelsburg -- 2013 -- 4359.jpg",
+   "author": "Dietmar Rabich",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rome_(IT),_Engelsburg_--_2013_--_4359.jpg"
+  },
+  {
+   "file": "File:Vista di Roma dal Castel Sant'Angelo 155Mpx.jpg",
+   "author": "KOSTYÁL, Zsigmond HoremWeb Place of Auditions",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vista_di_Roma_dal_Castel_Sant%27Angelo_155Mpx.jpg"
+  },
+  {
+   "file": "File:Ancient Pyramid - in Rome (33593514408).jpg",
+   "author": "Mike McBey",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ancient_Pyramid_-_in_Rome_(33593514408).jpg"
+  },
+  {
+   "file": "File:East Face, Pyramid of Caius Cestius (Rome).jpg",
+   "author": "MumblerJamie",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:East_Face,_Pyramid_of_Caius_Cestius_(Rome).jpg"
+  },
+  {
+   "file": "File:Piazzale Ostiense Piramide porta san Paolo.jpg",
+   "author": "Blackcat",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Piazzale_Ostiense_Piramide_porta_san_Paolo.jpg"
+  },
+  {
+   "file": "File:Roma.Porta San Paolo incisione Falda.jpg",
+   "author": "Giovanni Battista Falda",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Roma.Porta_San_Paolo_incisione_Falda.jpg"
+  },
   {
    "file": "File:Rome Colosseum exterior 2.jpg",
    "author": "Nicholas Hartmann",
@@ -205,6 +1489,204 @@
    "page": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_panorama.jpg"
   },
   {
+   "file": "File:Roma - Il Tempio di Adriano (42794644431).jpg",
+   "author": "Fred Romero from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Roma_-_Il_Tempio_di_Adriano_(42794644431).jpg"
+  },
+  {
+   "file": "File:Roma - Il Tempio di Adriano (28921309488).jpg",
+   "author": "Fred Romero from Paris, France",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Roma_-_Il_Tempio_di_Adriano_(28921309488).jpg"
+  },
+  {
+   "file": "File:Rome Temple of Hadrian 1.jpg",
+   "author": "Nicholas Hartmann",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rome_Temple_of_Hadrian_1.jpg"
+  },
+  {
+   "file": "File:Tempio di Adriano esterno.jpg",
+   "author": "Hugo DK",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tempio_di_Adriano_esterno.jpg"
+  },
+  {
+   "file": "File:Curia of Pompey.jpg",
+   "author": "Sotamies",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Curia_of_Pompey.jpg"
+  },
+  {
+   "file": "File:Cat Sanctuary, Cats, Largo di Torre Argentina, Rome - 398 (19257774921).jpg",
+   "author": "Andy Rusch from Santa Barbara, USA",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cat_Sanctuary,_Cats,_Largo_di_Torre_Argentina,_Rome_-_398_(19257774921).jpg"
+  },
+  {
+   "file": "File:Largo di Torre Argentina, Roman Republican Ruins (48424786426).jpg",
+   "author": "Gary Todd from Xinzheng, China",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Largo_di_Torre_Argentina,_Roman_Republican_Ruins_(48424786426).jpg"
+  },
+  {
+   "file": "File:Largo argentina, tempio B 04.JPG",
+   "author": "sailko",
+   "license": "CC BY 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Largo_argentina,_tempio_B_04.JPG"
+  },
+  {
+   "file": "File:Torre del papito - argentina.JPG",
+   "author": "Lalupa",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Torre_del_papito_-_argentina.JPG"
+  },
+  {
+   "file": "File:Binnenplaats van Palazzo Borghese in Rome, RP-F-2001-7-633A-13.jpg",
+   "author": "Rijksmuseum",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Binnenplaats_van_Palazzo_Borghese_in_Rome,_RP-F-2001-7-633A-13.jpg"
+  },
+  {
+   "file": "File:GalleriaBorgheseStemmaSuPiedistallo.jpg",
+   "author": "MM",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:GalleriaBorgheseStemmaSuPiedistallo.jpg"
+  },
+  {
+   "file": "File:Campo Marzio - Palazzo Borghese verso Ripetta 1000167.JPG",
+   "author": "user:Lalupa",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Campo_Marzio_-_Palazzo_Borghese_verso_Ripetta_1000167.JPG"
+  },
+  {
+   "file": "File:Campo Marzio - Ripetta e cembalo Borghese 1180205-6.JPG",
+   "author": "Lalupa",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Campo_Marzio_-_Ripetta_e_cembalo_Borghese_1180205-6.JPG"
+  },
+  {
+   "file": "File:Pantheon (Rome) Dome interior.jpg",
+   "author": "Uhooep",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_Dome_interior.jpg"
+  },
+  {
+   "file": "File:Marble Floor, Pantheon, Rome. (6065456872).jpg",
+   "author": "Larry from Charlottetown, PEI, Canada",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Marble_Floor,_Pantheon,_Rome._(6065456872).jpg"
+  },
+  {
+   "file": "File:Oculus of the Pantheon, Rome.jpg",
+   "author": "Quentin Lowagie / Klow",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oculus_of_the_Pantheon,_Rome.jpg"
+  },
+  {
+   "file": "File:Pantheon-Exterior-Front-Rome.jpg",
+   "author": "Yair Haklai",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pantheon-Exterior-Front-Rome.jpg"
+  },
+  {
+   "file": "File:The tomb of Raphael in the Pantheon in Rome, Italy (Ank Kumar) 02.jpg",
+   "author": "Ank Kumar",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_tomb_of_Raphael_in_the_Pantheon_in_Rome,_Italy_(Ank_Kumar)_02.jpg"
+  },
+  {
+   "file": "File:0 Porta del Popolo (Rome).JPG",
+   "author": "Jean-Pol GRANDMONT",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:0_Porta_del_Popolo_(Rome).JPG"
+  },
+  {
+   "file": "File:Fontana dell' Obelisco 1 (15618018390).jpg",
+   "author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fontana_dell%27_Obelisco_1_(15618018390).jpg"
+  },
+  {
+   "file": "File:Obelisco Flaminio, Plaza del Pueblo, Roma, Italia, 2022-09-14, DD 04.jpg",
+   "author": "Diego Delso",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Obelisco_Flaminio,_Plaza_del_Pueblo,_Roma,_Italia,_2022-09-14,_DD_04.jpg"
+  },
+  {
+   "file": "File:Fontana della Dea di Roma (15804435382).jpg",
+   "author": "daryl_mitchell from Saskatoon, Saskatchewan, Canada",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fontana_della_Dea_di_Roma_(15804435382).jpg"
+  },
+  {
+   "file": "File:20140803 Santa Maria dei Miracoli and Santa Maria in Montesanto 0173.jpg",
+   "author": "Jakub Hałun",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20140803_Santa_Maria_dei_Miracoli_and_Santa_Maria_in_Montesanto_0173.jpg"
+  },
+  {
+   "file": "File:0 Sant'Agnese in Agone - Piazza Nanona - Rome 2.JPG",
+   "author": "Jean-Pol GRANDMONT",
+   "license": "CC BY 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:0_Sant%27Agnese_in_Agone_-_Piazza_Nanona_-_Rome_2.JPG"
+  },
+  {
+   "file": "File:Statue fountain piazza Navona, Rome, Italy.jpg",
+   "author": "Jebulon",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Statue_fountain_piazza_Navona,_Rome,_Italy.jpg"
+  },
+  {
+   "file": "File:Fountain of Neptune (Fontana del Nettuno) Piazza Navona Rome, Italy (Ank Kumar, Infosys Limited) 03.jpg",
+   "author": "Ank Kumar",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fountain_of_Neptune_(Fontana_del_Nettuno)_Piazza_Navona_Rome,_Italy_(Ank_Kumar,_Infosys_Limited)_03.jpg"
+  },
+  {
+   "file": "File:Piazza Navona Gange fontana dei Fiumi Roma.jpg",
+   "author": "This Photo was taken by Wolfgang Moroder.  \n\nFeel free to use my photos, but please mention me as the author and send me",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_Gange_fontana_dei_Fiumi_Roma.jpg"
+  },
+  {
+   "file": "File:Piazza Navona 1.jpg",
+   "author": "Myrabella",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_1.jpg"
+  },
+  {
+   "file": "File:Fontana della Barcaccia in Rome, Italy, July 2011.jpg",
+   "author": "MichalPL",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fontana_della_Barcaccia_in_Rome,_Italy,_July_2011.jpg"
+  },
+  {
+   "file": "File:Keats-Shelley House.jpg",
+   "author": "Keats1795",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Keats-Shelley_House.jpg"
+  },
+  {
+   "file": "File:The Spanish Steps, as seen from the Fontana della Barcaccia in the Piazza di Spagna, Sallustiano obelisk against background of the Church of the Santissima Trinità dei Monti. Rome, Italy.jpg",
+   "author": "Mstyslav Chernov",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_Spanish_Steps,_as_seen_from_the_Fontana_della_Barcaccia_in_the_Piazza_di_Spagna,_Sallustiano_obelisk_against_background_of_the_Church_of_the_Santissima_Trinit%C3%A0_dei_Monti._Rome,_Italy.jpg"
+  },
+  {
+   "file": "File:Rome Trinita dei Monti 2020 P11 Scalinata.jpg",
+   "author": "Fallaner",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Rome_Trinita_dei_Monti_2020_P11_Scalinata.jpg"
+  },
+  {
+   "file": "File:Sallustiano obelisk -leaning towards- the background of the Church of the Santissima Trinità dei Monti. Rome, Italy.jpg",
+   "author": "Mstyslav Chernov",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Sallustiano_obelisk_-leaning_towards-_the_background_of_the_Church_of_the_Santissima_Trinit%C3%A0_dei_Monti._Rome,_Italy.jpg"
+  },
+  {
    "file": "File:\"Triton with winged sea-horse\" (1759-1762) by Pietro Bracci (Rome 1700-Rome 1773) - The fountain of Trevi in Rome (24318132555).jpg",
    "author": "Carlo Raso from Naples, Italy",
    "license": "Public domain",
@@ -227,116 +1709,992 @@
    "author": "Gary Todd from Xinzheng, China",
    "license": "Public domain",
    "page": "https://commons.wikimedia.org/wiki/File:Trevi_Fountain_(48423925721).jpg"
+  },
+  {
+   "file": "File:Laocoon and His Sons.jpg",
+   "author": "Hagesandros, Athenedoros, and Polydoros",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Laocoon_and_His_Sons.jpg"
+  },
+  {
+   "file": "File:Galleria delle carte geografiche (Vatican Museums) September 2015-1a.jpg",
+   "author": "Alvesgaspar",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Galleria_delle_carte_geografiche_(Vatican_Museums)_September_2015-1a.jpg"
+  },
+  {
+   "file": "File:Cortile della Pigna (Vatican Museums) September 2015-2.jpg",
+   "author": "Alvesgaspar",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cortile_della_Pigna_(Vatican_Museums)_September_2015-2.jpg"
+  },
+  {
+   "file": "File:The School of Athens Fresco by Raphael (Ank Kumar, Infosys Limited) 02.jpg",
+   "author": "Ank Kumar",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:The_School_of_Athens_Fresco_by_Raphael_(Ank_Kumar,_Infosys_Limited)_02.jpg"
+  },
+  {
+   "file": "File:Vatican Museums Spiral Staircase 2012.jpg",
+   "author": "Colin",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Vatican_Museums_Spiral_Staircase_2012.jpg"
+  },
+  {
+   "file": "File:Baldacchino di San Pietro, G L Bernini.jpg",
+   "author": "Erik Drost",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Baldacchino_di_San_Pietro,_G_L_Bernini.jpg"
+  },
+  {
+   "file": "File:S. Pietro May 2022-15.jpg",
+   "author": "Alvesgaspar",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:S._Pietro_May_2022-15.jpg"
+  },
+  {
+   "file": "File:Swiss guard Vatican City.jpg",
+   "author": "Jebulon",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Swiss_guard_Vatican_City.jpg"
+  },
+  {
+   "file": "File:Last Judgement (Michelangelo).jpg",
+   "author": "Michelangelo",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg"
+  },
+  {
+   "file": "File:Obelisk Saint Peter square Vatican.jpg",
+   "author": "Jebulon",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Obelisk_Saint_Peter_square_Vatican.jpg"
+  },
+  {
+   "file": "File:Michelangelo's Pietà Saint Peter's Basilica Vatican City.jpg",
+   "author": "Jebulon",
+   "license": "CC0",
+   "page": "https://commons.wikimedia.org/wiki/File:Michelangelo%27s_Piet%C3%A0_Saint_Peter%27s_Basilica_Vatican_City.jpg"
+  },
+  {
+   "file": "File:Lightmatter Sistine Chapel ceiling.jpg",
+   "author": "unknown",
+   "license": "CC BY 2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Lightmatter_Sistine_Chapel_ceiling.jpg"
+  },
+  {
+   "file": "File:Saint Peter's Square from the dome.jpg",
+   "author": "valyag",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Saint_Peter%27s_Square_from_the_dome.jpg"
+  },
+  {
+   "file": "File:Galleria borghese facade.jpg",
+   "author": "Alessio Damato",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Galleria_borghese_facade.jpg"
+  },
+  {
+   "file": "File:Laghetto and Tempio di Esculapio in Villa Borghese 08.jpg",
+   "author": "Krzysztof Golik",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Laghetto_and_Tempio_di_Esculapio_in_Villa_Borghese_08.jpg"
+  },
+  {
+   "file": "File:Pines - Villa Borghese - Rome, Italy - DSC04555.jpg",
+   "author": "Daderot",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Pines_-_Villa_Borghese_-_Rome,_Italy_-_DSC04555.jpg"
+  },
+  {
+   "file": "File:Statue of Annibale Caro.jpg",
+   "author": "Krzysztof Golik",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Annibale_Caro.jpg"
+  },
+  {
+   "file": "File:Hydrochronometer by Embriaco (total view with signs).jpg",
+   "author": "User:Mattes",
+   "license": "CC BY-SA 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hydrochronometer_by_Embriaco_(total_view_with_signs).jpg"
   }
  ],
  "files": [
   {
-   "url": "images/colosseum/welcome.jpg?v=6fe139ede4",
-   "size": 136586
+   "url": "images/vatican/square.jpg?v=74582f3cbb",
+   "size": 283749
+  },
+  {
+   "url": "audio/vatican/square.en.mp3?v=63ae20fc94",
+   "size": 259053
+  },
+  {
+   "url": "audio/vatican/square.es.mp3?v=58b3fc4b07",
+   "size": 266157
+  },
+  {
+   "url": "images/vatican/obelisk.jpg?v=82807c9505",
+   "size": 139508
+  },
+  {
+   "url": "audio/vatican/obelisk.en.mp3?v=c18af69eec",
+   "size": 256749
+  },
+  {
+   "url": "audio/vatican/obelisk.es.mp3?v=cd211c8861",
+   "size": 281517
+  },
+  {
+   "url": "images/vatican/guards.jpg?v=cdfd92c7e9",
+   "size": 156749
+  },
+  {
+   "url": "audio/vatican/guards.en.mp3?v=ea3d4e0947",
+   "size": 265581
+  },
+  {
+   "url": "audio/vatican/guards.es.mp3?v=e8c213b509",
+   "size": 278829
+  },
+  {
+   "url": "images/vatican/pieta.jpg?v=c596800a48",
+   "size": 284688
+  },
+  {
+   "url": "audio/vatican/pieta.en.mp3?v=5075b81926",
+   "size": 263661
+  },
+  {
+   "url": "audio/vatican/pieta.es.mp3?v=210aa1d359",
+   "size": 267693
+  },
+  {
+   "url": "images/vatican/canopy.jpg?v=dac35db352",
+   "size": 240426
+  },
+  {
+   "url": "audio/vatican/canopy.en.mp3?v=d481e97a59",
+   "size": 263661
+  },
+  {
+   "url": "audio/vatican/canopy.es.mp3?v=ad63f511cd",
+   "size": 288045
+  },
+  {
+   "url": "images/vatican/dome.jpg?v=f3a575fb69",
+   "size": 324537
+  },
+  {
+   "url": "audio/vatican/dome.en.mp3?v=25e10fc910",
+   "size": 244653
+  },
+  {
+   "url": "audio/vatican/dome.es.mp3?v=6f98e21b19",
+   "size": 283437
+  },
+  {
+   "url": "images/vatican/sistine-ceiling.jpg?v=13cf65bfde",
+   "size": 323428
+  },
+  {
+   "url": "audio/vatican/sistine-ceiling.en.mp3?v=1f7df10fc5",
+   "size": 246765
+  },
+  {
+   "url": "audio/vatican/sistine-ceiling.es.mp3?v=ebec15ce1b",
+   "size": 254445
+  },
+  {
+   "url": "images/vatican/judgement-wall.jpg?v=cbe3c8d70a",
+   "size": 330460
+  },
+  {
+   "url": "audio/vatican/judgement-wall.en.mp3?v=d7abe69a79",
+   "size": 278061
+  },
+  {
+   "url": "audio/vatican/judgement-wall.es.mp3?v=5c80fd457f",
+   "size": 294573
+  },
+  {
+   "url": "images/vatican-museums/pinecone.jpg?v=649b10fa27",
+   "size": 177316
+  },
+  {
+   "url": "audio/vatican-museums/pinecone.en.mp3?v=c2a245cb59",
+   "size": 264429
+  },
+  {
+   "url": "audio/vatican-museums/pinecone.es.mp3?v=136c271c8f",
+   "size": 263853
+  },
+  {
+   "url": "images/vatican-museums/laocoon.jpg?v=76bf31e223",
+   "size": 185574
+  },
+  {
+   "url": "audio/vatican-museums/laocoon.en.mp3?v=94297fe904",
+   "size": 261741
+  },
+  {
+   "url": "audio/vatican-museums/laocoon.es.mp3?v=c1ba9a231b",
+   "size": 275565
+  },
+  {
+   "url": "images/vatican-museums/maps.jpg?v=00f68cea36",
+   "size": 319276
+  },
+  {
+   "url": "audio/vatican-museums/maps.en.mp3?v=6e562ee602",
+   "size": 256749
+  },
+  {
+   "url": "audio/vatican-museums/maps.es.mp3?v=a0d99d8d07",
+   "size": 270573
+  },
+  {
+   "url": "images/vatican-museums/raphael-school.jpg?v=d5ef83cfe0",
+   "size": 247733
+  },
+  {
+   "url": "audio/vatican-museums/raphael-school.en.mp3?v=50c28b7ca4",
+   "size": 222765
+  },
+  {
+   "url": "audio/vatican-museums/raphael-school.es.mp3?v=9ea8506440",
+   "size": 262317
+  },
+  {
+   "url": "images/vatican-museums/spiral.jpg?v=0d0fa5e055",
+   "size": 205933
+  },
+  {
+   "url": "audio/vatican-museums/spiral.en.mp3?v=26408831bb",
+   "size": 213165
+  },
+  {
+   "url": "audio/vatican-museums/spiral.es.mp3?v=da79b2f49c",
+   "size": 217197
+  },
+  {
+   "url": "images/colosseum/welcome.jpg?v=919966db24",
+   "size": 134141
   },
   {
    "url": "audio/colosseum/welcome.en.mp3?v=c75391978c",
    "size": 245805
   },
   {
-   "url": "audio/colosseum/welcome.es.mp3?v=2b8a3ee554",
-   "size": 252333
+   "url": "audio/colosseum/welcome.es.mp3?v=47f9d22155",
+   "size": 275181
   },
   {
-   "url": "images/colosseum/arches.jpg?v=e6bc26acd4",
-   "size": 194246
+   "url": "images/colosseum/arches.jpg?v=78a771761c",
+   "size": 195812
   },
   {
    "url": "audio/colosseum/arches.en.mp3?v=475fcb4731",
    "size": 256365
   },
   {
-   "url": "audio/colosseum/arches.es.mp3?v=ba3a814866",
-   "size": 235245
+   "url": "audio/colosseum/arches.es.mp3?v=6d23ae4458",
+   "size": 257901
   },
   {
-   "url": "images/colosseum/arena-floor.jpg?v=ebf368f697",
-   "size": 277657
+   "url": "images/colosseum/arena-floor.jpg?v=7cecf01d1d",
+   "size": 274800
   },
   {
    "url": "audio/colosseum/arena-floor.en.mp3?v=abb91d5dfc",
    "size": 271341
   },
   {
-   "url": "audio/colosseum/arena-floor.es.mp3?v=4603f90476",
-   "size": 231021
+   "url": "audio/colosseum/arena-floor.es.mp3?v=a6c611f34f",
+   "size": 253869
   },
   {
-   "url": "images/colosseum/hypogeum.jpg?v=087cfd2de9",
-   "size": 499704
+   "url": "images/colosseum/hypogeum.jpg?v=1caf4704c1",
+   "size": 276359
   },
   {
    "url": "audio/colosseum/hypogeum.en.mp3?v=5225d8b2e8",
    "size": 267501
   },
   {
-   "url": "audio/colosseum/hypogeum.es.mp3?v=f69639ff64",
-   "size": 227373
+   "url": "audio/colosseum/hypogeum.es.mp3?v=e33fb8e691",
+   "size": 247149
   },
   {
-   "url": "images/colosseum/attic-wall.jpg?v=fe508cfa34",
-   "size": 194284
+   "url": "images/colosseum/attic-wall.jpg?v=ec1cf99ead",
+   "size": 173981
   },
   {
    "url": "audio/colosseum/attic-wall.en.mp3?v=ada007995c",
    "size": 251565
   },
   {
-   "url": "audio/colosseum/attic-wall.es.mp3?v=a856187360",
-   "size": 232557
+   "url": "audio/colosseum/attic-wall.es.mp3?v=d2064b636d",
+   "size": 258477
   },
   {
-   "url": "images/trevi/introduction.jpg?v=19877f3d50",
-   "size": 170745
+   "url": "images/pantheon/porch.jpg?v=efb87e40d1",
+   "size": 207468
   },
   {
-   "url": "audio/trevi/introduction.en.mp3?v=19aca256d8",
-   "size": 357357
+   "url": "audio/pantheon/porch.en.mp3?v=7e7528f5fb",
+   "size": 282285
   },
   {
-   "url": "audio/trevi/introduction.es.mp3?v=b0ab59aea1",
-   "size": 361581
+   "url": "audio/pantheon/porch.es.mp3?v=123effb129",
+   "size": 303981
   },
   {
-   "url": "images/trevi/oceanus.jpg?v=8319c92b68",
-   "size": 480359
+   "url": "images/pantheon/dome.jpg?v=7dc81f4ce2",
+   "size": 165993
+  },
+  {
+   "url": "audio/pantheon/dome.en.mp3?v=5c9cd15f21",
+   "size": 268077
+  },
+  {
+   "url": "audio/pantheon/dome.es.mp3?v=7d2dd7cb33",
+   "size": 272109
+  },
+  {
+   "url": "images/pantheon/oculus.jpg?v=5a2be42348",
+   "size": 57927
+  },
+  {
+   "url": "audio/pantheon/oculus.en.mp3?v=54d2dfc5cb",
+   "size": 257325
+  },
+  {
+   "url": "audio/pantheon/oculus.es.mp3?v=56a728cda0",
+   "size": 256173
+  },
+  {
+   "url": "images/pantheon/floor.jpg?v=5c35e9cac8",
+   "size": 88329
+  },
+  {
+   "url": "audio/pantheon/floor.en.mp3?v=0da06e99a7",
+   "size": 267501
+  },
+  {
+   "url": "audio/pantheon/floor.es.mp3?v=3ac22f32d4",
+   "size": 262509
+  },
+  {
+   "url": "images/pantheon/raphael.jpg?v=7b77016b0f",
+   "size": 139202
+  },
+  {
+   "url": "audio/pantheon/raphael.en.mp3?v=4df1ec54ed",
+   "size": 260781
+  },
+  {
+   "url": "audio/pantheon/raphael.es.mp3?v=5045ff0677",
+   "size": 274029
+  },
+  {
+   "url": "images/cestius-pyramid/surprise.jpg?v=e0b1093c15",
+   "size": 135424
+  },
+  {
+   "url": "audio/cestius-pyramid/surprise.en.mp3?v=b3765ccaee",
+   "size": 276333
+  },
+  {
+   "url": "audio/cestius-pyramid/surprise.es.mp3?v=dfe2b387fd",
+   "size": 274989
+  },
+  {
+   "url": "images/cestius-pyramid/race.jpg?v=c0b54fdfb6",
+   "size": 170780
+  },
+  {
+   "url": "audio/cestius-pyramid/race.en.mp3?v=e8fbaf2d70",
+   "size": 264237
+  },
+  {
+   "url": "audio/cestius-pyramid/race.es.mp3?v=b92f7edbe2",
+   "size": 293805
+  },
+  {
+   "url": "images/cestius-pyramid/walls.jpg?v=2203bc0980",
+   "size": 103678
+  },
+  {
+   "url": "audio/cestius-pyramid/walls.en.mp3?v=e5739f49df",
+   "size": 289005
+  },
+  {
+   "url": "audio/cestius-pyramid/walls.es.mp3?v=33adc0c778",
+   "size": 292269
+  },
+  {
+   "url": "images/cestius-pyramid/inside.jpg?v=522168d2ad",
+   "size": 140916
+  },
+  {
+   "url": "audio/cestius-pyramid/inside.en.mp3?v=e81d4810f0",
+   "size": 262509
+  },
+  {
+   "url": "audio/cestius-pyramid/inside.es.mp3?v=c0faef70cb",
+   "size": 293229
+  },
+  {
+   "url": "images/hadrian-temple/columns.jpg?v=91cae9e901",
+   "size": 211185
+  },
+  {
+   "url": "audio/hadrian-temple/columns.en.mp3?v=6b4888f1bd",
+   "size": 274221
+  },
+  {
+   "url": "audio/hadrian-temple/columns.es.mp3?v=ef974a380d",
+   "size": 282285
+  },
+  {
+   "url": "images/hadrian-temple/leaves.jpg?v=ddfb09961b",
+   "size": 194830
+  },
+  {
+   "url": "audio/hadrian-temple/leaves.en.mp3?v=229abfaea8",
+   "size": 273837
+  },
+  {
+   "url": "audio/hadrian-temple/leaves.es.mp3?v=1dd36a2b40",
+   "size": 268077
+  },
+  {
+   "url": "images/hadrian-temple/below.jpg?v=f336a56fcd",
+   "size": 202773
+  },
+  {
+   "url": "audio/hadrian-temple/below.en.mp3?v=4476ae0146",
+   "size": 265965
+  },
+  {
+   "url": "audio/hadrian-temple/below.es.mp3?v=6d80c23e81",
+   "size": 289965
+  },
+  {
+   "url": "images/hadrian-temple/new-house.jpg?v=b314371763",
+   "size": 221394
+  },
+  {
+   "url": "audio/hadrian-temple/new-house.en.mp3?v=901e843498",
+   "size": 273645
+  },
+  {
+   "url": "audio/hadrian-temple/new-house.es.mp3?v=7fce24ccbb",
+   "size": 276909
+  },
+  {
+   "url": "images/augustus-mausoleum/circle.jpg?v=444e7d76f8",
+   "size": 157970
+  },
+  {
+   "url": "audio/augustus-mausoleum/circle.en.mp3?v=7aac309277",
+   "size": 282669
+  },
+  {
+   "url": "audio/augustus-mausoleum/circle.es.mp3?v=2dbd0bbe6a",
+   "size": 286317
+  },
+  {
+   "url": "images/augustus-mausoleum/garden-roof.jpg?v=2a182ddf92",
+   "size": 184678
+  },
+  {
+   "url": "audio/augustus-mausoleum/garden-roof.en.mp3?v=e207d80fba",
+   "size": 252909
+  },
+  {
+   "url": "audio/augustus-mausoleum/garden-roof.es.mp3?v=40f166e56b",
+   "size": 264429
+  },
+  {
+   "url": "images/augustus-mausoleum/many-lives.jpg?v=d937d0aade",
+   "size": 337656
+  },
+  {
+   "url": "audio/augustus-mausoleum/many-lives.en.mp3?v=5216fab4aa",
+   "size": 284589
+  },
+  {
+   "url": "audio/augustus-mausoleum/many-lives.es.mp3?v=4f6789db15",
+   "size": 296877
+  },
+  {
+   "url": "images/augustus-mausoleum/square.jpg?v=ee9cdeb110",
+   "size": 122085
+  },
+  {
+   "url": "audio/augustus-mausoleum/square.en.mp3?v=9a1065d22b",
+   "size": 276717
+  },
+  {
+   "url": "audio/augustus-mausoleum/square.es.mp3?v=6ac4f31e3f",
+   "size": 256749
+  },
+  {
+   "url": "images/palazzo-borghese/piano.jpg?v=4d33202f0e",
+   "size": 113067
+  },
+  {
+   "url": "audio/palazzo-borghese/piano.en.mp3?v=eb6b63a625",
+   "size": 272109
+  },
+  {
+   "url": "audio/palazzo-borghese/piano.es.mp3?v=9ddbef1017",
+   "size": 274797
+  },
+  {
+   "url": "images/palazzo-borghese/keyboard.jpg?v=3ca62889be",
+   "size": 203926
+  },
+  {
+   "url": "audio/palazzo-borghese/keyboard.en.mp3?v=9e2b4d4915",
+   "size": 211245
+  },
+  {
+   "url": "audio/palazzo-borghese/keyboard.es.mp3?v=d6a357651c",
+   "size": 271917
+  },
+  {
+   "url": "images/palazzo-borghese/family.jpg?v=be67148482",
+   "size": 188995
+  },
+  {
+   "url": "audio/palazzo-borghese/family.en.mp3?v=91d328c208",
+   "size": 250605
+  },
+  {
+   "url": "audio/palazzo-borghese/family.es.mp3?v=5eb328d8a0",
+   "size": 265965
+  },
+  {
+   "url": "images/palazzo-borghese/courtyard.jpg?v=9ccad4234a",
+   "size": 176836
+  },
+  {
+   "url": "audio/palazzo-borghese/courtyard.en.mp3?v=681c7d6161",
+   "size": 256749
+  },
+  {
+   "url": "audio/palazzo-borghese/courtyard.es.mp3?v=d284cffa8c",
+   "size": 264621
+  },
+  {
+   "url": "images/castel-santangelo/round.jpg?v=926312843f",
+   "size": 152021
+  },
+  {
+   "url": "audio/castel-santangelo/round.en.mp3?v=946104275b",
+   "size": 283245
+  },
+  {
+   "url": "audio/castel-santangelo/round.es.mp3?v=df593f247f",
+   "size": 318189
+  },
+  {
+   "url": "images/castel-santangelo/angel.jpg?v=3ac9aed0ea",
+   "size": 157186
+  },
+  {
+   "url": "audio/castel-santangelo/angel.en.mp3?v=8d31e99eba",
+   "size": 265773
+  },
+  {
+   "url": "audio/castel-santangelo/angel.es.mp3?v=c58729fdff",
+   "size": 276333
+  },
+  {
+   "url": "images/castel-santangelo/bridge.jpg?v=8a8b39d449",
+   "size": 123265
+  },
+  {
+   "url": "audio/castel-santangelo/bridge.en.mp3?v=42d7bf4d03",
+   "size": 291693
+  },
+  {
+   "url": "audio/castel-santangelo/bridge.es.mp3?v=4070f07298",
+   "size": 290925
+  },
+  {
+   "url": "images/castel-santangelo/passage.jpg?v=061c96e2bf",
+   "size": 227048
+  },
+  {
+   "url": "audio/castel-santangelo/passage.en.mp3?v=d08db4e985",
+   "size": 274029
+  },
+  {
+   "url": "audio/castel-santangelo/passage.es.mp3?v=7c83ab934e",
+   "size": 289773
+  },
+  {
+   "url": "images/castel-santangelo/terrace.jpg?v=c668b5c96a",
+   "size": 73921
+  },
+  {
+   "url": "audio/castel-santangelo/terrace.en.mp3?v=0b83139988",
+   "size": 270189
+  },
+  {
+   "url": "audio/castel-santangelo/terrace.es.mp3?v=2b7fa9cdc2",
+   "size": 282477
+  },
+  {
+   "url": "images/trevi/introduction.jpg?v=534b204b51",
+   "size": 154274
+  },
+  {
+   "url": "audio/trevi/introduction.en.mp3?v=3166dedfc8",
+   "size": 350445
+  },
+  {
+   "url": "audio/trevi/introduction.es.mp3?v=5aef14482a",
+   "size": 393453
+  },
+  {
+   "url": "images/trevi/oceanus.jpg?v=899a24b36b",
+   "size": 229635
   },
   {
    "url": "audio/trevi/oceanus.en.mp3?v=b368d5b25d",
    "size": 354477
   },
   {
-   "url": "audio/trevi/oceanus.es.mp3?v=1683806df8",
-   "size": 346221
+   "url": "audio/trevi/oceanus.es.mp3?v=4ffd9e62b9",
+   "size": 374637
   },
   {
-   "url": "images/trevi/horses.jpg?v=af41d1194d",
-   "size": 290041
+   "url": "images/trevi/horses.jpg?v=a1e04c5ab6",
+   "size": 287474
   },
   {
    "url": "audio/trevi/horses.en.mp3?v=d90f96c64f",
    "size": 372909
   },
   {
-   "url": "audio/trevi/horses.es.mp3?v=6d122403f8",
-   "size": 379821
+   "url": "audio/trevi/horses.es.mp3?v=b9d09a6c84",
+   "size": 414957
   },
   {
-   "url": "images/trevi/statues.jpg?v=fb0805b9b8",
-   "size": 227570
+   "url": "images/trevi/statues.jpg?v=dbcfe82571",
+   "size": 226806
   },
   {
    "url": "audio/trevi/statues.en.mp3?v=a8e0410fe9",
    "size": 390957
   },
   {
-   "url": "audio/trevi/statues.es.mp3?v=fe88bd637e",
-   "size": 418221
+   "url": "audio/trevi/statues.es.mp3?v=2523a925a3",
+   "size": 459117
+  },
+  {
+   "url": "images/largo-argentina/hole.jpg?v=0fb2520c4f",
+   "size": 266685
+  },
+  {
+   "url": "audio/largo-argentina/hole.en.mp3?v=78186523c0",
+   "size": 264237
+  },
+  {
+   "url": "audio/largo-argentina/hole.es.mp3?v=e947f970fe",
+   "size": 271149
+  },
+  {
+   "url": "images/largo-argentina/round.jpg?v=a24874364a",
+   "size": 241795
+  },
+  {
+   "url": "audio/largo-argentina/round.en.mp3?v=0a00be47ad",
+   "size": 211437
+  },
+  {
+   "url": "audio/largo-argentina/round.es.mp3?v=b3543eb346",
+   "size": 258093
+  },
+  {
+   "url": "images/largo-argentina/cats.jpg?v=db02b07922",
+   "size": 256486
+  },
+  {
+   "url": "audio/largo-argentina/cats.en.mp3?v=a82d6132ff",
+   "size": 254253
+  },
+  {
+   "url": "audio/largo-argentina/cats.es.mp3?v=6034d4bcf1",
+   "size": 261933
+  },
+  {
+   "url": "images/largo-argentina/caesar.jpg?v=3a5ee6f4e0",
+   "size": 271960
+  },
+  {
+   "url": "audio/largo-argentina/caesar.en.mp3?v=5f07edbfcd",
+   "size": 250221
+  },
+  {
+   "url": "audio/largo-argentina/caesar.es.mp3?v=d5dfaff961",
+   "size": 270189
+  },
+  {
+   "url": "images/largo-argentina/tower.jpg?v=6efb55980c",
+   "size": 135689
+  },
+  {
+   "url": "audio/largo-argentina/tower.en.mp3?v=aa99dcc792",
+   "size": 267501
+  },
+  {
+   "url": "audio/largo-argentina/tower.es.mp3?v=6283492a26",
+   "size": 262893
+  },
+  {
+   "url": "images/piazza-navona/shape.jpg?v=1226e79220",
+   "size": 157561
+  },
+  {
+   "url": "audio/piazza-navona/shape.en.mp3?v=843f88fb81",
+   "size": 209133
+  },
+  {
+   "url": "audio/piazza-navona/shape.es.mp3?v=e472118d7e",
+   "size": 263085
+  },
+  {
+   "url": "images/piazza-navona/rivers.jpg?v=7b8a07244d",
+   "size": 243722
+  },
+  {
+   "url": "audio/piazza-navona/rivers.en.mp3?v=4d4c08ec90",
+   "size": 264429
+  },
+  {
+   "url": "audio/piazza-navona/rivers.es.mp3?v=e84b7ceb45",
+   "size": 260397
+  },
+  {
+   "url": "images/piazza-navona/church.jpg?v=19287916b2",
+   "size": 188613
+  },
+  {
+   "url": "audio/piazza-navona/church.en.mp3?v=79bf07b4e7",
+   "size": 261549
+  },
+  {
+   "url": "audio/piazza-navona/church.es.mp3?v=b4dce69c72",
+   "size": 278253
+  },
+  {
+   "url": "images/piazza-navona/moor.jpg?v=4f98003074",
+   "size": 172457
+  },
+  {
+   "url": "audio/piazza-navona/moor.en.mp3?v=6daecd29b8",
+   "size": 241773
+  },
+  {
+   "url": "audio/piazza-navona/moor.es.mp3?v=3356b977ce",
+   "size": 254829
+  },
+  {
+   "url": "images/piazza-navona/neptune.jpg?v=2818872186",
+   "size": 204232
+  },
+  {
+   "url": "audio/piazza-navona/neptune.en.mp3?v=fc33947ee7",
+   "size": 250797
+  },
+  {
+   "url": "audio/piazza-navona/neptune.es.mp3?v=5db77cd122",
+   "size": 254253
+  },
+  {
+   "url": "images/spanish-steps/stairs.jpg?v=711912f43a",
+   "size": 204170
+  },
+  {
+   "url": "audio/spanish-steps/stairs.en.mp3?v=cb9b1fea9b",
+   "size": 271149
+  },
+  {
+   "url": "audio/spanish-steps/stairs.es.mp3?v=484ef6d182",
+   "size": 296493
+  },
+  {
+   "url": "images/spanish-steps/boat.jpg?v=70e855ed5d",
+   "size": 234848
+  },
+  {
+   "url": "audio/spanish-steps/boat.en.mp3?v=840245e0e6",
+   "size": 251949
+  },
+  {
+   "url": "audio/spanish-steps/boat.es.mp3?v=848777ace9",
+   "size": 261933
+  },
+  {
+   "url": "images/spanish-steps/top.jpg?v=5b722625ec",
+   "size": 135325
+  },
+  {
+   "url": "audio/spanish-steps/top.en.mp3?v=f35e0f778e",
+   "size": 275565
+  },
+  {
+   "url": "audio/spanish-steps/top.es.mp3?v=87dee59e1b",
+   "size": 260397
+  },
+  {
+   "url": "images/spanish-steps/rules.jpg?v=57dce94985",
+   "size": 236262
+  },
+  {
+   "url": "audio/spanish-steps/rules.en.mp3?v=86d2dfd792",
+   "size": 272109
+  },
+  {
+   "url": "audio/spanish-steps/rules.es.mp3?v=6b3093e0d6",
+   "size": 302253
+  },
+  {
+   "url": "images/spanish-steps/poet.jpg?v=dca6cb4e57",
+   "size": 177524
+  },
+  {
+   "url": "audio/spanish-steps/poet.en.mp3?v=ac9326b1a2",
+   "size": 258285
+  },
+  {
+   "url": "audio/spanish-steps/poet.es.mp3?v=6adb5b2f34",
+   "size": 264045
+  },
+  {
+   "url": "images/piazza-del-popolo/obelisk.jpg?v=2383cfbeec",
+   "size": 110728
+  },
+  {
+   "url": "audio/piazza-del-popolo/obelisk.en.mp3?v=558df61e83",
+   "size": 220269
+  },
+  {
+   "url": "audio/piazza-del-popolo/obelisk.es.mp3?v=f63f7dba6e",
+   "size": 258669
+  },
+  {
+   "url": "images/piazza-del-popolo/lions.jpg?v=1a5f1f6072",
+   "size": 219925
+  },
+  {
+   "url": "audio/piazza-del-popolo/lions.en.mp3?v=051142a519",
+   "size": 244461
+  },
+  {
+   "url": "audio/piazza-del-popolo/lions.es.mp3?v=09a3d20ffd",
+   "size": 261741
+  },
+  {
+   "url": "images/piazza-del-popolo/twins.jpg?v=12e48d6d60",
+   "size": 178160
+  },
+  {
+   "url": "audio/piazza-del-popolo/twins.en.mp3?v=58a619c9d3",
+   "size": 216237
+  },
+  {
+   "url": "audio/piazza-del-popolo/twins.es.mp3?v=007aa3adff",
+   "size": 261357
+  },
+  {
+   "url": "images/piazza-del-popolo/gate.jpg?v=7e53567782",
+   "size": 154390
+  },
+  {
+   "url": "audio/piazza-del-popolo/gate.en.mp3?v=d684bf0bf7",
+   "size": 249069
+  },
+  {
+   "url": "audio/piazza-del-popolo/gate.es.mp3?v=397eeee070",
+   "size": 264813
+  },
+  {
+   "url": "images/piazza-del-popolo/terrace.jpg?v=573895d1fc",
+   "size": 250683
+  },
+  {
+   "url": "audio/piazza-del-popolo/terrace.en.mp3?v=b308ccc172",
+   "size": 208173
+  },
+  {
+   "url": "audio/piazza-del-popolo/terrace.es.mp3?v=265bd2c549",
+   "size": 249837
+  },
+  {
+   "url": "images/villa-borghese/park.jpg?v=4ca8e94605",
+   "size": 260152
+  },
+  {
+   "url": "audio/villa-borghese/park.en.mp3?v=8810382ef9",
+   "size": 255597
+  },
+  {
+   "url": "audio/villa-borghese/park.es.mp3?v=a46e5ccdce",
+   "size": 265197
+  },
+  {
+   "url": "images/villa-borghese/lake.jpg?v=0ed7e51e1c",
+   "size": 266842
+  },
+  {
+   "url": "audio/villa-borghese/lake.en.mp3?v=6e904c590b",
+   "size": 206253
+  },
+  {
+   "url": "audio/villa-borghese/lake.es.mp3?v=cbab3bed70",
+   "size": 248493
+  },
+  {
+   "url": "images/villa-borghese/water-clock.jpg?v=6e2f8b184b",
+   "size": 374475
+  },
+  {
+   "url": "audio/villa-borghese/water-clock.en.mp3?v=4e2b459c77",
+   "size": 213165
+  },
+  {
+   "url": "audio/villa-borghese/water-clock.es.mp3?v=fc732a59df",
+   "size": 251949
+  },
+  {
+   "url": "images/villa-borghese/gallery.jpg?v=d3779e482e",
+   "size": 122322
+  },
+  {
+   "url": "audio/villa-borghese/gallery.en.mp3?v=0d3603cbdd",
+   "size": 255981
+  },
+  {
+   "url": "audio/villa-borghese/gallery.es.mp3?v=a56624ee53",
+   "size": 265389
+  },
+  {
+   "url": "images/villa-borghese/view.jpg?v=84aa96a9eb",
+   "size": 262339
+  },
+  {
+   "url": "audio/villa-borghese/view.en.mp3?v=0608962505",
+   "size": 208365
+  },
+  {
+   "url": "audio/villa-borghese/view.es.mp3?v=e8df2ae85b",
+   "size": 261165
   }
  ]
 }

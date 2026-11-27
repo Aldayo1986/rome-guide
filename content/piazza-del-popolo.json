@@ -1,0 +1,74 @@
+{
+ "id": "piazza-del-popolo",
+ "name": {
+  "en": "Piazza del Popolo",
+  "es": "La Piazza del Popolo"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "obelisk",
+   "title": {
+    "en": "The Very Old Needle",
+    "es": "La aguja viejísima"
+   },
+   "text": {
+    "en": "In the middle of this huge square stands an obelisk. It is a tall pointed stone from Egypt. It is more than three thousand years old. It was already very old when Romans carried it here. Look at its sides. They are covered with little carved pictures. That was Egyptian writing, called hieroglyphs. Birds, eyes and other shapes stood for sounds and words. Can you find a bird? Choose three pictures you can see. Then invent what secret message they might tell.",
+    "es": "En medio de esta plaza enorme hay un obelisco. Es una piedra alta y puntiaguda venida de Egipto. Tiene más de tres mil años. Ya era muy viejo cuando los romanos lo trajeron. Mira sus lados. Están cubiertos de pequeños dibujos tallados. Era la escritura egipcia, llamada jeroglíficos. Pájaros, ojos y otras figuras representaban sonidos y palabras. ¿Puedes encontrar un pájaro? Elige tres dibujos que veas. Luego inventa qué mensaje secreto podrían contar."
+   },
+   "photo": "Flaminio obelisk Piazza del Popolo"
+  },
+  {
+   "id": "lions",
+   "title": {
+    "en": "Four Water Lions",
+    "es": "Cuatro leones de agua"
+   },
+   "text": {
+    "en": "Around the obelisk, four lions are lying down. Each one sits on its own set of steps. They look calm, like cats resting after lunch. But look at their mouths. Water comes out in a wide, flat spray, like a fan. These lions look Egyptian, to match the old stone in the middle. They were put here about two hundred years ago. Walk round and find all four. Are they exactly the same? Lie your hands flat like paws. Then give your quietest lion roar.",
+    "es": "Alrededor del obelisco hay cuatro leones tumbados. Cada uno descansa sobre sus propios escalones. Parecen tranquilos, como gatos después de comer. Pero mira sus bocas. El agua sale en un chorro ancho y plano, como un abanico. Estos leones parecen egipcios, a juego con la piedra del centro. Los pusieron aquí hace unos doscientos años. Rodea el monumento y encuentra los cuatro. ¿Son exactamente iguales? Pon las manos planas como patas. Luego suelta tu rugido más bajito."
+   },
+   "photo": "Lion fountains Piazza del Popolo obelisk"
+  },
+  {
+   "id": "twins",
+   "title": {
+    "en": "Twins That Are Not Twins",
+    "es": "Gemelas que no lo son"
+   },
+   "text": {
+    "en": "Look for two churches standing side by side. At first they look like twins. But there is a trick! The space for one was narrower than for the other. So the builders gave them different domes. One dome is round. The other is stretched, a bit like an egg. That way, from the square, they seem to match. Can you play spot the difference? Look at the domes and count their sides. Look at the little windows too. How many differences can you find before your grown-up does?",
+    "es": "Busca dos iglesias una al lado de la otra. Al principio parecen gemelas. ¡Pero hay truco! El hueco para una era más estrecho que para la otra. Por eso los constructores les pusieron cúpulas distintas. Una cúpula es redonda. La otra está estirada, un poco como un huevo. Así, desde la plaza, parecen iguales. ¿Juegas a buscar las diferencias? Mira las cúpulas y cuenta sus lados. Fíjate también en las ventanitas. ¿Cuántas diferencias encuentras antes que la persona mayor?"
+   },
+   "photo": "Twin churches Piazza del Popolo"
+  },
+  {
+   "id": "gate",
+   "title": {
+    "en": "The Door to the City",
+    "es": "La puerta de la ciudad"
+   },
+   "text": {
+    "en": "Find the great gate with arches on one side of the square. It is called Porta del Popolo. Long ago, Rome had a wall all around it. To get in, you needed to pass through a gate. Many travellers from the north saw Rome first from here. Once, a queen from Sweden arrived. The gate was decorated specially to welcome Queen Christina. Walk through one of the arches like an important visitor. How would a queen walk? How would you like to be welcomed to a new city?",
+    "es": "Busca la gran puerta con arcos en un lado de la plaza. Se llama Porta del Popolo. Hace mucho, Roma tenía una muralla que la rodeaba. Para entrar había que pasar por una puerta. Muchos viajeros del norte veían Roma por primera vez desde aquí. Una vez llegó una reina de Suecia. Adornaron la puerta especialmente para recibir a la reina Cristina. Cruza uno de los arcos como un visitante importante. ¿Cómo caminaría una reina? ¿Cómo te gustaría que te recibieran en una ciudad nueva?"
+   },
+   "photo": "Porta del Popolo Rome"
+  },
+  {
+   "id": "terrace",
+   "title": {
+    "en": "The Hill With a View",
+    "es": "La colina mirador"
+   },
+   "text": {
+    "en": "Look up at the green hill beside the square. That is the Pincio. You can climb up by steps and paths to a terrace. A terrace is a flat place where you can look out. On the way, find the fountains on both sides of the square. One has Neptune, god of the sea, holding a fork with three points. Opposite is a figure who stands for Rome itself. From the top, the people below look tiny. Can you find the obelisk and the four lions? What else can you see?",
+    "es": "Mira la colina verde que hay junto a la plaza. Es el Pincio. Por escaleras y caminos se sube hasta un mirador. Un mirador es un sitio desde donde contemplar el paisaje. Antes, busca las fuentes de los dos lados de la plaza. Una tiene a Neptuno, dios del mar, con un tenedor de tres puntas. Enfrente hay una figura que representa a la propia Roma. Desde arriba, la gente de abajo se ve diminuta. ¿Puedes encontrar el obelisco y los cuatro leones? ¿Qué más ves?"
+   },
+   "photo": "Pincio terrace view from Piazza del Popolo"
+  }
+ ],
+ "sources": [
+  "https://www.turismoroma.it/en/places/piazza-del-popolo",
+  "https://en.wikipedia.org/wiki/Piazza_del_Popolo"
+ ]
+}
