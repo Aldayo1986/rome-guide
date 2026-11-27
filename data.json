@@ -331,6 +331,242 @@
    ]
   },
   {
+   "id": "roman-forum",
+   "name": {
+    "en": "The Roman Forum",
+    "es": "El Foro Romano"
+   },
+   "image": "images/roman-forum/sacred-way.jpg?v=dfa9235015",
+   "sections": [
+    {
+     "id": "sacred-way",
+     "title": {
+      "en": "The Busiest Place in Rome",
+      "es": "El sitio más animado de Roma"
+     },
+     "text": {
+      "en": "Welcome to the Roman Forum. Two thousand years ago, this was the heart of the city. People came here to shop, argue, pray and hear news. Imagine the noise! Look under your feet for big, dark, bumpy stones. Some paths here are very old streets. The most famous is the Sacred Way. Winning generals paraded along it in chariots, while crowds cheered. A chariot is a small cart pulled by horses. Walk a few steps like a hero in a parade. Who would you invite to cheer for you?",
+      "es": "Te doy la bienvenida al Foro Romano. Hace dos mil años, aquí latía el corazón de la ciudad. La gente venía a comprar, discutir, rezar y enterarse de las noticias. ¡Imagina el ruido! Busca bajo tus pies piedras grandes, oscuras y con bultos. Algunos caminos son calles muy antiguas. La más famosa es la Vía Sacra. Por ella desfilaban en carro los generales victoriosos, entre aplausos. Esos carros eran pequeños y los tiraban caballos. Da unos pasos como un héroe en un desfile. ¿A quién invitarías a aplaudirte?"
+     },
+     "image": "images/roman-forum/sacred-way.jpg?v=dfa9235015",
+     "audio": {
+      "en": "audio/roman-forum/sacred-way.en.mp3?v=cdcb3d1b79",
+      "es": "audio/roman-forum/sacred-way.es.mp3?v=cfbd701a54"
+     }
+    },
+    {
+     "id": "titus",
+     "title": {
+      "en": "The Arch of Titus",
+      "es": "El Arco de Tito"
+     },
+     "text": {
+      "en": "Here is a tall white arch with one big doorway. It is called the Arch of Titus. Romans built it to remember an emperor called Titus. Now step underneath, and look at the carved walls inside. One side shows a parade. Men are carrying treasures on their shoulders. Can you find a big lamp stand with seven branches? It is called a menorah. It was taken from a holy temple in Jerusalem. Jewish people still remember that sad day. Count the seven branches with your finger in the air. On the other side, can you find the horses?",
+      "es": "Aquí hay un arco blanco y alto con una gran puerta. Se llama Arco de Tito. Los romanos lo levantaron para recordar a un emperador llamado Tito. Ahora ponte debajo y mira las paredes talladas. En un lado hay un desfile. Unos hombres llevan tesoros sobre los hombros. ¿Puedes encontrar un gran candelabro de siete brazos? Se llama menorá. Se lo llevaron de un templo sagrado de Jerusalén. El pueblo judío todavía recuerda aquel día triste. Cuenta los siete brazos con el dedo en el aire. En el otro lado, ¿encuentras los caballos?"
+     },
+     "image": "images/roman-forum/titus.jpg?v=a197fa27e9",
+     "audio": {
+      "en": "audio/roman-forum/titus.en.mp3?v=88857b3d7d",
+      "es": "audio/roman-forum/titus.es.mp3?v=5ed3251d4f"
+     }
+    },
+    {
+     "id": "vesta",
+     "title": {
+      "en": "The Fire That Stayed Awake",
+      "es": "El fuego que no dormía"
+     },
+     "text": {
+      "en": "Look for a small temple with a curved shape. This was the Temple of Vesta. Vesta was the goddess of the home and the hearth. A hearth is the place for a fire at home. Inside, a special fire burned all the time. Six women called Vestals took care of it. They made sure it never went out. People believed the fire kept Rome safe. They lived in a big house next door, with a garden. Look for their garden and its long pools. The statues there now are copies. Can you find one? What important job would you look after every day?",
+      "es": "Busca un templo pequeño de forma curva. Era el Templo de Vesta. Vesta era la diosa del hogar y del fuego de la casa. Dentro ardía siempre un fuego especial. Seis mujeres llamadas vestales lo cuidaban. Se encargaban de que nunca se apagara. La gente creía que ese fuego protegía a Roma. Ellas vivían al lado, en una casa grande con jardín. Busca su jardín y sus estanques alargados. Las estatuas que hay ahora son copias. ¿Encuentras alguna? ¿Qué cosa importante te gustaría cuidar tú cada día?"
+     },
+     "image": "images/roman-forum/vesta.jpg?v=42291a7ecd",
+     "audio": {
+      "en": "audio/roman-forum/vesta.en.mp3?v=ddae7ddee4",
+      "es": "audio/roman-forum/vesta.es.mp3?v=fd88972ad4"
+     }
+    },
+    {
+     "id": "castor",
+     "title": {
+      "en": "The Temple of the Twins",
+      "es": "El templo de los gemelos"
+     },
+     "text": {
+      "en": "Can you see three tall columns standing together, holding a piece of stone? They are all that remains upright of a big temple. It belonged to twins called Castor and Pollux. In an old story, they helped Rome win a battle. Then they appeared right here, giving their horses a drink. After that, they vanished. Romans built a temple to thank them. Count the columns. One, two, three! Do you know any twins? Stand side by side with your grown-up and pretend to be twin columns.",
+      "es": "¿Ves tres columnas altas juntas que sostienen un trozo de piedra? Es lo único que sigue en pie de un gran templo. Era de dos gemelos llamados Cástor y Pólux. En una vieja historia, ayudaron a Roma a ganar una batalla. Después aparecieron justo aquí, dando de beber a sus caballos. Y luego desaparecieron. Los romanos les construyeron un templo para darles las gracias. Cuenta las columnas. ¡Una, dos y tres! ¿Conoces a algunos gemelos? Ponte junto a la persona mayor y haced de columnas gemelas."
+     },
+     "image": "images/roman-forum/castor.jpg?v=0f946aa827",
+     "audio": {
+      "en": "audio/roman-forum/castor.en.mp3?v=789782b8fe",
+      "es": "audio/roman-forum/castor.es.mp3?v=2f2c78cf5f"
+     }
+    },
+    {
+     "id": "saturn",
+     "title": {
+      "en": "The Temple With the Treasure",
+      "es": "El templo del tesoro"
+     },
+     "text": {
+      "en": "Find eight big columns standing high on a platform. This was the Temple of Saturn. Saturn was an old god linked with farming and good times. The temple had another important job. It was where Rome kept its public treasure. Gold and silver were stored there, a bit like in a bank. Every December, Romans had a happy festival for Saturn. People gave presents and played games. Can you count all eight columns? If you had a secret treasure room, what would you keep inside? Whisper your answer, so no thief can hear.",
+      "es": "Busca ocho columnas grandes sobre una base muy alta. Era el Templo de Saturno. Saturno era un antiguo dios del campo y de los buenos tiempos. El templo tenía además otro trabajo importante. Allí guardaba Roma su tesoro público. Se almacenaban oro y plata, un poco como en un banco. Cada diciembre, los romanos celebraban una alegre fiesta para Saturno. La gente se hacía regalos y jugaba. ¿Puedes contar las ocho columnas? Si tuvieras una sala secreta del tesoro, ¿qué guardarías? Dilo muy bajito, para que no te oigan los ladrones."
+     },
+     "image": "images/roman-forum/saturn.jpg?v=cf403fa342",
+     "audio": {
+      "en": "audio/roman-forum/saturn.en.mp3?v=1be314718a",
+      "es": "audio/roman-forum/saturn.es.mp3?v=e42ebe945d"
+     }
+    },
+    {
+     "id": "severus",
+     "title": {
+      "en": "The Arch With a Rubbed-Out Name",
+      "es": "El arco del nombre borrado"
+     },
+     "text": {
+      "en": "This huge arch has three doorways: one big and two smaller ones. It was built for the emperor Septimius Severus, about eighteen hundred years ago. It celebrated his victories and named his two sons. Their names were written at the top. But the two brothers did not get along at all. Later, one brother took power alone. He had the other brother's name scraped away. New words were put in its place. Count the three doorways. Can you find carved people high on the walls? What could you do if you were cross with someone, instead?",
+      "es": "Este arco enorme tiene tres puertas: una grande y dos más pequeñas. Se hizo para el emperador Septimio Severo hace unos mil ochocientos años. Celebraba sus victorias y nombraba a sus dos hijos. Sus nombres estaban escritos arriba. Pero los dos hermanos se llevaban fatal. Más tarde, uno se quedó solo con el poder. Mandó borrar el nombre de su hermano. En su lugar pusieron otras palabras. Cuenta las tres puertas. ¿Puedes ver personas talladas en lo alto? Cuando te enfadas con alguien, ¿qué cosa mejor podrías hacer?"
+     },
+     "image": "images/roman-forum/severus.jpg?v=7832d469d1",
+     "audio": {
+      "en": "audio/roman-forum/severus.en.mp3?v=bdca8553d6",
+      "es": "audio/roman-forum/severus.es.mp3?v=35f983351f"
+     }
+    },
+    {
+     "id": "antoninus",
+     "title": {
+      "en": "The Door in the Sky",
+      "es": "La puerta en las alturas"
+     },
+     "text": {
+      "en": "Here is a temple that has a church inside it. Look at the tall columns at the front. An emperor built this temple for his wife, Faustina. Later it became a temple for both of them. Much later, people built a church within its walls. Now look for the church door behind the columns. It is strangely high, far above the old floor. Why would anyone put a door up there? When it was made, the ground outside was much higher. Later, workers dug the earth away. Can you spot the door? How would you reach it?",
+      "es": "Aquí hay un templo con una iglesia dentro. Mira las columnas altas de la fachada. Un emperador construyó este templo para su esposa, Faustina. Más tarde fue el templo de los dos. Mucho después, se hizo una iglesia entre sus muros. Ahora busca la puerta de la iglesia, detrás de las columnas. Está rarísimamente alta, muy por encima del suelo antiguo. ¿Por qué pondría alguien una puerta ahí arriba? Cuando la hicieron, el suelo de fuera estaba mucho más alto. Después, los obreros quitaron la tierra. ¿Ves la puerta? ¿Cómo llegarías hasta ella?"
+     },
+     "image": "images/roman-forum/antoninus.jpg?v=06e31a3f6f",
+     "audio": {
+      "en": "audio/roman-forum/antoninus.en.mp3?v=651692d70d",
+      "es": "audio/roman-forum/antoninus.es.mp3?v=20c6d98667"
+     }
+    },
+    {
+     "id": "curia",
+     "title": {
+      "en": "The House of the Senators",
+      "es": "La casa de los senadores"
+     },
+     "text": {
+      "en": "Look for a tall, plain building made of brown bricks. This is the Curia. The senators of Rome met here. Senators were important people who discussed how to run things. They sat along the sides and took turns speaking. Once, this plain building was covered with fine decorations. It lasted so well partly because it later became a church. The big bronze doors you see are copies. The old ones were moved to another church in Rome. Imagine you are a senator. What new rule would you suggest for the whole city?",
+      "es": "Busca un edificio alto y sencillo de ladrillo marrón. Es la Curia. Aquí se reunían los senadores de Roma. Los senadores eran personas importantes que decidían cómo gobernar. Se sentaban a los lados y hablaban por turnos. Antes, este edificio tan simple estaba lleno de adornos. Se ha conservado bien, en parte porque después fue una iglesia. Las grandes puertas de bronce que ves son copias. Las antiguas se llevaron a otra iglesia de Roma. Imagina que eres senador o senadora. ¿Qué norma nueva propondrías para toda la ciudad?"
+     },
+     "image": "images/roman-forum/curia.jpg?v=703f715e06",
+     "audio": {
+      "en": "audio/roman-forum/curia.en.mp3?v=6e6bd2e7de",
+      "es": "audio/roman-forum/curia.es.mp3?v=ee10260f4d"
+     }
+    }
+   ],
+   "sources": [
+    "https://en.wikipedia.org/wiki/Arch_of_Titus",
+    "https://www.worldhistory.org/Roman_Forum"
+   ]
+  },
+  {
+   "id": "domus-aurea",
+   "name": {
+    "en": "The Golden House of Nero",
+    "es": "La Casa Dorada de Nerón"
+   },
+   "image": "images/domus-aurea/giant-house.jpg?v=f1fc019c6b",
+   "sections": [
+    {
+     "id": "giant-house",
+     "title": {
+      "en": "A House Bigger Than a Village",
+      "es": "Una casa más grande que un pueblo"
+     },
+     "text": {
+      "en": "Would you like a house with its own lake? An emperor called Nero had one. Almost two thousand years ago, a great fire burned much of Rome. Afterwards, Nero built himself an enormous new house. It had gardens, fields, woods and a lake. It was called the Domus Aurea, which means Golden House. Parts of it really were covered in gold. Many people in Rome thought it was far too much. Today you visit with a guide, and you must book first. What would you put in the garden of your dream house?",
+      "es": "¿Te gustaría tener una casa con su propio lago? Un emperador llamado Nerón la tuvo. Hace casi dos mil años, un gran incendio quemó buena parte de Roma. Después, Nerón se construyó una casa nueva gigantesca. Tenía jardines, campos, bosques y un lago. Se llamaba Domus Aurea, que significa Casa Dorada. Algunas partes estaban de verdad cubiertas de oro. Mucha gente de Roma pensó que aquello era demasiado. Hoy se visita con guía y hay que reservar antes. ¿Qué pondrías en el jardín de la casa de tus sueños?"
+     },
+     "image": "images/domus-aurea/giant-house.jpg?v=f1fc019c6b",
+     "audio": {
+      "en": "audio/domus-aurea/giant-house.en.mp3?v=3fe311dc29",
+      "es": "audio/domus-aurea/giant-house.es.mp3?v=03e70292c2"
+     }
+    },
+    {
+     "id": "underground",
+     "title": {
+      "en": "The Buried Palace",
+      "es": "El palacio enterrado"
+     },
+     "text": {
+      "en": "Brr! It is cool and damp in here. You might want a jacket. Are we underground? Yes, but this house was not built as a cave. After Nero, the new emperors did not want his palace. They filled the rooms with earth. Then they built large public baths on top. The Golden House was hidden and almost forgotten. That is a very big game of hide and seek! Look up at the high curved ceilings. How tall do you think they are? Try to guess how many grown-ups would reach the top.",
+      "es": "¡Brr! Aquí dentro hace fresco y hay humedad. Quizá necesites una chaqueta. ¿Estamos bajo tierra? Sí, pero esta casa no se hizo como una cueva. Después de Nerón, los nuevos emperadores no quisieron su palacio. Llenaron las salas de tierra. Luego construyeron encima unos grandes baños públicos. La Casa Dorada quedó escondida y casi olvidada. ¡Menudo juego del escondite! Mira los altos techos curvos. ¿Cómo de altos crees que son? Intenta adivinar cuántas personas mayores harían falta para llegar arriba."
+     },
+     "image": "images/domus-aurea/underground.jpg?v=1ac493c12c",
+     "audio": {
+      "en": "audio/domus-aurea/underground.en.mp3?v=0f77bb3ca2",
+      "es": "audio/domus-aurea/underground.es.mp3?v=3820cd83b9"
+     }
+    },
+    {
+     "id": "painters",
+     "title": {
+      "en": "The Painters on Ropes",
+      "es": "Los pintores colgados de cuerdas"
+     },
+     "text": {
+      "en": "About five hundred years ago, people found holes in the hillside. Curious young painters climbed down on ropes, holding torches. They thought they were in painted caves. Really, they were near the ceilings of Nero's rooms. On the walls they saw tiny creatures, curly plants and odd mixtures. The painters copied them, and a new fashion began. The Italian word for cave is grotta. So this style was called grotesque. Can you find a bird, a creature or a curly leaf? Then invent an animal made of two different animals.",
+      "es": "Hace unos quinientos años, aparecieron agujeros en la colina. Unos pintores jóvenes y curiosos bajaron con cuerdas y antorchas. Creían que estaban en cuevas pintadas. En realidad, estaban junto a los techos de las salas de Nerón. En las paredes vieron seres diminutos, plantas rizadas y mezclas raras. Los pintores las copiaron y empezó una nueva moda. En italiano, cueva se dice grotta. Por eso ese estilo se llamó grutesco. ¿Encuentras un pájaro, un ser extraño o una hoja rizada? Después inventa un animal mezclando dos animales."
+     },
+     "image": "images/domus-aurea/painters.jpg?v=5a9be735a2",
+     "audio": {
+      "en": "audio/domus-aurea/painters.en.mp3?v=5e25e9cbeb",
+      "es": "audio/domus-aurea/painters.es.mp3?v=6fd70747ca"
+     }
+    },
+    {
+     "id": "octagon",
+     "title": {
+      "en": "The Room With Eight Sides",
+      "es": "La sala de ocho lados"
+     },
+     "text": {
+      "en": "Find the special room with eight sides. Count them with your finger as you turn around. Look up. There is a round opening in the roof. It lets light into the room and the rooms around it. Does it remind you of another building in Rome? The Pantheon has a round eye like this too. An old writer said Nero had a dining room that turned around. It went round day and night, like the sky. Nobody is completely sure where it was. Spin slowly once. Would you like your dinner to go round?",
+      "es": "Busca la sala especial de ocho lados. Cuéntalos con el dedo mientras giras. Mira hacia arriba. Hay una abertura redonda en el techo. Deja entrar la luz en esta sala y en las de alrededor. ¿Te recuerda a otro edificio de Roma? El Panteón también tiene un ojo redondo como este. Un antiguo escritor contó que Nerón tenía un comedor giratorio. Daba vueltas de día y de noche, como el cielo. Nadie sabe con total seguridad dónde estaba. Da una vuelta despacio. ¿Te gustaría cenar dando vueltas?"
+     },
+     "image": "images/domus-aurea/octagon.jpg?v=3a65888c5e",
+     "audio": {
+      "en": "audio/domus-aurea/octagon.en.mp3?v=ca8d5e41d0",
+      "es": "audio/domus-aurea/octagon.es.mp3?v=f63f1c0f4b"
+     }
+    },
+    {
+     "id": "colossus",
+     "title": {
+      "en": "The Giant Statue",
+      "es": "La estatua gigante"
+     },
+     "text": {
+      "en": "Here is a puzzle that links two places. Nero had an enormous statue of himself made from bronze. It was as tall as a ten floor building. A giant statue like that is called a colossus. Nero's lake was not far away. Later, the lake was drained. A huge new arena for shows was built right there. People came to call it after the big statue. Can you guess its name? It is the Colosseum! The statue is gone now. Stand tall like a colossus. What pose would your own giant statue have?",
+      "es": "Aquí va un acertijo que une dos lugares. Nerón mandó hacer una enorme estatua suya de bronce. Era tan alta como un edificio de diez pisos. A una estatua así de grande se la llama coloso. El lago de Nerón no estaba lejos. Más tarde, vaciaron el lago. Justo allí construyeron un estadio gigante para los espectáculos. La gente acabó llamándolo como a la gran estatua. ¿Adivinas su nombre? ¡Es el Coliseo! La estatua ya no existe. Ponte muy alto, como un coloso. ¿Qué postura tendría tu estatua gigante?"
+     },
+     "image": "images/domus-aurea/colossus.jpg?v=fbbd7dc4ec",
+     "audio": {
+      "en": "audio/domus-aurea/colossus.en.mp3?v=08c72649c6",
+      "es": "audio/domus-aurea/colossus.es.mp3?v=96181d34e8"
+     }
+    }
+   ],
+   "sources": [
+    "https://colosseo.it/en/area/the-domus-aurea/",
+    "https://www.italia.it/en/lazio/rome/domus-aurea"
+   ]
+  },
+  {
    "id": "pantheon",
    "name": {
     "en": "The Pantheon",
@@ -1489,6 +1725,36 @@
    "page": "https://commons.wikimedia.org/wiki/File:Rome_Colosseum_exterior_panorama.jpg"
   },
   {
+   "file": "File:Colosseum - Rome - Italy (16800139540).jpg",
+   "author": "Sam valadi",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Colosseum_-_Rome_-_Italy_(16800139540).jpg"
+  },
+  {
+   "file": "File:EingangDomusAurea.jpg",
+   "author": "Rabax63",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:EingangDomusAurea.jpg"
+  },
+  {
+   "file": "File:Oculus of Octagonal Room, Domus Aurea (43004369972).jpg",
+   "author": "Tyler Bell",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Oculus_of_Octagonal_Room,_Domus_Aurea_(43004369972).jpg"
+  },
+  {
+   "file": "File:Fresco and plaster moulding, Domus Aurea (29182449088).jpg",
+   "author": "Tyler Bell",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fresco_and_plaster_moulding,_Domus_Aurea_(29182449088).jpg"
+  },
+  {
+   "file": "File:Domus Aurea 02.jpg",
+   "author": "Davide Mauro",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Domus_Aurea_02.jpg"
+  },
+  {
    "file": "File:Roma - Il Tempio di Adriano (42794644431).jpg",
    "author": "Fred Romero from Paris, France",
    "license": "CC BY 2.0",
@@ -1655,6 +1921,54 @@
    "author": "Myrabella",
    "license": "CC BY-SA 3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Piazza_Navona_1.jpg"
+  },
+  {
+   "file": "File:From Across the Regia.jpg",
+   "author": "MumblerJamie",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:From_Across_the_Regia.jpg"
+  },
+  {
+   "file": "File:Roman Forum Temple of Castor and Pollux.jpg",
+   "author": "Nicholas Hartmann",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_Forum_Temple_of_Castor_and_Pollux.jpg"
+  },
+  {
+   "file": "File:Curia Julia, Roman Forum (46346859172).jpg",
+   "author": "Sonse",
+   "license": "CC BY 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Curia_Julia,_Roman_Forum_(46346859172).jpg"
+  },
+  {
+   "file": "File:Via Sacra, Rome Italy.JPG",
+   "author": "Yelobrd",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Via_Sacra,_Rome_Italy.JPG"
+  },
+  {
+   "file": "File:Roman Forum Temple of Saturn.jpg",
+   "author": "Nicholas Hartmann",
+   "license": "CC BY-SA 4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_Forum_Temple_of_Saturn.jpg"
+  },
+  {
+   "file": "File:Roman Forum (Forum Romanum) Arch of Septimius Severus (48416548516).jpg",
+   "author": "Gary Todd from Xinzheng, China",
+   "license": "Public domain",
+   "page": "https://commons.wikimedia.org/wiki/File:Roman_Forum_(Forum_Romanum)_Arch_of_Septimius_Severus_(48416548516).jpg"
+  },
+  {
+   "file": "File:Arch of Titus Menorah 22.jpg",
+   "author": "original file by Steerpike",
+   "license": "CC BY 3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah_22.jpg"
+  },
+  {
+   "file": "File:Temple of Vesta. Rome, Roman Forum. (4257499392).jpg",
+   "author": "Sergey Sosnovskiy from Saint-Petersburg, Russia",
+   "license": "CC BY-SA 2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Vesta._Rome,_Roman_Forum._(4257499392).jpg"
   },
   {
    "file": "File:Fontana della Barcaccia in Rome, Italy, July 2011.jpg",
@@ -2035,6 +2349,162 @@
   {
    "url": "audio/colosseum/attic-wall.es.mp3?v=d2064b636d",
    "size": 258477
+  },
+  {
+   "url": "images/roman-forum/sacred-way.jpg?v=dfa9235015",
+   "size": 145573
+  },
+  {
+   "url": "audio/roman-forum/sacred-way.en.mp3?v=cdcb3d1b79",
+   "size": 263853
+  },
+  {
+   "url": "audio/roman-forum/sacred-way.es.mp3?v=cfbd701a54",
+   "size": 287469
+  },
+  {
+   "url": "images/roman-forum/titus.jpg?v=a197fa27e9",
+   "size": 200084
+  },
+  {
+   "url": "audio/roman-forum/titus.en.mp3?v=88857b3d7d",
+   "size": 282285
+  },
+  {
+   "url": "audio/roman-forum/titus.es.mp3?v=5ed3251d4f",
+   "size": 275757
+  },
+  {
+   "url": "images/roman-forum/vesta.jpg?v=42291a7ecd",
+   "size": 279367
+  },
+  {
+   "url": "audio/roman-forum/vesta.en.mp3?v=ddae7ddee4",
+   "size": 287853
+  },
+  {
+   "url": "audio/roman-forum/vesta.es.mp3?v=fd88972ad4",
+   "size": 276141
+  },
+  {
+   "url": "images/roman-forum/castor.jpg?v=0f946aa827",
+   "size": 211842
+  },
+  {
+   "url": "audio/roman-forum/castor.en.mp3?v=789782b8fe",
+   "size": 255597
+  },
+  {
+   "url": "audio/roman-forum/castor.es.mp3?v=2f2c78cf5f",
+   "size": 269613
+  },
+  {
+   "url": "images/roman-forum/saturn.jpg?v=cf403fa342",
+   "size": 128024
+  },
+  {
+   "url": "audio/roman-forum/saturn.en.mp3?v=1be314718a",
+   "size": 277101
+  },
+  {
+   "url": "audio/roman-forum/saturn.es.mp3?v=e42ebe945d",
+   "size": 292653
+  },
+  {
+   "url": "images/roman-forum/severus.jpg?v=7832d469d1",
+   "size": 204585
+  },
+  {
+   "url": "audio/roman-forum/severus.en.mp3?v=bdca8553d6",
+   "size": 280365
+  },
+  {
+   "url": "audio/roman-forum/severus.es.mp3?v=35f983351f",
+   "size": 285933
+  },
+  {
+   "url": "images/roman-forum/antoninus.jpg?v=06e31a3f6f",
+   "size": 146305
+  },
+  {
+   "url": "audio/roman-forum/antoninus.en.mp3?v=651692d70d",
+   "size": 268077
+  },
+  {
+   "url": "audio/roman-forum/antoninus.es.mp3?v=20c6d98667",
+   "size": 288813
+  },
+  {
+   "url": "images/roman-forum/curia.jpg?v=703f715e06",
+   "size": 93832
+  },
+  {
+   "url": "audio/roman-forum/curia.en.mp3?v=6e6bd2e7de",
+   "size": 276717
+  },
+  {
+   "url": "audio/roman-forum/curia.es.mp3?v=ee10260f4d",
+   "size": 289581
+  },
+  {
+   "url": "images/domus-aurea/giant-house.jpg?v=f1fc019c6b",
+   "size": 270886
+  },
+  {
+   "url": "audio/domus-aurea/giant-house.en.mp3?v=3fe311dc29",
+   "size": 264237
+  },
+  {
+   "url": "audio/domus-aurea/giant-house.es.mp3?v=03e70292c2",
+   "size": 291693
+  },
+  {
+   "url": "images/domus-aurea/underground.jpg?v=1ac493c12c",
+   "size": 183058
+  },
+  {
+   "url": "audio/domus-aurea/underground.en.mp3?v=0f77bb3ca2",
+   "size": 253101
+  },
+  {
+   "url": "audio/domus-aurea/underground.es.mp3?v=3820cd83b9",
+   "size": 283245
+  },
+  {
+   "url": "images/domus-aurea/painters.jpg?v=5a9be735a2",
+   "size": 247779
+  },
+  {
+   "url": "audio/domus-aurea/painters.en.mp3?v=5e25e9cbeb",
+   "size": 283245
+  },
+  {
+   "url": "audio/domus-aurea/painters.es.mp3?v=6fd70747ca",
+   "size": 302829
+  },
+  {
+   "url": "images/domus-aurea/octagon.jpg?v=3a65888c5e",
+   "size": 244639
+  },
+  {
+   "url": "audio/domus-aurea/octagon.en.mp3?v=ca8d5e41d0",
+   "size": 258477
+  },
+  {
+   "url": "audio/domus-aurea/octagon.es.mp3?v=f63f1c0f4b",
+   "size": 271917
+  },
+  {
+   "url": "images/domus-aurea/colossus.jpg?v=fbbd7dc4ec",
+   "size": 164678
+  },
+  {
+   "url": "audio/domus-aurea/colossus.en.mp3?v=08c72649c6",
+   "size": 272493
+  },
+  {
+   "url": "audio/domus-aurea/colossus.es.mp3?v=96181d34e8",
+   "size": 271725
   },
   {
    "url": "images/pantheon/porch.jpg?v=efb87e40d1",

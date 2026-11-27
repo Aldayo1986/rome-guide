@@ -436,5 +436,83 @@
   "author": "Krzysztof Golik",
   "license": "CC BY-SA 4.0",
   "page": "https://commons.wikimedia.org/wiki/File:Statue_of_Annibale_Caro.jpg"
+ },
+ "images/roman-forum/sacred-way.jpg": {
+  "file": "File:Via Sacra, Rome Italy.JPG",
+  "author": "Yelobrd",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Via_Sacra,_Rome_Italy.JPG"
+ },
+ "images/roman-forum/titus.jpg": {
+  "file": "File:Arch of Titus Menorah 22.jpg",
+  "author": "original file by Steerpike",
+  "license": "CC BY 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Arch_of_Titus_Menorah_22.jpg"
+ },
+ "images/roman-forum/vesta.jpg": {
+  "file": "File:Temple of Vesta. Rome, Roman Forum. (4257499392).jpg",
+  "author": "Sergey Sosnovskiy from Saint-Petersburg, Russia",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Temple_of_Vesta._Rome,_Roman_Forum._(4257499392).jpg"
+ },
+ "images/roman-forum/castor.jpg": {
+  "file": "File:Roman Forum Temple of Castor and Pollux.jpg",
+  "author": "Nicholas Hartmann",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Roman_Forum_Temple_of_Castor_and_Pollux.jpg"
+ },
+ "images/roman-forum/saturn.jpg": {
+  "file": "File:Roman Forum Temple of Saturn.jpg",
+  "author": "Nicholas Hartmann",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Roman_Forum_Temple_of_Saturn.jpg"
+ },
+ "images/roman-forum/severus.jpg": {
+  "file": "File:Roman Forum (Forum Romanum) Arch of Septimius Severus (48416548516).jpg",
+  "author": "Gary Todd from Xinzheng, China",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Roman_Forum_(Forum_Romanum)_Arch_of_Septimius_Severus_(48416548516).jpg"
+ },
+ "images/roman-forum/antoninus.jpg": {
+  "file": "File:From Across the Regia.jpg",
+  "author": "MumblerJamie",
+  "license": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:From_Across_the_Regia.jpg"
+ },
+ "images/roman-forum/curia.jpg": {
+  "file": "File:Curia Julia, Roman Forum (46346859172).jpg",
+  "author": "Sonse",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Curia_Julia,_Roman_Forum_(46346859172).jpg"
+ },
+ "images/domus-aurea/giant-house.jpg": {
+  "file": "File:EingangDomusAurea.jpg",
+  "author": "Rabax63",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:EingangDomusAurea.jpg"
+ },
+ "images/domus-aurea/underground.jpg": {
+  "file": "File:Domus Aurea 02.jpg",
+  "author": "Davide Mauro",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Domus_Aurea_02.jpg"
+ },
+ "images/domus-aurea/painters.jpg": {
+  "file": "File:Fresco and plaster moulding, Domus Aurea (29182449088).jpg",
+  "author": "Tyler Bell",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Fresco_and_plaster_moulding,_Domus_Aurea_(29182449088).jpg"
+ },
+ "images/domus-aurea/octagon.jpg": {
+  "file": "File:Oculus of Octagonal Room, Domus Aurea (43004369972).jpg",
+  "author": "Tyler Bell",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Oculus_of_Octagonal_Room,_Domus_Aurea_(43004369972).jpg"
+ },
+ "images/domus-aurea/colossus.jpg": {
+  "file": "File:Colosseum - Rome - Italy (16800139540).jpg",
+  "author": "Sam valadi",
+  "license": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Colosseum_-_Rome_-_Italy_(16800139540).jpg"
  }
 }

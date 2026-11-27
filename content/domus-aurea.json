@@ -1,0 +1,74 @@
+{
+ "id": "domus-aurea",
+ "name": {
+  "en": "The Golden House of Nero",
+  "es": "La Casa Dorada de Nerón"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "giant-house",
+   "title": {
+    "en": "A House Bigger Than a Village",
+    "es": "Una casa más grande que un pueblo"
+   },
+   "text": {
+    "en": "Would you like a house with its own lake? An emperor called Nero had one. Almost two thousand years ago, a great fire burned much of Rome. Afterwards, Nero built himself an enormous new house. It had gardens, fields, woods and a lake. It was called the Domus Aurea, which means Golden House. Parts of it really were covered in gold. Many people in Rome thought it was far too much. Today you visit with a guide, and you must book first. What would you put in the garden of your dream house?",
+    "es": "¿Te gustaría tener una casa con su propio lago? Un emperador llamado Nerón la tuvo. Hace casi dos mil años, un gran incendio quemó buena parte de Roma. Después, Nerón se construyó una casa nueva gigantesca. Tenía jardines, campos, bosques y un lago. Se llamaba Domus Aurea, que significa Casa Dorada. Algunas partes estaban de verdad cubiertas de oro. Mucha gente de Roma pensó que aquello era demasiado. Hoy se visita con guía y hay que reservar antes. ¿Qué pondrías en el jardín de la casa de tus sueños?"
+   },
+   "photo": "Domus Aurea entrance Colle Oppio"
+  },
+  {
+   "id": "underground",
+   "title": {
+    "en": "The Buried Palace",
+    "es": "El palacio enterrado"
+   },
+   "text": {
+    "en": "Brr! It is cool and damp in here. You might want a jacket. Are we underground? Yes, but this house was not built as a cave. After Nero, the new emperors did not want his palace. They filled the rooms with earth. Then they built large public baths on top. The Golden House was hidden and almost forgotten. That is a very big game of hide and seek! Look up at the high curved ceilings. How tall do you think they are? Try to guess how many grown-ups would reach the top.",
+    "es": "¡Brr! Aquí dentro hace fresco y hay humedad. Quizá necesites una chaqueta. ¿Estamos bajo tierra? Sí, pero esta casa no se hizo como una cueva. Después de Nerón, los nuevos emperadores no quisieron su palacio. Llenaron las salas de tierra. Luego construyeron encima unos grandes baños públicos. La Casa Dorada quedó escondida y casi olvidada. ¡Menudo juego del escondite! Mira los altos techos curvos. ¿Cómo de altos crees que son? Intenta adivinar cuántas personas mayores harían falta para llegar arriba."
+   },
+   "photo": "Domus Aurea interior corridor vault"
+  },
+  {
+   "id": "painters",
+   "title": {
+    "en": "The Painters on Ropes",
+    "es": "Los pintores colgados de cuerdas"
+   },
+   "text": {
+    "en": "About five hundred years ago, people found holes in the hillside. Curious young painters climbed down on ropes, holding torches. They thought they were in painted caves. Really, they were near the ceilings of Nero's rooms. On the walls they saw tiny creatures, curly plants and odd mixtures. The painters copied them, and a new fashion began. The Italian word for cave is grotta. So this style was called grotesque. Can you find a bird, a creature or a curly leaf? Then invent an animal made of two different animals.",
+    "es": "Hace unos quinientos años, aparecieron agujeros en la colina. Unos pintores jóvenes y curiosos bajaron con cuerdas y antorchas. Creían que estaban en cuevas pintadas. En realidad, estaban junto a los techos de las salas de Nerón. En las paredes vieron seres diminutos, plantas rizadas y mezclas raras. Los pintores las copiaron y empezó una nueva moda. En italiano, cueva se dice grotta. Por eso ese estilo se llamó grutesco. ¿Encuentras un pájaro, un ser extraño o una hoja rizada? Después inventa un animal mezclando dos animales."
+   },
+   "photo": "Domus Aurea fresco painting ceiling grotesque"
+  },
+  {
+   "id": "octagon",
+   "title": {
+    "en": "The Room With Eight Sides",
+    "es": "La sala de ocho lados"
+   },
+   "text": {
+    "en": "Find the special room with eight sides. Count them with your finger as you turn around. Look up. There is a round opening in the roof. It lets light into the room and the rooms around it. Does it remind you of another building in Rome? The Pantheon has a round eye like this too. An old writer said Nero had a dining room that turned around. It went round day and night, like the sky. Nobody is completely sure where it was. Spin slowly once. Would you like your dinner to go round?",
+    "es": "Busca la sala especial de ocho lados. Cuéntalos con el dedo mientras giras. Mira hacia arriba. Hay una abertura redonda en el techo. Deja entrar la luz en esta sala y en las de alrededor. ¿Te recuerda a otro edificio de Roma? El Panteón también tiene un ojo redondo como este. Un antiguo escritor contó que Nerón tenía un comedor giratorio. Daba vueltas de día y de noche, como el cielo. Nadie sabe con total seguridad dónde estaba. Da una vuelta despacio. ¿Te gustaría cenar dando vueltas?"
+   },
+   "photo": "Domus Aurea octagonal room"
+  },
+  {
+   "id": "colossus",
+   "title": {
+    "en": "The Giant Statue",
+    "es": "La estatua gigante"
+   },
+   "text": {
+    "en": "Here is a puzzle that links two places. Nero had an enormous statue of himself made from bronze. It was as tall as a ten floor building. A giant statue like that is called a colossus. Nero's lake was not far away. Later, the lake was drained. A huge new arena for shows was built right there. People came to call it after the big statue. Can you guess its name? It is the Colosseum! The statue is gone now. Stand tall like a colossus. What pose would your own giant statue have?",
+    "es": "Aquí va un acertijo que une dos lugares. Nerón mandó hacer una enorme estatua suya de bronce. Era tan alta como un edificio de diez pisos. A una estatua así de grande se la llama coloso. El lago de Nerón no estaba lejos. Más tarde, vaciaron el lago. Justo allí construyeron un estadio gigante para los espectáculos. La gente acabó llamándolo como a la gran estatua. ¿Adivinas su nombre? ¡Es el Coliseo! La estatua ya no existe. Ponte muy alto, como un coloso. ¿Qué postura tendría tu estatua gigante?"
+   },
+   "photo": "Colossus of Nero base Colosseum"
+  }
+ ],
+ "sources": [
+  "https://colosseo.it/en/area/the-domus-aurea/",
+  "https://www.italia.it/en/lazio/rome/domus-aurea"
+ ]
+}

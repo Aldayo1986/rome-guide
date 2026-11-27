@@ -1,0 +1,110 @@
+{
+ "id": "roman-forum",
+ "name": {
+  "en": "The Roman Forum",
+  "es": "El Foro Romano"
+ },
+ "writer": "claude",
+ "sections": [
+  {
+   "id": "sacred-way",
+   "title": {
+    "en": "The Busiest Place in Rome",
+    "es": "El sitio más animado de Roma"
+   },
+   "text": {
+    "en": "Welcome to the Roman Forum. Two thousand years ago, this was the heart of the city. People came here to shop, argue, pray and hear news. Imagine the noise! Look under your feet for big, dark, bumpy stones. Some paths here are very old streets. The most famous is the Sacred Way. Winning generals paraded along it in chariots, while crowds cheered. A chariot is a small cart pulled by horses. Walk a few steps like a hero in a parade. Who would you invite to cheer for you?",
+    "es": "Te doy la bienvenida al Foro Romano. Hace dos mil años, aquí latía el corazón de la ciudad. La gente venía a comprar, discutir, rezar y enterarse de las noticias. ¡Imagina el ruido! Busca bajo tus pies piedras grandes, oscuras y con bultos. Algunos caminos son calles muy antiguas. La más famosa es la Vía Sacra. Por ella desfilaban en carro los generales victoriosos, entre aplausos. Esos carros eran pequeños y los tiraban caballos. Da unos pasos como un héroe en un desfile. ¿A quién invitarías a aplaudirte?"
+   },
+   "photo": "Via Sacra Roman Forum"
+  },
+  {
+   "id": "titus",
+   "title": {
+    "en": "The Arch of Titus",
+    "es": "El Arco de Tito"
+   },
+   "text": {
+    "en": "Here is a tall white arch with one big doorway. It is called the Arch of Titus. Romans built it to remember an emperor called Titus. Now step underneath, and look at the carved walls inside. One side shows a parade. Men are carrying treasures on their shoulders. Can you find a big lamp stand with seven branches? It is called a menorah. It was taken from a holy temple in Jerusalem. Jewish people still remember that sad day. Count the seven branches with your finger in the air. On the other side, can you find the horses?",
+    "es": "Aquí hay un arco blanco y alto con una gran puerta. Se llama Arco de Tito. Los romanos lo levantaron para recordar a un emperador llamado Tito. Ahora ponte debajo y mira las paredes talladas. En un lado hay un desfile. Unos hombres llevan tesoros sobre los hombros. ¿Puedes encontrar un gran candelabro de siete brazos? Se llama menorá. Se lo llevaron de un templo sagrado de Jerusalén. El pueblo judío todavía recuerda aquel día triste. Cuenta los siete brazos con el dedo en el aire. En el otro lado, ¿encuentras los caballos?"
+   },
+   "photo": "Arch of Titus relief menorah"
+  },
+  {
+   "id": "vesta",
+   "title": {
+    "en": "The Fire That Stayed Awake",
+    "es": "El fuego que no dormía"
+   },
+   "text": {
+    "en": "Look for a small temple with a curved shape. This was the Temple of Vesta. Vesta was the goddess of the home and the hearth. A hearth is the place for a fire at home. Inside, a special fire burned all the time. Six women called Vestals took care of it. They made sure it never went out. People believed the fire kept Rome safe. They lived in a big house next door, with a garden. Look for their garden and its long pools. The statues there now are copies. Can you find one? What important job would you look after every day?",
+    "es": "Busca un templo pequeño de forma curva. Era el Templo de Vesta. Vesta era la diosa del hogar y del fuego de la casa. Dentro ardía siempre un fuego especial. Seis mujeres llamadas vestales lo cuidaban. Se encargaban de que nunca se apagara. La gente creía que ese fuego protegía a Roma. Ellas vivían al lado, en una casa grande con jardín. Busca su jardín y sus estanques alargados. Las estatuas que hay ahora son copias. ¿Encuentras alguna? ¿Qué cosa importante te gustaría cuidar tú cada día?"
+   },
+   "photo": "Temple of Vesta Roman Forum"
+  },
+  {
+   "id": "castor",
+   "title": {
+    "en": "The Temple of the Twins",
+    "es": "El templo de los gemelos"
+   },
+   "text": {
+    "en": "Can you see three tall columns standing together, holding a piece of stone? They are all that remains upright of a big temple. It belonged to twins called Castor and Pollux. In an old story, they helped Rome win a battle. Then they appeared right here, giving their horses a drink. After that, they vanished. Romans built a temple to thank them. Count the columns. One, two, three! Do you know any twins? Stand side by side with your grown-up and pretend to be twin columns.",
+    "es": "¿Ves tres columnas altas juntas que sostienen un trozo de piedra? Es lo único que sigue en pie de un gran templo. Era de dos gemelos llamados Cástor y Pólux. En una vieja historia, ayudaron a Roma a ganar una batalla. Después aparecieron justo aquí, dando de beber a sus caballos. Y luego desaparecieron. Los romanos les construyeron un templo para darles las gracias. Cuenta las columnas. ¡Una, dos y tres! ¿Conoces a algunos gemelos? Ponte junto a la persona mayor y haced de columnas gemelas."
+   },
+   "photo": "Temple of Castor and Pollux three columns"
+  },
+  {
+   "id": "saturn",
+   "title": {
+    "en": "The Temple With the Treasure",
+    "es": "El templo del tesoro"
+   },
+   "text": {
+    "en": "Find eight big columns standing high on a platform. This was the Temple of Saturn. Saturn was an old god linked with farming and good times. The temple had another important job. It was where Rome kept its public treasure. Gold and silver were stored there, a bit like in a bank. Every December, Romans had a happy festival for Saturn. People gave presents and played games. Can you count all eight columns? If you had a secret treasure room, what would you keep inside? Whisper your answer, so no thief can hear.",
+    "es": "Busca ocho columnas grandes sobre una base muy alta. Era el Templo de Saturno. Saturno era un antiguo dios del campo y de los buenos tiempos. El templo tenía además otro trabajo importante. Allí guardaba Roma su tesoro público. Se almacenaban oro y plata, un poco como en un banco. Cada diciembre, los romanos celebraban una alegre fiesta para Saturno. La gente se hacía regalos y jugaba. ¿Puedes contar las ocho columnas? Si tuvieras una sala secreta del tesoro, ¿qué guardarías? Dilo muy bajito, para que no te oigan los ladrones."
+   },
+   "photo": "Temple of Saturn Roman Forum"
+  },
+  {
+   "id": "severus",
+   "title": {
+    "en": "The Arch With a Rubbed-Out Name",
+    "es": "El arco del nombre borrado"
+   },
+   "text": {
+    "en": "This huge arch has three doorways: one big and two smaller ones. It was built for the emperor Septimius Severus, about eighteen hundred years ago. It celebrated his victories and named his two sons. Their names were written at the top. But the two brothers did not get along at all. Later, one brother took power alone. He had the other brother's name scraped away. New words were put in its place. Count the three doorways. Can you find carved people high on the walls? What could you do if you were cross with someone, instead?",
+    "es": "Este arco enorme tiene tres puertas: una grande y dos más pequeñas. Se hizo para el emperador Septimio Severo hace unos mil ochocientos años. Celebraba sus victorias y nombraba a sus dos hijos. Sus nombres estaban escritos arriba. Pero los dos hermanos se llevaban fatal. Más tarde, uno se quedó solo con el poder. Mandó borrar el nombre de su hermano. En su lugar pusieron otras palabras. Cuenta las tres puertas. ¿Puedes ver personas talladas en lo alto? Cuando te enfadas con alguien, ¿qué cosa mejor podrías hacer?"
+   },
+   "photo": "Arch of Septimius Severus Roman Forum"
+  },
+  {
+   "id": "antoninus",
+   "title": {
+    "en": "The Door in the Sky",
+    "es": "La puerta en las alturas"
+   },
+   "text": {
+    "en": "Here is a temple that has a church inside it. Look at the tall columns at the front. An emperor built this temple for his wife, Faustina. Later it became a temple for both of them. Much later, people built a church within its walls. Now look for the church door behind the columns. It is strangely high, far above the old floor. Why would anyone put a door up there? When it was made, the ground outside was much higher. Later, workers dug the earth away. Can you spot the door? How would you reach it?",
+    "es": "Aquí hay un templo con una iglesia dentro. Mira las columnas altas de la fachada. Un emperador construyó este templo para su esposa, Faustina. Más tarde fue el templo de los dos. Mucho después, se hizo una iglesia entre sus muros. Ahora busca la puerta de la iglesia, detrás de las columnas. Está rarísimamente alta, muy por encima del suelo antiguo. ¿Por qué pondría alguien una puerta ahí arriba? Cuando la hicieron, el suelo de fuera estaba mucho más alto. Después, los obreros quitaron la tierra. ¿Ves la puerta? ¿Cómo llegarías hasta ella?"
+   },
+   "photo": "Temple of Antoninus and Faustina door"
+  },
+  {
+   "id": "curia",
+   "title": {
+    "en": "The House of the Senators",
+    "es": "La casa de los senadores"
+   },
+   "text": {
+    "en": "Look for a tall, plain building made of brown bricks. This is the Curia. The senators of Rome met here. Senators were important people who discussed how to run things. They sat along the sides and took turns speaking. Once, this plain building was covered with fine decorations. It lasted so well partly because it later became a church. The big bronze doors you see are copies. The old ones were moved to another church in Rome. Imagine you are a senator. What new rule would you suggest for the whole city?",
+    "es": "Busca un edificio alto y sencillo de ladrillo marrón. Es la Curia. Aquí se reunían los senadores de Roma. Los senadores eran personas importantes que decidían cómo gobernar. Se sentaban a los lados y hablaban por turnos. Antes, este edificio tan simple estaba lleno de adornos. Se ha conservado bien, en parte porque después fue una iglesia. Las grandes puertas de bronce que ves son copias. Las antiguas se llevaron a otra iglesia de Roma. Imagina que eres senador o senadora. ¿Qué norma nueva propondrías para toda la ciudad?"
+   },
+   "photo": "Curia Julia Roman Forum"
+  }
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Arch_of_Titus",
+  "https://www.worldhistory.org/Roman_Forum"
+ ]
+}
