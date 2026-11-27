@@ -730,5 +730,35 @@
   "author": "Olybrius",
   "license": "CC BY-SA 3.0",
   "page": "https://commons.wikimedia.org/wiki/File:Girona_-_Museu_d%27Hist%C3%B2ria_dels_Jueus_-_20110123_(3).jpg"
+ },
+ "images/girona-cathedral/ermessenda.jpg": {
+  "file": "File:Sepulcre gòtic d'Ermessenda a Girona.jpg",
+  "author": "Morei",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Sepulcre_g%C3%B2tic_d%27Ermessenda_a_Girona.jpg"
+ },
+ "images/girona-cathedral/beatus.jpg": {
+  "file": "File:Gerona Beatus, monsters loose on the Earth.jpg",
+  "author": "Painted by Emeterius (pupil of Magius) and by the nun Ende, circa 970 A.D.",
+  "license": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Gerona_Beatus,_monsters_loose_on_the_Earth.jpg"
+ },
+ "images/girona-cathedral/chair.jpg": {
+  "file": "File:Cadira de Carlemany.jpg",
+  "author": "Histanna",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Cadira_de_Carlemany.jpg"
+ },
+ "images/girona-cathedral/altar.jpg": {
+  "file": "File:359 Catedral de Girona, presbiteri i altar major.JPG",
+  "author": "Enfo",
+  "license": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:359_Catedral_de_Girona,_presbiteri_i_altar_major.JPG"
+ },
+ "images/girona-cathedral/cloister.jpg": {
+  "file": "File:Claustre catedral de girona - panoramio.jpg",
+  "author": "Olga Gairin",
+  "license": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Claustre_catedral_de_girona_-_panoramio.jpg"
  }
 }

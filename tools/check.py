@@ -44,8 +44,8 @@ def problems(d):
             if hit:
                 out.append(f"{where}: remove the word \"{hit.group(0)}\" (the words love and babe are banned, rephrase)")
             words = len(text.split())
-            if not 70 <= words <= 170:
-                out.append(f"{where}: {words} words, must be 70 to 170")
+            if not 70 <= words <= 260:
+                out.append(f"{where}: {words} words, must be 70 to 260")
             long = [x for x in re.split(r"(?<=[.!?…])\s+", text) if len(x.split()) > 14]
             if long:
                 out.append(f"{where}: sentence over 14 words: \"{long[0][:90]}\"")

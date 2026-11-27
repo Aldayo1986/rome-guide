@@ -3,12 +3,12 @@
  "notes": [
   {
    "section": "colours",
-   "problem": "Wrong city for a Rome audio guide: the Cases de l'Onyar / Casas del Onyar stand on the Onyar river in Girona, Catalonia, not in Rome (the Onyar is a Spanish river in Girona). Also, the claim that the houses were fixed up and repainted about forty years ago, with artists choosing the colours, could not be confirmed, web search found no sources for it.",
-   "evidence": "https://en.wikipedia.org/wiki/Onyar"
+   "problem": "The account that the colourful Onyar houses were repaired about forty years ago by architects Josep Fuses and Joan Maria Viader, and that painters Enric Ansesa and Jaume Faixó created a special colour set for them, could not be confirmed. Web search returned no results for these names or for this story of the houses' repainting, and the 'about forty years ago' timeframe is also unverified. Treat these specific names and the origin story as doubtful until verified.",
+   "evidence": ""
   },
   {
-   "section": "mirror",
-   "problem": "The claim that the houses long ago grew up close against the old city wall could not be confirmed, web search found no sources for it.",
+   "section": "windows",
+   "problem": "The claim that Casa Masó is 'the only house on this river you can visit' is a strong statement that could not be confirmed; web search returned no results. It should be verified before telling a child it is the only visitable house on the Onyar.",
    "evidence": ""
   }
  ]

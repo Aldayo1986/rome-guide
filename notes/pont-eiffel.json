@@ -3,8 +3,23 @@
  "notes": [
   {
    "section": "red",
-   "problem": "Spanish line \"Aquí hay un puente que no se puede esconder\" mistranslates the English \"Here is a bridge you cannot miss.\" \"No se puede esconder\" means \"it/one cannot hide (itself)\", not \"you cannot miss it\". It should be something like \"Es un puente que no te puedes perder\" or \"No puedes pasar sin verlo\".",
-   "evidence": "Section red, Spanish text: \"Aquí hay un puente que no se puede esconder. ¡Es rojo brillante!\""
+   "problem": "Cannot confirm that this bridge exists in Girona under the name Pont de les Peixateries Velles / Eiffel Bridge, that it is bright red, made of iron, or built around 1877. Searches for Girona bridge names returned no results at all, so these local claims are unverified.",
+   "evidence": ""
+  },
+  {
+   "section": "eiffel",
+   "problem": "Cannot confirm that Gustave Eiffel's company built this Girona bridge. This is a commonly repeated local attribution but it is often disputed by historians (some sources credit other iron workshops), and no search results could be found to verify it. The Statue of Liberty iron-skeleton claim is accurate, and the Eiffel Tower completion (~1889, about twelve years after 1877) is roughly consistent.",
+   "evidence": ""
+  },
+  {
+   "section": "window",
+   "problem": "Cannot confirm the clue about distinguishing the Cathedral tower from Sant Feliu by 'one has no pointed tip,' nor that both towers are visible from this bridge. No Girona-specific results were returned by search.",
+   "evidence": ""
+  },
+  {
+   "section": "red",
+   "problem": "Minor inconsistency between languages: English says 'Try it with your fingers. Make a square with a friend's fingers' while Spanish says 'Prueba con palitos. Un cuadrado de palitos' (sticks). Not a factual error, but the two versions describe different activities.",
+   "evidence": ""
   }
  ]
 }

@@ -1,20 +1,4 @@
 {
- "checked_by": "NVIDIA",
- "notes": [
-  {
-   "section": "climb",
-   "problem": "This is a Rome audio guide, but the text is entirely about Girona: \"These are the walls of Girona,\" Roman walls of Girona, etc. Nothing here concerns Rome or its walls (e.g., the Aurelian Walls). The whole section is in the wrong city.",
-   "evidence": "pedresdegirona.cat confirms Girona's Roman walls exist, but no source ties them to Rome"
-  },
-  {
-   "section": "towers",
-   "problem": "Still Girona, not Rome: Girona Cathedral, the tower of Sant Feliu, and Girona's neighbourhoods are named. A visitor in Rome cannot see these. Also could not confirm that Girona's wall towers have climbable stairs or that the Cathedral/Sant Feliu tower are visible from the walls.",
-   "evidence": "searches returned no confirmation for these specific visibility/stair claims"
-  },
-  {
-   "section": "far",
-   "problem": "Still Girona, not Rome: \"Green hills sit around Girona\" and the Pyrenees are named. Could not confirm the Pyrenees are visible from Girona on a clear day.",
-   "evidence": "no confirming source found"
-  }
- ]
+ "checked_by": "Gemini",
+ "notes": []
 }
